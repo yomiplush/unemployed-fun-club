@@ -5,7 +5,7 @@ import type { APIRoute } from 'astro';
 import { t } from '../../i18n';
 import { localeStaticPaths } from '../../i18n/locales';
 import { buildOgSvg } from '../../lib/og-art';
-import { measureTextWidth } from '../../lib/font-measure';
+import { measureTextWidth, renderTextSvg } from '../../lib/font-measure';
 
 export function getStaticPaths() {
   return localeStaticPaths();
@@ -18,6 +18,7 @@ export const GET: APIRoute = async ({ params }) => {
     siteName: t(locale, 'site.name'),
     siteNameEn: t(locale, 'site.nameEn'),
     measure: measureTextWidth,
+    renderText: renderTextSvg,
   });
   const catFile = path.resolve(process.cwd(), 'public/assets/cat/role-tea.svg');
   let cat: Buffer | null = null;

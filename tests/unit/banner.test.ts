@@ -3,7 +3,11 @@ import { dictionaries } from '../../src/i18n';
 import { LOCALES } from '../../src/i18n/locales';
 import { buildBannerSvg, pixelCatSvg } from '../../src/lib/banner-art';
 import { buildOgSvg } from '../../src/lib/og-art';
-import { measureTextWidth, missingGlyphCodePoints } from '../../src/lib/font-measure';
+import {
+  measureTextWidth,
+  missingGlyphCodePoints,
+  renderTextSvg,
+} from '../../src/lib/font-measure';
 import { AA_POSES } from '../../src/data/aa';
 import { buildAaSvg } from '../../src/lib/aa-art';
 import { estimateTextWidth, fitFontSize } from '../../src/lib/text-width';
@@ -17,6 +21,11 @@ function leaves(value: unknown): string[] {
 }
 
 describe('banner art', () => {
+  it('ships the bundled banner font used by PNG generation', () => {
+    expect(measureTextWidth('A', 10)).not.toBeNull();
+    expect(measureTextWidth('無職応援団', 20)).toBeCloseTo(100, 1);
+  });
+
   it('produces an SVG with exact dimensions and an escaping alt-less image', () => {
     const svg = buildBannerSvg({ width: 200, height: 40, variant: 'normal', text: '無職応援団' });
     expect(svg.startsWith('<svg xmlns="http://www.w3.org/2000/svg" width="200" height="40"')).toBe(true);
@@ -62,6 +71,7 @@ describe('banner art', () => {
       const dictionary = dictionaries[locale.tag as keyof typeof dictionaries];
       expect(missingGlyphCodePoints(dictionary.attic.bannerText), locale.tag).toEqual([]);
       expect(missingGlyphCodePoints(dictionary.site.nameEn), locale.tag).toEqual([]);
+      expect(missingGlyphCodePoints(dictionary.site.shortName), locale.tag).toEqual([]);
     }
   });
 
@@ -83,6 +93,38 @@ describe('banner art', () => {
     });
     expect(svg).toMatch(/textLength="\d+(?:\.\d+)?" lengthAdjust="spacingAndGlyphs"/);
   });
+
+  it('renders banner text as vector outlines with the bundled font', () => {
+    const svg = buildBannerSvg({
+      width: 200,
+      height: 40,
+      variant: 'attic',
+      text: '堕天使の屋根裏',
+      measure: measureTextWidth,
+      renderText: renderTextSvg,
+    });
+    expect(svg).not.toContain('<text');
+    expect(svg).not.toContain('堕天使の屋根裏');
+    expect(svg).toContain('<path d="');
+    expect(svg).toContain('paint-order="stroke"');
+  });
+
+  it('keeps a vector-rendered long banner inside its available width', () => {
+    const text = 'Unemployed Fun Club';
+    const svg = buildBannerSvg({
+      width: 88,
+      height: 31,
+      variant: 'normal',
+      text,
+      measure: measureTextWidth,
+      renderText: renderTextSvg,
+    });
+    expect(svg).not.toContain('<text');
+    const transform = svg.match(/scale\(([\d.]+) -[\d.]+\)/);
+    expect(transform).not.toBeNull();
+    expect(Number(transform![1])).toBeGreaterThan(0);
+    expect(Number(transform![1])).toBeLessThan(1);
+  });
 });
 
 function escapeXmlText(value: string): string {
@@ -96,6 +138,19 @@ describe('Open Graph art', () => {
     expect(svg).toContain('無職応援団');
     expect(svg).toContain('Unemployed Fun Club');
     expect(svg).not.toContain('ZXPH');
+  });
+
+  it('can render both Open Graph names as glyph outlines', () => {
+    const svg = buildOgSvg({
+      siteName: '無職応援団',
+      siteNameEn: 'Unemployed Fun Club',
+      measure: measureTextWidth,
+      renderText: renderTextSvg,
+    });
+    expect(svg).not.toContain('<text');
+    expect(svg).not.toContain('無職応援団');
+    expect(svg).not.toContain('Unemployed Fun Club');
+    expect(svg.match(/<path d="/g)?.length ?? 0).toBeGreaterThan(0);
   });
 });
 

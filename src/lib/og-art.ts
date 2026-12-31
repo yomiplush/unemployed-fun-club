@@ -1,12 +1,14 @@
 import { estimateTextWidth } from './text-width';
 import { escapeHtml } from './html';
+import type { SvgTextRenderer } from './svg-text';
 
 export function buildOgSvg(options: {
   siteName: string;
   siteNameEn: string;
   measure?: (text: string, fontSize: number) => number | null;
+  renderText?: SvgTextRenderer;
 }): string {
-  const { siteName, siteNameEn } = options;
+  const { siteName, siteNameEn, renderText } = options;
   const fit = (text: string, maxWidth: number, maxSize: number, minSize: number, bold: boolean) => {
     for (let size = maxSize; size >= minSize; size -= 1) {
       const width = options.measure?.(text, size) ?? estimateTextWidth(text, size, bold);
@@ -20,6 +22,31 @@ export function buildOgSvg(options: {
   const left = 600;
   const largeY = showEnglish ? 236 : 280;
   const smallY = largeY + Math.round(largeSize * 1.25) + 12;
+  const largeBaseline = largeY + largeSize;
+  const smallBaseline = smallY + smallSize;
+  const largeText =
+    renderText?.({
+      text: siteName,
+      fontSize: largeSize,
+      x: left,
+      baseline: largeBaseline,
+      fill: '#ffd23f',
+      stroke: '#000020',
+      strokeWidth: 2,
+      maxWidth: 520,
+    }) ??
+    `<text x="${left}" y="${largeBaseline}" font-family="'Noto Sans CJK JP','Noto Sans JP','Noto Sans',sans-serif" font-size="${largeSize}" font-weight="900" fill="#ffd23f" stroke="#000020" stroke-width="2" paint-order="stroke">${escapeHtml(siteName)}</text>`;
+  const smallText = showEnglish
+    ? (renderText?.({
+        text: siteNameEn,
+        fontSize: smallSize,
+        x: left,
+        baseline: smallBaseline,
+        fill: '#d4d4ff',
+        maxWidth: 520,
+      }) ??
+      `<text x="${left}" y="${smallBaseline}" font-family="'Noto Sans CJK JP','Noto Sans JP','Noto Sans',sans-serif" font-size="${smallSize}" font-weight="600" fill="#d4d4ff">${escapeHtml(siteNameEn)}</text>`)
+    : '';
   return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
   <defs>
     <linearGradient id="og-bg" x1="0" y1="0" x2="1" y2="1">
@@ -45,7 +72,7 @@ export function buildOgSvg(options: {
   </g>
   <rect x="18" y="18" width="1164" height="594" fill="none" stroke="#ffd23f" stroke-width="10"/>
   <rect x="34" y="34" width="1132" height="562" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.4"/>
-  <text x="${left}" y="${largeY + largeSize}" font-family="'Noto Sans CJK JP','Noto Sans JP','Noto Sans',sans-serif" font-size="${largeSize}" font-weight="900" fill="#ffd23f" stroke="#000020" stroke-width="2" paint-order="stroke">${escapeHtml(siteName)}</text>
-  ${showEnglish ? `<text x="${left}" y="${smallY + smallSize}" font-family="'Noto Sans CJK JP','Noto Sans JP','Noto Sans',sans-serif" font-size="${smallSize}" font-weight="600" fill="#d4d4ff">${escapeHtml(siteNameEn)}</text>` : ''}
+  ${largeText}
+  ${smallText}
 </svg>`;
 }

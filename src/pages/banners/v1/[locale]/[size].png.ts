@@ -3,7 +3,7 @@ import type { APIRoute } from 'astro';
 import { t } from '../../../../i18n';
 import { LOCALE_TAGS } from '../../../../i18n/locales';
 import { buildBannerSvg, type BannerVariant } from '../../../../lib/banner-art';
-import { measureTextWidth } from '../../../../lib/font-measure';
+import { measureTextWidth, renderTextSvg } from '../../../../lib/font-measure';
 
 const SIZES = ['88x31', '200x40'] as const;
 
@@ -48,7 +48,14 @@ export const GET: APIRoute = async ({ params }) => {
   }
 
   if (variant === 'universal') text = null;
-  const svg = buildBannerSvg({ width, height, variant, text, measure: measureTextWidth });
+  const svg = buildBannerSvg({
+    width,
+    height,
+    variant,
+    text,
+    measure: measureTextWidth,
+    renderText: renderTextSvg,
+  });
   const png = await sharp(Buffer.from(svg)).png().toBuffer();
   return new Response(new Uint8Array(png), {
     headers: {

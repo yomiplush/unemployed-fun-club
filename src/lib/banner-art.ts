@@ -1,5 +1,6 @@
 import { estimateTextWidth } from './text-width';
 import { escapeHtml } from './html';
+import type { SvgTextRenderer } from './svg-text';
 
 export type BannerVariant = 'normal' | 'attic' | 'universal';
 
@@ -10,6 +11,8 @@ export interface BannerOptions {
   text: string | null;
   /** Optional server-side measurement (fontkit). Falls back to estimates. */
   measure?: (text: string, fontSize: number) => number | null;
+  /** Optional vector renderer. Falls back to an SVG <text> element. */
+  renderText?: SvgTextRenderer;
 }
 
 import { PIXEL_CAT, PIXEL_COLORS } from '../data/pixel-cat';
@@ -131,8 +134,20 @@ export function buildBannerSvg(options: BannerOptions): string {
     const y = height / 2 + fontSize * 0.35;
     const fill = attic ? '#3a2400' : '#fffbe0';
     const stroke = attic ? '#fff2a8' : '#000033';
+    const strokeWidth = attic ? 1 : 1.4;
+    const rendered = options.renderText?.({
+      text,
+      fontSize,
+      x: textX,
+      baseline: y,
+      fill,
+      stroke,
+      strokeWidth,
+      maxWidth: available,
+    });
     parts.push(
-      `<text x="${textX}" y="${y.toFixed(1)}" font-family="'Noto Sans CJK JP','Noto Sans JP','Noto Sans',sans-serif" font-size="${fontSize}" font-weight="700" fill="${fill}" stroke="${stroke}" stroke-width="${attic ? 1 : 1.4}" paint-order="stroke"${textLengthAttribute}>${escapeHtml(text)}</text>`,
+      rendered ??
+        `<text x="${textX}" y="${y.toFixed(1)}" font-family="'Noto Sans CJK JP','Noto Sans JP','Noto Sans',sans-serif" font-size="${fontSize}" font-weight="700" fill="${fill}" stroke="${stroke}" stroke-width="${strokeWidth}" paint-order="stroke"${textLengthAttribute}>${escapeHtml(text)}</text>`,
     );
   }
 
