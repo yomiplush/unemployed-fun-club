@@ -1,0 +1,79 @@
+---
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import { t } from '../../../../i18n';
+import { localeStaticPaths } from '../../../../i18n/locales';
+import {
+  activeRingSites,
+  relayDestination,
+  validateRingSites,
+  type RelayMove,
+  RING_MOVES,
+} from '../../../../lib/ring';
+import ringData from '../../../../data/ring.json';
+
+export function getStaticPaths() {
+  return activeRingSites(validateRingSites(ringData)).flatMap((site) =>
+    localeStaticPaths().flatMap((localePath) =>
+      RING_MOVES.map((move) => ({
+        params: { locale: localePath.params.locale, id: site.id, move },
+        props: {
+          locale: localePath.params.locale,
+          id: site.id,
+          move,
+        },
+      })),
+    ),
+  );
+}
+
+const { locale, id, move } = Astro.props as { locale: string; id: string; move: RelayMove };
+const sites = validateRingSites(ringData);
+const active = activeRingSites(sites);
+const site = active.find((entry) => entry.id === id);
+if (!site) {
+  throw new Error(`Ring relay page for unknown active site: ${id}`);
+}
+const destination = relayDestination(sites, id, move);
+const hqUrl = `/${locale}/home/`;
+const destinationUrl = destination.kind === 'hq' ? hqUrl : destination.site.url;
+const candidates =
+  move === 'random'
+    ? active.filter((entry) => entry.id !== id).map((entry) => entry.url)
+    : [];
+const relayConfig = {
+  hqUrl,
+  destinationUrl,
+  candidates,
+};
+---
+
+<BaseLayout
+  locale={locale}
+  title={t(locale, 'meta.ringMember.title', { title: site.title })}
+  description={t(locale, 'meta.ringMember.description', { title: site.title })}
+  pathSuffix={`/ring/${id}/${move}/`}
+  canonicalPath={`/${locale}/ring/${id}/${move}/`}
+>
+  <div
+    class="ring-relay"
+    data-ring-relay
+    data-move={move}
+    data-config={JSON.stringify(relayConfig)}
+  >
+    <h1 class="rainbow">{t(locale, 'ring.heading')}</h1>
+    <p class="ring-relay__title">{t(locale, 'ring.redirecting')}</p>
+    <p>{t(locale, 'ring.redirectNote')}</p>
+    <p>
+      <a class="button button--primary" href={destinationUrl} data-ring-destination>
+        {t(locale, 'ring.destinationLink')}
+      </a>
+    </p>
+    <p>
+      <a href={`/${locale}/ring/`}>{t(locale, 'ring.backToRoster')}</a>
+    </p>
+  </div>
+</BaseLayout>
+
+<script>
+  import '../../../../scripts/ring-relay';
+</script>

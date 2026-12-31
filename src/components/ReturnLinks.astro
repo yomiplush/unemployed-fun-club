@@ -1,0 +1,16 @@
+---
+import { t } from '../i18n';
+import { entrancePath, hqPath } from '../lib/site';
+
+interface Props {
+  locale: string;
+  showHq?: boolean;
+}
+
+const { locale, showHq = true } = Astro.props;
+---
+
+<nav class="return-links" aria-label={t(locale, 'common.home')}>
+  <a href={entrancePath(locale)}>{t(locale, 'common.backToEntrance')}</a>
+  {showHq && <a href={hqPath(locale)}>{t(locale, 'common.goToHq')}</a>}
+</nav>

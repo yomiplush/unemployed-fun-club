@@ -1,0 +1,593 @@
+{
+  "site": {
+    "name": "무직 응원단",
+    "nameEn": "Unemployed Fun Club",
+    "shortName": "무직",
+    "tagline": "우리 모두 행복하게 실업자가 되기를, 야옹!",
+    "hashtag": "#2027Goals #2027年の目標",
+    "description": "우리 모두 행복하게 실업자가 되기를, 야옹! 일하는 사람, 일을 찾는 사람, 쉬는 사람 모두가 가입할 수 있는 다국어 클럽입니다. 가입하고 나만의 고양이 회원 카드를 받으세요.",
+    "bannerAltSuffix": "본부"
+  },
+  "meta": {
+    "entrance": {
+      "title": "무직 응원단 🙌 입구는 어딘가요",
+      "description": "우리 모두 행복하게 실업자가 되기를, 야옹! 무직 응원단 입구입니다."
+    },
+    "home": {
+      "title": "무직 응원단 ☆彡 Cyber ​​HQ",
+      "description": "무직 응원단의 사이버 본부입니다. 가입방법, 고양이 회원카드, 월드 응원박스, 클럽 규정 등을 알려드립니다."
+    },
+    "trap": {
+      "title": "고양이 직업 센터 | 무직 응원단",
+      "description": "이력서는 가져왔나요? 안타깝네요! 고양이잡센터 입니다."
+    },
+    "exit": {
+      "title": "조심하세요 | 무직 응원단",
+      "description": "당신을 떠나게 놔두지 않겠다고 말하고 싶지만… 오늘은 할 만큼 했습니다."
+    },
+    "attic": {
+      "title": "타락한 천사의 다락방 | 무직 응원단",
+      "description": "숨겨진 방: 타락한 천사의 다락방. 이것을 찾는 데 사용한 초점은 이력서에 좋아 보일 것입니다."
+    },
+    "tea": {
+      "title": "티룸 | 무직 응원단",
+      "description": "차가 식을 때까지 아무것도 안 해도 괜찮아, 야옹."
+    },
+    "kiriban": {
+      "title": "키리반 박물관 | 무직 응원단",
+      "description": "키리반을 치고 숫자가 적힌 기념 이미지를 집으로 가져가세요."
+    },
+    "works": {
+      "title": "공사중 | 무직 응원단",
+      "description": "예상 완료: 내일. 진행률: 99%. 나머지 1%는 내일의 나에게 맡겨진다."
+    },
+    "banners": {
+      "title": "배너 선반 | 무직 응원단",
+      "description": "각 출판 언어에 대한 무직 응원단 배너입니다. 집에 가져가세요, 야옹."
+    },
+    "ring": {
+      "title": "무직 응원단 WebRing | 무직 응원단",
+      "description": "전 세계를 위한 하나의 WebRing. 회원명단 및 가입방법입니다."
+    },
+    "ringMember": {
+      "title": "{title} | 무직 응원단 WebRing",
+      "description": "{title}용 WebRing 릴레이 페이지."
+    },
+    "admin": {
+      "title": "관리인실 | 무직 응원단",
+      "description": "동아리가 존재하는 이유, 연락방법, 사생활 보호, 자기비하 농담집까지."
+    },
+    "languages": {
+      "title": "세계 언어 | 무직 응원단",
+      "description": "현재 사용 가능한 언어와 추가하고 싶은 언어의 색인입니다."
+    },
+    "notFound": {
+      "title": "404 페이지를 찾을 수 없음 | 무직 응원단",
+      "description": "페이지를 찾을 수 없습니다. 야옹."
+    }
+  },
+  "common": {
+    "skip": "콘텐츠로 건너뛰기",
+    "backToEntrance": "다시 입구로",
+    "goToHq": "본부로 바로 직행",
+    "home": "본부",
+    "entrance": "입구",
+    "copy": "복사",
+    "copied": "복사됐어, 야옹",
+    "copyFailed": "복사할 수 없습니다. 텍스트를 선택하고 손으로 복사하세요.",
+    "loading": "로드 중…",
+    "error": "뭔가 잘못됐어, 야옹",
+    "close": "닫기",
+    "cancel": "취소",
+    "retry": "다시 시도하세요",
+    "save": "구하다",
+    "newBadge": "NEW!",
+    "official": "공인",
+    "sample": "견본",
+    "officialEn": "OFFICIAL",
+    "sampleEn": "SAMPLE",
+    "noScript": "멤버십 카드를 만들고 응원 상자를 사용하려면 JavaScript를 활성화하세요. 본문은 아직 읽을 수 있습니다.",
+    "externalNote": "외부 사이트",
+    "pageTop": "맨 위로 돌아가기"
+  },
+  "language": {
+    "label": "세계 언어",
+    "go": "GO!",
+    "search": "언어 검색",
+    "searchPlaceholder": "Deutsch, 독일어, droutsch, de 등",
+    "device": "귀하의 기기에 추천",
+    "recent": "최근에 사용됨",
+    "all": "모든 언어",
+    "more": "더 보기 ({count} 남음)",
+    "noResults": "아무것도 찾지 못했습니다. 야옹. 추가 요청을 보내세요.",
+    "resultsCount": "{count} 결과",
+    "status": {
+      "reviewed": "검토됨",
+      "machine": "기계 번역",
+      "translating": "번역을 원함"
+    },
+    "optionLabel": "{autonym} ({name}) · {status}",
+    "autonymOnly": "{autonym}",
+    "selected": "선택된",
+    "selectLabel": "표시할 언어를 선택하세요",
+    "openList": "언어 제안 열기",
+    "ariaList": "언어 제안",
+    "switchNote": "같은 페이지에서 선택한 언어로 전환됩니다. 귀하의 역할 선택, 발급 날짜 및 방문자 번호는 그대로 유지됩니다.",
+    "missingNote": "귀하의 언어가 표시되지 않습니까? 매니저룸에 알려줘 야옹.",
+    "notTranslatedTitle": "{language} — 번역 원함",
+    "notTranslatedBody": "죄송합니다. 야옹 — {language}는 아직 준비되지 않았습니다. 대신 가까운 언어, 영어, 일본어를 선택할 수 있습니다.",
+    "fallback": "{language}(가장 가까운 언어)",
+    "english": "English",
+    "japanese": "日本語",
+    "stay": "이 페이지에 머무르세요",
+    "addRequest": "언어를 요청하세요",
+    "requestText": "추가하고 싶은 언어\n자칭: \n지역: \n문자 체계: \n",
+    "requestCopied": "요청 텍스트 복사됨, 야옹. 관리자실을 통해 보내주세요.",
+    "indexLink": "모든 언어 보기",
+    "staticIndex": "언어 색인",
+    "devicesEmpty": "기기와 일치하는 언어가 없습니다. 야옹.",
+    "detailsNote": "\"더보기\"는 한 번에 50개를 추가합니다. 검색에는 항상 모든 언어가 포함됩니다.",
+    "detected": "귀하의 브라우저 언어는 {language}입니다.",
+    "detectedLink": "{language}에서 읽기",
+    "saved": "마지막으로 {language}를 사용했습니다.",
+    "switchTo": "{language}로 전환",
+    "viewOriginal": "원문 보기"
+  },
+  "footer": {
+    "recommended": "마음에 여유가 있는 800×600 이상에서 가장 잘 보입니다.",
+    "construction": "이 페이지는 영원히 준비 중입니다.",
+    "poweredBy": "Linux, Cloudflare 및 실업을 기반으로 합니다. 사랑으로 만들어졌으며 급여는 전혀 없습니다.",
+    "copyright": "Copyright © 2027 Unemployed Fun Club."
+  },
+  "counter": {
+    "you": "당신은",
+    "suffix": "타락한 천사가 방문합니다.",
+    "valueLabel": "당신은 {number}번째 타락천사입니다",
+    "loading": "카운터를 깨우고…",
+    "sleeping": "카운터는 지금 낮잠을 자고 있어요",
+    "total": "지금까지의 발자국: {total}",
+    "nextKiriban": "다음 키리반: {number}. 뺑소니도 OK(웃음)",
+    "nextKiribanNone": "다음 키리반은 아직 결정되지 않았습니다.",
+    "conditionsHeading": "키리반 조건",
+    "condMultiple": "100의 배수",
+    "condRepeat": "세 자리 이상 모두 동일",
+    "cond1234": "1234",
+    "kiribanTitle": "키리반! 당신은 그것을 쳤다!",
+    "kiribanText": "이 고양이를 기념품으로 집에 가져가세요.",
+    "kiribanImageAlt": "{number}용 키리반 기념품 이미지",
+    "reissue": "기념품 PNG 재발행",
+    "current": "이 탭의 번호: {number}",
+    "currentNone": "이 탭에는 아직 번호가 없습니다.",
+    "eligible": "당신은 키리반을 쳤습니다! 기념품 이미지를 재발행하실 수 있습니다.",
+    "notEligible": "이 탭의 번호는 키리반이 아닙니다.",
+    "nextAfter": "다음 키리반: {number}.",
+    "note": "숫자는 6자리까지 0으로 채워집니다. 7자리 이상은 단축되지 않습니다.",
+    "explanation": "탭당 페이지 방문 수를 계산합니다. 회원수나 응원수와는 별개입니다.",
+    "kiriKita": "{number} ｷﾀ━━(ﾟ∀ﾟ)━━!!",
+    "download": "기념품 이미지 저장"
+  },
+  "jokes": {
+    "dailyHeading": "오늘의 생각",
+    "allHeading": "자기 비하 농담 책",
+    "items": {
+      "announce": "서버는 365일 24시간 운영됩니다. 매니저는 그렇지 않습니다.",
+      "leader": "내 작업 기록은 비어 있지만 GitHub는 녹색입니다…",
+      "outage": "업무 동기 부여 연결 시간이 초과되었습니다.",
+      "recovery": "서버를 다시 시작했습니다. 업무 동기가 회복되지 않았습니다.",
+      "language": "다국어. 실업자 언어는 아직 사용할 수 없습니다.",
+      "feedback": "“이 사이트를 구축할 시간이 있으면 일자리를 구하세요”라는 피드백을 받았습니다. 우리는 현재 여러 언어로 반박하는 기능을 개발하고 있습니다.",
+      "footer": "원래는 이 사이트는 취업하자마자 문을 닫을 예정이었는데, 이제 장기 운영이 예상됩니다."
+    },
+    "locations": {
+      "announce": "관리자의 통지",
+      "leader": "리더의 횡설수설",
+      "outage": "가상의 중단 보고서",
+      "recovery": "가상 복구 보고서",
+      "language": "언어 선택기 아래",
+      "feedback": "관리자에게 피드백",
+      "footer": "보행인"
+    }
+  },
+  "status": {
+    "title": "감독의 통계(모든 농담)",
+    "job": "직업",
+    "jobValue": "404 Not Found",
+    "money": "저금",
+    "moneyValue": "403 Forbidden",
+    "credit": "사회적 신뢰성",
+    "creditValue": "502 Bad Gateway",
+    "motivation": "업무 동기 부여",
+    "motivationValue": "0%",
+    "sleep": "잠",
+    "sleepValue": "120%",
+    "skill": "기술",
+    "skillValue": "Overqualified",
+    "future": "미래 전망",
+    "futureValue": "Under Construction",
+    "note": "모든 수치는 농담입니다."
+  },
+  "diary": {
+    "title": "리더의 일기",
+    "note": "실제 변경 로그와 별도로 보관되는 가상의 변경 로그입니다.",
+    "entries": [
+      "새해 첫날　무직 응원단을 결성했다. 취업 활동을 GitHub Issue에 등록했다.",
+      "다음 날　더 긴급한 버그 “찻잔이 비었다”를 발견했다.",
+      "사흘째　차를 우렸다. 첫 Issue는 wontfix로 닫혔다."
+    ]
+  },
+  "auth": {
+    "title": "실업 확인 (그냥 재미로)",
+    "note": "선택적인 추가 사항, 야옹. 확인하신 내용은 저장되거나 전송되지 않으며, 이는 가입 조건이 아닙니다.",
+    "robot": "나는 로봇이 아니다",
+    "employee": "나도 직원이 아니다",
+    "button": "확인하고 낮잠을 자세요",
+    "result": "시험관이 자고 있어서 모두 합격합니다."
+  },
+  "updates": {
+    "designV3": {
+      "title": "디자인 문서 v3.0이 추가되었습니다.",
+      "body": "dsh 웹용 통합 디자인 문서입니다."
+    },
+    "release": {
+      "title": "구현된 사이트",
+      "body": "입구, 본부, 회원카드, 응원박스, 배너, 웹링이 들어있습니다."
+    },
+    "initial": {
+      "title": "저장소가 시작되었습니다.",
+      "body": "무직 응원단 저장소를 오픈했습니다."
+    }
+  },
+  "entrance": {
+    "welcome": "☆彡 무직 응원단 홈페이지에 오신 것을 환영합니다! ☆彡",
+    "intro": "내일부터 본격적으로 시작하는 사람들의 만남의 장소입니다.",
+    "warning": "트롤, 신상 털기, 남에게 일을 강요하는 사람, 매니저 아빠는 자제해주세요.",
+    "enter": "【 ENTER 】",
+    "exit": "【 EXIT 】",
+    "enterAria": "커다란 ENTER. 고양이 직업 안정소로 이동",
+    "exitAria": "출구. 잠자는 얼굴을 보고 잠시 쉬어가세요",
+    "skipPlay": "게임을 건너뛰고 본부로 이동",
+    "hintsTitle": "입구에 대한 힌트",
+    "hintText": "저작권 근처 어딘가에 작은 고리가 하나 더 있습니다…",
+    "copyrightAria": "실제 입구 — 사이버 본부",
+    "leaderAlt": "황금빛 후광과 찻잔을 가진 하얀 타천사 고양이 우두머리 백수군",
+    "leaderItems": "리더의 소지품",
+    "halo": "황금빛 후광",
+    "mug": "찻잔",
+    "number": "방문객 번호",
+    "haloAria": "황금빛 후광. 숨겨진 방, 타락천사의 다락방으로",
+    "mugAria": "찻잔. 티룸으로",
+    "numberAria": "방문자 번호. 키리반 박물관으로",
+    "works": "공사중 표지판",
+    "worksAria": "공사 중 표지판. 공사 중 페이지로",
+    "hqDirect": "사이버 본부로 바로 이동",
+    "aaDescription": "ASCII 아트: 황금빛 후광과 찻잔을 가진 흰 고양이",
+    "aaWelcomeDescription": "ASCII 아트: 별과 함께 당신을 환영하는 흰 고양이",
+    "aaKiribanDescription": "ASCII 아트: 팔을 들고 축하하는 흰 고양이",
+    "aaNapDescription": "ASCII 아트: 웅크리고 잠든 흰 고양이",
+    "aaSimpleDescription": "간단한 ASCII 고양이 아트",
+    "svgFallback": "ASCII 너비가 깨지는 장치의 경우 SVG와 동일한 아트가 있습니다."
+  },
+  "home": {
+    "welcome": "☆彡 무직 응원단 홈페이지에 오신 것을 환영합니다! ☆彡",
+    "tagline": "우리 모두 행복하게 실업자가 되기를, 야옹!",
+    "declaration": "우리는 무직 응원단을 전 세계로 결성합니다!",
+    "declarationTag": "#2027Goals",
+    "declarationAria": "2027년 목표 태그 페이지 열기",
+    "invite": "여분의 발이 있나요? 당신의 직업 상황이 무엇이든 우리와 함께 하세요.",
+    "cta": "가입하기",
+    "noDues": "회비가 없습니다. 참석이 필요하지 않습니다.",
+    "issued": "입단을 환영합니다. 오늘의 활동은 여기까지입니다.",
+    "menuHeading": "본부 메뉴",
+    "menuAbout": "가입 안내",
+    "menuJoin": "단원증 발급소",
+    "menuCheers": "세계의 응원함",
+    "menuBanners": "배너 선반",
+    "menuRing": "무직 응원단 WebRing",
+    "menuAdmin": "관리인실",
+    "recruiting": "★ 링크교환 구합니다 ★　멤버와 매니저 모두 현재 낮잠중입니다.",
+    "todayJoke": "오늘의 생각",
+    "newsHeading": "변경 내역",
+    "newsNote": "실제 업데이트 날짜만 나열됩니다.",
+    "newsNone": "아직 업데이트가 없습니다.",
+    "aboutHeading": "가입 안내",
+    "aboutBody": "무직 응원단은 일하는 사람도, 일을 찾는 사람도, 쉬는 사람도 참가할 수 있는 모임입니다. 직업, 수입, 이름, 사는 곳은 묻지 않습니다.",
+    "aboutBody2": "직행 링크에서 단원증까지 30초 이내. 회비도, 출석도 필요 없습니다.",
+    "joinHeading": "단원증 발급소",
+    "joinNote": "역할을 하나 고르고 단원증을 발급하면 끝입니다. 계정도, 서버 전송도 없습니다.",
+    "rulesHeading": "세 가지 클럽 규칙",
+    "rules": [
+      "당신은 직위가 있든 없든 여기에 속해 있습니다.",
+      "일할 때와 쉴 때를 각자가 선택하게 하십시오.",
+      "누군가 쉬고 있으면 살며시 담요를 덮어 주세요."
+    ],
+    "heroAlt": "황금빛 후광을 베개 삼아 잠든 하얀 타락천사 고양이와 공사 중인 삼각 콘",
+    "worksLink": "공사중 표지판을 참고하세요",
+    "originLink": "클럽의 유래는 관리인실에 있습니다.",
+    "footerNote": "이 페이지는 영원히 준비 중입니다."
+  },
+  "card": {
+    "heading": "단원증 발급소",
+    "intro": "역할을 하나 고르면 고양이 단원증을 받을 수 있습니다. 계정도 서버 전송도 없습니다.",
+    "roleLegend": "역할 하나 고르기",
+    "roles": {
+      "nap": {
+        "name": "낮잠 반장",
+        "english": "Nap Captain",
+        "pose": "지구를 베개 삼아 몸을 말고",
+        "firstTask": "첫 업무는 낮잠 자기입니다."
+      },
+      "tea": {
+        "name": "차 담당",
+        "english": "Tea Steward",
+        "pose": "두 손으로 찻잔을 들고",
+        "firstTask": ""
+      },
+      "cheer": {
+        "name": "응원 반장",
+        "english": "Cheer Captain",
+        "pose": "메가폰을 뒤로 들고",
+        "firstTask": ""
+      },
+      "watch": {
+        "name": "조용한 친구",
+        "english": "Quiet Companion",
+        "pose": "옆에 담요를 깔고",
+        "firstTask": ""
+      }
+    },
+    "issue": "단원증 발급",
+    "issueAgain": "단원증 다시 만들기",
+    "issuing": "단원증 준비 중…",
+    "termLabel": "임기",
+    "termValue": "마음이 내킬 때까지",
+    "issuedOn": "발행일",
+    "cardTitle": "무직 응원단 단원증",
+    "sampleAria": "단원증 견본: {role}",
+    "issuedAria": "발급한 단원증: {role}",
+    "imageAlt": "{role} 단원증",
+    "sampleNote": "이것은 샘플입니다. 발급되면 오늘 날짜가 적힌 카드를 받게 됩니다.",
+    "issuedNote": "발행됐다, 야옹. 이미지를 저장하고 원하는 곳에 넣으세요.",
+    "htmlHeading": "카드 내용",
+    "savePng": "이미지 저장",
+    "openImage": "이미지 열기(저장하려면 길게 누르세요)",
+    "share": "공유하다",
+    "shareDialogTitle": "게시물의 텍스트와 이미지를 확인하세요",
+    "shareConfirm": "공유 시트 열기",
+    "sharePreviewAlt": "공유할 단원증",
+    "copyPost": "텍스트 복사",
+    "postWithTask": "무직 응원단 {role}입니다. {firstTask} 🐾\n{tagline} {hashtag}",
+    "postWithoutTask": "무직 응원단 {role}입니다. 🐾\n{tagline} {hashtag}",
+    "shareTitle": "내 무직 응원단 단원증",
+    "shareUnsupported": "이 장치는 공유 시트를 열 수 없습니다. 야옹. 이미지를 저장하고 대신 텍스트를 복사하세요.",
+    "shareFailed": "공유가 작동하지 않았습니다. 야옹. 카드가 아직 여기 있어요.",
+    "savedNotice": "이 기기에 회원 카드를 저장했습니다.",
+    "saveFailed": "이 기기에 저장할 수 없습니다. 야옹. 이 화면을 닫기 전에 이미지를 저장하세요.",
+    "clear": "이 기기의 멤버십 카드를 삭제하세요.",
+    "clearWarning": "이 장치의 기록만 삭제됩니다. 저장된 이미지와 공유 게시물은 그대로 유지됩니다.",
+    "cleared": "이 기기의 멤버십 카드를 삭제했습니다.",
+    "fontPending": "글꼴은 아직 준비 중입니다. 잠시 기다렸다가 다시 누르세요.",
+    "storageNote": "회원카드 정보는 이 기기에만 저장됩니다.",
+    "saveHint": "장치에 PNG가 저장되지 않으면 이미지를 열고 길게 눌러 저장하세요.",
+    "roleLabel": "역할"
+  },
+  "cheers": {
+    "heading": "세계의 응원함",
+    "tagline": "오늘을 견디고 있는 누군가를 위해.",
+    "totalLabel": "지금까지 받은 응원",
+    "firstPaw": "첫 번째 고양이 발바닥을 남겨 주세요.",
+    "send": "응원을 보내세요",
+    "sending": "보내는 중…",
+    "success": "여러분의 응원이 세계의 응원함에 닿았습니다.",
+    "error": "도착했는지 확인할 수 없었습니다.",
+    "retry": "같은 말로 다시 시도해보세요",
+    "chooseLabel": "보내야 할 말",
+    "kinds": {
+      "rest": "오늘은 쉬어도 괜찮아요.",
+      "tea": "내가 차를 만들어 줬어.",
+      "here": "당신이 여기 있어서 기뻐요."
+    },
+    "staticHeading": "응원의 말을 가지고 가세요",
+    "staticBody": "이 사이트의 응원함은 지금 낮잠을 자고 있습니다. 말만이라도 가지고 가세요.",
+    "copyPhrase": "복사",
+    "copiedPhrase": "복사됐어, 야옹",
+    "copyPhraseAria": "“{kind}” 복사",
+    "loading": "응원 로드 중…",
+    "loadFailed": "숫자를 불러오지 못했습니다, 야옹. 말은 여전히 가지고 갈 수 있습니다.",
+    "rateLimited": "잠깐 쉬어라, 야옹. {time}에서 다시 시도할 수 있습니다.",
+    "count": "{count}",
+    "kindCount": "“{kind}”: {count}",
+    "totalValue": "지금까지 받은 응원: {count}",
+    "privacyLink": "개인정보",
+    "apiNote": "회원카드 없이도 보낼 수 있습니다. 고정된 문구만 계산됩니다.",
+    "youSent": "보냈다, 야옹."
+  },
+  "banners": {
+    "heading": "배너 선반",
+    "intro1": "연결은 무료입니다! 배너는 집에 가져가는 것이 가장 좋습니다. 핫링크하지 마세요.",
+    "intro2": "배너만 올려도 좋아요! 링에 합류하고 싶나요? 아래 지침을 참조하세요.",
+    "generalHeading": "링크 배너",
+    "sizeLabel": "{w}×{h}px",
+    "originalLabel": "전체 크기",
+    "enlargedLabel": "확대된 미리보기",
+    "enlargedNote": "확대된 미리보기는 배포파일이 아닙니다. 저장 버튼을 사용하여 전체 크기 이미지를 저장합니다.",
+    "save": "구하다",
+    "saveFile": "{size}.png로 저장",
+    "htmlHeading": "HTML",
+    "copyHtml": "HTML 복사",
+    "copyHtmlAria": "{size} 배너용 HTML 복사",
+    "copied": "복사됐어, 야옹",
+    "copyFailed": "복사할 수 없습니다. 필드를 선택하고 직접 복사합니다.",
+    "linkTarget": "링크: {language} 입구",
+    "fileNote": "HTML과 동일한 폴더에 이미지를 {file}로 저장합니다.",
+    "bannerAlt": "{name} 본부",
+    "universalHeading": "텍스트 없는 공유 배너",
+    "universalNote": "아직 번역하지 않은 언어에 대한 고양이와 지구본 배너입니다.",
+    "ringSectionHeading": "웹링 회원의 경우",
+    "ringIntro": "코드를 받으려면 사이트의 고정 ID를 선택하세요. 등록된 사이트 이름에서만 선택할 수 있습니다.",
+    "ringSelect": "등록된 사이트",
+    "ringNone": "링에는 아직 사이트가 없습니다.",
+    "ringNotMember": "이 사이트는 링에 없습니다. 가입 방법은 명단 페이지를 참조하세요.",
+    "ringCodeHeading": "코드 삽입",
+    "ringFileNote": "HTML과 동일한 폴더에 이미지를 200x40.png로 저장합니다.",
+    "joinLink": "가입방법",
+    "ringActiveOnly": "활성 사이트만 선택할 수 있습니다.",
+    "bannerLanguage": "{language}",
+    "sectionLanguageNote": "각 언어에 대한 샘플 및 텍스트입니다."
+  },
+  "ring": {
+    "heading": "무직 응원단 WebRing",
+    "lead": "언어에 따라 나누어지지 않고 전 세계를 위한 하나의 반지입니다. 언어별로 명단을 필터링할 수 있습니다.",
+    "rosterHeading": "명단",
+    "filterLabel": "언어별로 필터링",
+    "filterAll": "모두",
+    "empty": "창립 사이트 구함!",
+    "emptyBody": "아직 가입한 사이트가 없습니다. 야옹. 오늘도 배너를 집으로 가져갈 수 있습니다.",
+    "siteCount": "{count} 사이트",
+    "status": {
+      "active": "열려 있는",
+      "paused": "휴식"
+    },
+    "languagesLabel": "언어",
+    "openSite": "사이트 열기",
+    "joinHeading": "가입방법",
+    "joinSteps": {
+      "step1": "사이트 이름, 공개 HTTPS URL, 언어를 관리자에게 보냅니다.",
+      "step2": "관리자는 애플리케이션과 대상을 확인한 후 고정 ID를 발급합니다.",
+      "step3": "발급된 코드를 사이트에 올려보세요. 관리자가 확인하고 명단에 추가해줍니다.",
+      "step4": "변경, 일시중지, 출발 시 동일한 연락처를 사용합니다. 연락처 정보는 명단에 절대 표시되지 않습니다."
+    },
+    "contact": "관리자에게 문의하세요",
+    "contactPending": "곧 등록 예정",
+    "contactNote": "연락처 정보는 공개 명단에 절대 포함되지 않습니다.",
+    "codeHeading": "코드 삽입",
+    "codeLink": "배너 선반에서 삽입 코드를 만들 수 있습니다.",
+    "ringNavLabel": "무직 응원단 WebRing",
+    "prev": "← 이전",
+    "next": "다음 →",
+    "random": "무작위의",
+    "roster": "명단",
+    "memberLink": "{title}로 이동",
+    "notFound": "해당 ID를 가진 사이트를 찾을 수 없습니다. 야옹. 일시중지되었거나 떠났을 수 있습니다.",
+    "backToRoster": "명단으로 돌아가기",
+    "redirecting": "리디렉션 중…",
+    "redirectNote": "이동하지 않으면 아래의 대상을 엽니다.",
+    "destinationLink": "목적지 열기",
+    "endWrap": "어느 쪽 끝에서든 다른 쪽을 감싸게 됩니다.",
+    "onlySelf": "다른 사이트가 없으니 본부로 돌아가시면 됩니다.",
+    "randomNote": "이 사이트를 제외한 모든 사람에게서 동일한 확률로 무작위로 선택됩니다.",
+    "languageFilterEmpty": "아직 이 언어로 된 사이트가 없습니다. 야옹.",
+    "backToEntrance": "다시 입구로"
+  },
+  "admin": {
+    "heading": "관리인실",
+    "lead": "여기에 있는 모든 내용은 공개됩니다. 여기에는 어떤 비밀도 없습니다, 야옹.",
+    "originHeading": "이 클럽이 존재하는 이유",
+    "originBody": "2027년의 목표는 모든 사람, 어디서나 '오늘은 쉬어도 괜찮아'라고 말하는 친구를 만드는 것입니다.",
+    "originBody2": "무직 응원단은 일을 하는 사람들, 일자리를 찾는 사람들, 휴식을 취하는 사람들의 만남의 첫걸음입니다.",
+    "linksHeading": "연결",
+    "linksBody": "배너는 집으로 가져가실 수 있습니다. 핫링크하지 마세요. 배너 선반에는 기성 코드가 있습니다.",
+    "bannerLink": "배너 선반으로",
+    "contactHeading": "가입, 변경 또는 탈퇴",
+    "contactBody": "링 신청, 사이트명/URL/언어 변경, 일시 정지, 출발 등이 이 연락처를 통해 이루어집니다. 연락처 세부정보는 공개 명단에 표시되지 않습니다.",
+    "contactPending": "곧 등록 예정",
+    "privacyHeading": "은둔",
+    "privacyItems": [
+      "멤버십 카드 역할과 발급 날짜는 이 기기의 localStorage에 저장됩니다. 발급 전 역할 선택은 탭에만 유지됩니다.",
+      "언어 선택은 localStorage에 저장됩니다. 방문 횟수와 전송되지 않은 응원 ID는 sessionStorage에 저장됩니다.",
+      "방문자 카운터는 하나의 무작위 방문 ID를 보냅니다. 영수증은 48시간 후에 삭제됩니다. 누적 개수만 남습니다.",
+      "응원박스는 고정된 문구ID와 전송ID만 받습니다. 영수증은 48시간 후에 삭제됩니다. 세 구문의 누적 개수만 남습니다.",
+      "귀하의 IP 주소는 속도 제한을 위해 일시적으로 사용됩니다. 영구 애플리케이션 로그에는 기록되지 않습니다.",
+      "호스팅 제공업체가 보관하는 액세스 로그는 해당 제공업체의 정책을 따릅니다.",
+      "분석, 광고, 로그인 또는 자유 형식 게시물은 사용되지 않습니다."
+    ],
+    "counterHeading": "타락천사 카운터에 대하여",
+    "languageStatsHeading": "측정된 언어 범위",
+    "languageStats": "검색 가능한 언어 {searchable} / 검토된 {reviewed} / 기계 번역 {machine} / 번역 원함 {translating}",
+    "languageStatsUpdated": "업데이트됨: {date}",
+    "languageSource": "소스 데이터: {source}({version})",
+    "requestHeading": "언어를 추가하고 싶으십니까?",
+    "requestBody": "누락된 언어의 경우 요청 템플릿(자율, 지역, 스크립트 선택 사항)을 복사하여 연락처를 통해 보내십시오.",
+    "requestCopy": "복사요청",
+    "jokesHeading": "자기 비하 농담 책",
+    "jokeLocation": "표시 위치: {location}",
+    "statusHeading": "감독의 통계 (농담)",
+    "diaryHeading": "리더의 일기",
+    "authHeading": "실업 확인 (그냥 재미로)",
+    "updatesHeading": "실제 변경 내역",
+    "updatesNote": "실제 업데이트 날짜만 나열됩니다.",
+    "newsNone": "아직 업데이트가 없습니다.",
+    "backTop": "맨 위로 돌아가기"
+  },
+  "trap": {
+    "heading": "고양이 직업 안정소",
+    "resumeQuestion": "이력서는 가져왔나요?",
+    "strong": "안타깝네요! 여기는 고양이 직업 안정소입니다.",
+    "job": "오늘의 오프닝 : 따끈따끈한 흑점시터, 1위",
+    "hours": "영업시간 : 고양이가 도착할 때까지. 지불: 자리를 양보할 권리",
+    "back": "이력서를 찢고 돌아가세요",
+    "toHq": "바로 본부로 가세요",
+    "note": "농담은 이 페이지에서 끝납니다. 야옹. 파일 선택기, 작업 사이트로의 전송, 개인 정보가 없습니다."
+  },
+  "exit": {
+    "heading": "잘 지내세요",
+    "message": "당신을 떠나게 놔두지 않겠다고 말하고 싶지만… 오늘은 할 만큼 했습니다.",
+    "sleep": "잠자는 얼굴을 즐기세요…",
+    "note": "돌아가서 탭을 닫는 것은 차단되지 않습니다."
+  },
+  "attic": {
+    "heading": "타락한 천사의 다락방",
+    "secret": "이것을 찾는 데 사용한 초점은 이력서에 좋아 보일 것입니다.",
+    "bannerText": "타락천사 다락방",
+    "bannerAlt": "타락한 천사의 다락방 한정 골드 배너",
+    "saveBanner": "한정 배너 저장",
+    "note": "여기는 누구나 읽을 수 있는 공개 페이지입니다. 야옹. 여기에는 비밀이 없습니다."
+  },
+  "tea": {
+    "heading": "더 티 룸",
+    "message": "차가 식을 때까지 아무것도 안 해도 괜찮아, 야옹.",
+    "refill": "다시 메우다",
+    "refilled": "증기가 오르고 있어, 야옹.",
+    "steamLabel": "증기",
+    "note": "리필을 누르면 증기가 한 번 올라옵니다."
+  },
+  "kiriban": {
+    "heading": "키리반 박물관",
+    "intro": "키리반을 치고 숫자가 적힌 기념 이미지를 집으로 가져가세요.",
+    "note": "기념품 이미지는 이 장치로 만들어집니다. 저장해도 다른 방문이 추가되지는 않습니다."
+  },
+  "works": {
+    "heading": "Under Construction",
+    "completion": "완료 예상 : 내일",
+    "progressLabel": "진전",
+    "progressValue": "99%",
+    "remaining": "나머지 1%는 내일의 나에게 맡겨진다.",
+    "note": "영원히 건설 중입니다."
+  },
+  "languages": {
+    "heading": "세계 언어",
+    "intro": "읽을 수 있는 언어와 추가하려는 언어의 색인입니다.",
+    "published": "지금 이용 가능",
+    "publishedNote": "전문이 준비된 언어.",
+    "other": "곧",
+    "otherNote": "아직 문자는 없지만 요청할 수 있습니다.",
+    "statusLabel": "상태",
+    "count": "{count} 결과",
+    "searchNote": "검색하려면 브라우저의 페이지 찾기를 사용하세요.",
+    "requestHeading": "언어를 추가하고 싶으십니까?",
+    "requestBody": "누락된 언어의 경우 요청 템플릿(자율, 지역, 스크립트 선택 사항)을 복사하여 연락처를 통해 보내십시오.",
+    "requestCopy": "복사요청",
+    "contact": "관리자에게 문의하세요",
+    "contactPending": "곧 등록 예정",
+    "searchableStat": "검색 가능한 언어: {count}",
+    "backToIndex": "다시 입구로",
+    "detectedHeading": "귀하의 브라우저 언어",
+    "detectedAction": "{language}에서 읽기",
+    "signVideoNote": "아직 수화 영상은 제공되지 않습니다. 야옹. 텍스트 번역과는 별개이며 나중에 제공될 예정입니다."
+  },
+  "notFound": {
+    "heading": "페이지를 찾을 수 없습니다. 야옹",
+    "body": "URL을 확인하거나 명단을 살펴보세요.",
+    "home": "본부로",
+    "ring": "링 명단으로"
+  }
+}

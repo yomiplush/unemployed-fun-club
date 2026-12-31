@@ -1,0 +1,31 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { t } from '../i18n';
+import { LOCALE_TAGS, localeMeta } from '../i18n/locales';
+---
+
+<BaseLayout
+  locale="ja"
+  title={t('ja', 'meta.notFound.title')}
+  description={t('ja', 'meta.notFound.description')}
+  noindex
+  pageKind="notFound"
+  showReturnLinks={false}
+>
+  <h1 class="rainbow">{t('ja', 'notFound.heading')}</h1>
+  <p class="center">{t('ja', 'notFound.body')}</p>
+  <p class="center note" lang="en">{t('en', 'notFound.heading')}</p>
+  <div class="link-row">
+    <a class="button button--primary" href="/ja/home/">{t('ja', 'notFound.home')}</a>
+    <a class="button" href="/ja/ring/">{t('ja', 'notFound.ring')}</a>
+    <a class="button" href="/languages/">{t('ja', 'language.indexLink')}</a>
+  </div>
+  <p class="center small">
+    {t('ja', 'ring.rosterHeading')}:
+    {
+      LOCALE_TAGS.map((tag) => (
+        <a href={`/${tag}/ring/`} lang={tag}>{localeMeta(tag).autonym}</a>
+      ))
+    }
+  </p>
+</BaseLayout>

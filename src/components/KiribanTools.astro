@@ -1,0 +1,59 @@
+---
+import { t } from '../i18n';
+import { intlLocale } from '../i18n/locales';
+
+interface Props {
+  locale: string;
+}
+
+const { locale } = Astro.props;
+
+const config = {
+  locale,
+  intlLocale: intlLocale(locale),
+  catUrl: '/assets/cat/role-tea.svg',
+  labels: {
+    current: t(locale, 'counter.current'),
+    currentNone: t(locale, 'counter.currentNone'),
+    eligible: t(locale, 'counter.eligible'),
+    notEligible: t(locale, 'counter.notEligible'),
+    nextAfter: t(locale, 'counter.nextAfter'),
+    reissue: t(locale, 'counter.reissue'),
+    kiribanTitle: t(locale, 'counter.kiribanTitle'),
+    kiribanText: t(locale, 'counter.kiribanText'),
+    kiribanImageAlt: t(locale, 'counter.kiribanImageAlt'),
+    siteName: t(locale, 'site.name'),
+    download: t(locale, 'counter.download'),
+    error: t(locale, 'common.error'),
+  },
+};
+---
+
+<div class="panel" data-kiriban data-config={JSON.stringify(config)}>
+  <h2 class="section-title">{t(locale, 'counter.conditionsHeading')}</h2>
+  <ul>
+    <li>{t(locale, 'counter.condMultiple')}</li>
+    <li>{t(locale, 'counter.condRepeat')}</li>
+    <li>{t(locale, 'counter.cond1234')}</li>
+  </ul>
+  <p data-kiriban-current>{t(locale, 'counter.currentNone')}</p>
+  <p data-kiriban-eligibility hidden></p>
+  <p data-kiriban-next hidden></p>
+  <p class="js-only">
+    <button type="button" class="button button--primary" data-kiriban-reissue hidden>
+      {t(locale, 'counter.reissue')}
+    </button>
+  </p>
+  <div class="center js-only" data-kiriban-preview hidden>
+    <img class="card-image" data-kiriban-image alt="" />
+    <p>
+      <a class="button button--small" data-kiriban-download download>{t(locale, 'counter.download')}</a>
+    </p>
+  </div>
+  <p class="sr-only" role="status" aria-live="polite" data-kiriban-status></p>
+  <p class="note">{t(locale, 'kiriban.note')}</p>
+</div>
+
+<script>
+  import '../scripts/kiriban-page';
+</script>

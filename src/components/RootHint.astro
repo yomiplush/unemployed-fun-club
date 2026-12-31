@@ -1,0 +1,25 @@
+---
+import { t } from '../i18n';
+import { LOCALES, LOCALE_TAGS } from '../i18n/locales';
+
+const config = {
+  publishedTags: LOCALE_TAGS,
+  autonyms: Object.fromEntries(LOCALES.map((item) => [item.tag, item.autonym])),
+  storageKey: 'mushoku.locale.v1',
+  labels: {
+    detected: t('ja', 'language.detected'),
+    detectedLink: t('ja', 'language.detectedLink'),
+    saved: t('ja', 'language.saved'),
+    switchTo: t('ja', 'language.switchTo'),
+  },
+};
+---
+
+<div class="root-hint" data-root-hint data-config={JSON.stringify(config)} hidden>
+  <span data-root-hint-text></span>
+  <a href="#" data-root-hint-link></a>
+</div>
+
+<script>
+  import '../scripts/root-hint';
+</script>

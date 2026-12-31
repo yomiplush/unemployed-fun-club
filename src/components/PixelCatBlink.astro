@@ -1,0 +1,33 @@
+---
+import { PIXEL_CAT, PIXEL_COLORS } from '../data/pixel-cat';
+---
+
+<svg
+  class="blink-cat site-mark__cat"
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 16 16"
+  width="30"
+  height="30"
+  aria-hidden="true"
+  focusable="false"
+  shape-rendering="crispEdges"
+>
+  {
+    PIXEL_CAT.flatMap((row, rowIndex) =>
+      [...row].map((pixel, columnIndex) => {
+        const color = PIXEL_COLORS[pixel];
+        if (!color) return null;
+        return (
+          <rect
+            x={columnIndex}
+            y={rowIndex}
+            width="1"
+            height="1"
+            fill={color}
+            class={pixel === 'E' ? 'cat-eyes' : undefined}
+          />
+        );
+      }),
+    )
+  }
+</svg>

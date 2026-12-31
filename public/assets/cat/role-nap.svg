@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600" role="img" aria-label="A white fallen-angel cat curled up asleep on the Earth">
+  <title>Nap Captain — Unemployed-kun</title>
+  <!-- halo pillow above the head -->
+  <ellipse cx="300" cy="150" rx="120" ry="29" fill="none" stroke="#fff3a0" stroke-width="22" opacity="0.28"/>
+  <ellipse cx="300" cy="150" rx="120" ry="29" fill="none" stroke="#ffd23f" stroke-width="14"/>
+  <path d="M204 142 Q300 116 396 142" fill="none" stroke="#fff8cf" stroke-width="4" stroke-linecap="round" opacity="0.9"/>
+  <!-- wings -->
+  <g fill="#19192f" stroke="#0c0c1c" stroke-width="6" stroke-linejoin="round" transform="translate(0 60)">
+    <path d="M188 326 C160 302 118 288 74 288 C94 302 110 318 120 336 C96 332 78 334 60 342 C86 352 106 364 120 380 C98 384 80 392 66 406 C100 406 136 398 162 384 Z"/>
+    <path d="M412 326 C440 302 482 288 526 288 C506 302 490 318 480 336 C504 332 522 334 540 342 C514 352 494 364 480 380 C502 384 520 392 534 406 C500 406 464 398 438 384 Z"/>
+  </g>
+  <!-- Earth pillow -->
+  <g>
+    <circle cx="300" cy="505" r="88" fill="#2c63d9" stroke="#0b1a4d" stroke-width="7"/>
+    <path d="M246 452 C286 418 344 424 356 456 C330 478 280 478 252 500 Z" fill="#62d26f"/>
+    <path d="M356 512 C398 498 436 520 432 552 C410 578 366 574 342 550 Z" fill="#62d26f"/>
+    <path d="M248 542 C270 532 296 538 300 562 C282 578 258 578 242 562 Z" fill="#62d26f"/>
+    <ellipse cx="254" cy="442" rx="26" ry="10" fill="#ffffff" opacity="0.45" transform="rotate(-28 254 442)"/>
+  </g>
+  <!-- curled body -->
+  <ellipse cx="300" cy="390" rx="178" ry="102" fill="#fffdf7" stroke="#cfc9bb" stroke-width="7"/>
+  <path d="M300 322 C394 322 456 362 470 414 C418 470 182 470 130 414 C144 362 206 322 300 322 Z" fill="#fff7e6" opacity="0.5"/>
+  <!-- tail curled around the Earth -->
+  <path d="M438 452 C528 486 558 560 470 584 C400 602 330 592 274 568" fill="none" stroke="#cfc9bb" stroke-width="44" stroke-linecap="round"/>
+  <path d="M438 452 C528 486 558 560 470 584 C400 602 330 592 274 568" fill="none" stroke="#fffdf7" stroke-width="32" stroke-linecap="round"/>
+  <!-- ears -->
+  <path d="M188 268 L204 152 L282 222 Z" fill="#fffdf7" stroke="#cfc9bb" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M412 268 L396 152 L318 222 Z" fill="#fffdf7" stroke="#cfc9bb" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M210 246 L218 184 L264 226 Z" fill="#ffc3d2"/>
+  <path d="M390 246 L382 184 L336 226 Z" fill="#ffc3d2"/>
+  <!-- head -->
+  <ellipse cx="300" cy="305" rx="126" ry="100" fill="#fffdf7" stroke="#cfc9bb" stroke-width="7"/>
+  <!-- sleeping eyes -->
+  <path d="M216 300 Q240 318 264 300" fill="none" stroke="#24243a" stroke-width="10" stroke-linecap="round"/>
+  <path d="M336 300 Q360 318 384 300" fill="none" stroke="#24243a" stroke-width="10" stroke-linecap="round"/>
+  <ellipse cx="212" cy="340" rx="24" ry="12" fill="#ffc3d2" opacity="0.65"/>
+  <ellipse cx="388" cy="340" rx="24" ry="12" fill="#ffc3d2" opacity="0.65"/>
+  <path d="M292 332 Q300 324 308 332 Q300 342 292 332 Z" fill="#ff9bb5"/>
+  <path d="M300 339 Q290 350 280 339 M300 339 Q310 350 320 339" fill="none" stroke="#5a4a4a" stroke-width="4" stroke-linecap="round"/>
+  <g stroke="#cfc9bb" stroke-width="4" stroke-linecap="round" opacity="0.8">
+    <path d="M218 338 L150 328 M216 350 L146 352 M218 360 L152 374"/>
+    <path d="M382 338 L450 328 M384 350 L454 352 M382 360 L448 374"/>
+  </g>
+  <!-- paw on the Earth -->
+  <ellipse cx="386" cy="500" rx="44" ry="30" fill="#fffdf7" stroke="#cfc9bb" stroke-width="7"/>
+  <path d="M372 502 h3 M386 496 v12 M400 502 h3" stroke="#d8ccb8" stroke-width="4" stroke-linecap="round"/>
+  <!-- sleepy zzz -->
+  <g font-family="'Noto Sans JP','Noto Sans CJK JP',sans-serif" font-weight="700" fill="#fff7c8">
+    <text x="446" y="214" font-size="28">z</text>
+    <text x="474" y="184" font-size="36">z</text>
+    <text x="508" y="148" font-size="46">z</text>
+  </g>
+  <g fill="#fff3a0" opacity="0.9">
+    <path d="M96 210 l6 13 13 6 -13 6 -6 13 -6 -13 -13 -6 13 -6z"/>
+    <path d="M508 300 l5 11 11 5 -11 5 -5 11 -5 -11 -11 -5 11 -5z"/>
+  </g>
+</svg>

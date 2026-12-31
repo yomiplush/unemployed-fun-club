@@ -1,0 +1,41 @@
+---
+import { t } from '../i18n';
+import { escapeHtml } from '../lib/html';
+
+interface Props {
+  locale: string;
+}
+
+const { locale } = Astro.props;
+const haloHref = `/${locale}/attic/`;
+const teaHref = `/${locale}/tea/`;
+
+const link = (href: string, label: string, text: string) =>
+  `<a class="aa-link" href="${escapeHtml(href)}" aria-label="${escapeHtml(label)}">${escapeHtml(text)}</a>`;
+
+const html = [
+  `　　　　${link(haloHref, t(locale, 'entrance.haloAria'), '＿＿＿')}`,
+  `　　　　${link(haloHref, t(locale, 'entrance.haloAria'), '￣￣￣')}`,
+  '　　　 ∧＿∧',
+  '　　ʚ (´ー｀) ɞ',
+  `　　　/ ${link(teaHref, t(locale, 'entrance.mugAria'), 'つ旦O')}`,
+  '　　 と＿)＿)',
+].join('\n');
+---
+
+<div class="aa-wrap">
+  <p class="sr-only">{t(locale, 'entrance.aaDescription')}</p>
+  <pre class="aa aa--large" dir="ltr" data-aa set:html={html}></pre>
+  <a class="aa-fallback" href="/assets/aa/leader.svg" hidden>{t(locale, 'entrance.svgFallback')}</a>
+</div>
+
+<div class="mascot-links">
+  <span class="gold">{t(locale, 'entrance.leaderItems')}:</span>
+  <a href={haloHref}>{t(locale, 'entrance.halo')}</a>
+  <a href={teaHref}>{t(locale, 'entrance.mug')}</a>
+  <a href={`/${locale}/works/`}>{t(locale, 'entrance.works')}</a>
+</div>
+
+<script>
+  import '../scripts/aa';
+</script>

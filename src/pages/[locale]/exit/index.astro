@@ -1,0 +1,30 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Aa from '../../../components/Aa.astro';
+import { t } from '../../../i18n';
+import { localeStaticPaths } from '../../../i18n/locales';
+
+export function getStaticPaths() {
+  return localeStaticPaths();
+}
+const { locale } = Astro.props;
+---
+
+<BaseLayout
+  locale={locale}
+  title={t(locale, 'meta.exit.title')}
+  description={t(locale, 'meta.exit.description')}
+  pathSuffix="/exit/"
+  canonicalPath={`/${locale}/exit/`}
+>
+  <h1 class="rainbow">{t(locale, 'exit.heading')}</h1>
+  <p class="lead center">{t(locale, 'exit.message')}</p>
+  <Aa
+    pose="nap"
+    caption={t(locale, 'entrance.aaNapDescription')}
+    fallbackLabel={t(locale, 'entrance.svgFallback')}
+    large
+  />
+  <p class="center">{t(locale, 'exit.sleep')}</p>
+  <p class="note center">{t(locale, 'exit.note')}</p>
+</BaseLayout>

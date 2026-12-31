@@ -1,0 +1,25 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import EntranceContent from '../../components/EntranceContent.astro';
+import { t } from '../../i18n';
+import { localeStaticPaths } from '../../i18n/locales';
+
+export function getStaticPaths() {
+  return localeStaticPaths();
+}
+
+const { locale } = Astro.props;
+---
+
+<BaseLayout
+  locale={locale}
+  title={t(locale, 'meta.entrance.title')}
+  description={t(locale, 'meta.entrance.description')}
+  pathSuffix="/"
+  canonicalPath={`/${locale}/`}
+  showReturnLinks={false}
+  footerHalo
+  pageKind="page"
+>
+  <EntranceContent locale={locale} />
+</BaseLayout>

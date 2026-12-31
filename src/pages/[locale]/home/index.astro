@@ -1,0 +1,116 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Counter from '../../../components/Counter.astro';
+import Fishbone from '../../../components/Fishbone.astro';
+import JoinCard from '../../../components/JoinCard.astro';
+import CheerBox from '../../../components/CheerBox.astro';
+import { t } from '../../../i18n';
+import { localeStaticPaths } from '../../../i18n/locales';
+import { dailyJokeId } from '../../../lib/jokes';
+import { latestUpdates } from '../../../lib/updates';
+import { formatDate } from '../../../lib/format';
+
+export function getStaticPaths() {
+  return localeStaticPaths();
+}
+
+const { locale } = Astro.props;
+const updates = latestUpdates();
+const jokeId = dailyJokeId();
+const rules = [1, 2, 3].map((index) => t(locale, `home.rules.${index - 1}`));
+---
+
+<BaseLayout
+  locale={locale}
+  title={t(locale, 'meta.home.title')}
+  description={t(locale, 'meta.home.description')}
+  pathSuffix="/home/"
+  canonicalPath={`/${locale}/home/`}
+  showHqLink={false}
+  pageKind="page"
+>
+  <section class="home-hero" aria-labelledby="home-title">
+    <p class="home-hero__welcome">{t(locale, 'home.welcome')}</p>
+    <Counter locale={locale} />
+    <h1 class="rainbow home-hero__motto" id="home-title">{t(locale, 'home.tagline')}</h1>
+    <p class="home-hero__declaration">
+      {t(locale, 'home.declaration')}
+      <a href="https://nest.yomiplush.dev/twemoji/1f440.svg">👀</a>{' '}
+      <a href="https://nest.yomiplush.dev/tags/2027%E5%B9%B4%E3%81%AE%E7%9B%AE%E6%A8%99">
+        {t(locale, 'home.declarationTag')}
+      </a>
+    </p>
+    <nav aria-label={t(locale, 'home.menuHeading')}>
+      <ul class="menu">
+        <li><a href="#about">{t(locale, 'home.menuAbout')}</a></li>
+        <li><a href="#join">{t(locale, 'home.menuJoin')}</a></li>
+        <li><a href="#cheers">{t(locale, 'home.menuCheers')}</a></li>
+        <li><a href={`/${locale}/banners/`}>{t(locale, 'home.menuBanners')}</a></li>
+        <li><a href={`/${locale}/ring/`}>{t(locale, 'home.menuRing')}</a></li>
+        <li><a href={`/${locale}/admin/`}>{t(locale, 'home.menuAdmin')}</a></li>
+      </ul>
+    </nav>
+    <img
+      class="hero-art"
+      src="/assets/home-hero.svg"
+      alt={t(locale, 'home.heroAlt')}
+      width="600"
+      height="420"
+    />
+    <p class="lead">{t(locale, 'home.invite')}</p>
+    <p>
+      <a class="button button--primary" href="#join">{t(locale, 'home.cta')}</a>
+    </p>
+    <p class="note">{t(locale, 'home.noDues')}</p>
+    <p class="recruiting">{t(locale, 'home.recruiting')}</p>
+
+  </section>
+
+  <Fishbone />
+
+  <section aria-labelledby="news-heading">
+    <h2 class="section-title" id="news-heading">{t(locale, 'home.newsHeading')}</h2>
+    <p class="center note">{t(locale, 'home.newsNote')}</p>
+    {
+      updates.length > 0 ? (
+        <ul class="update-list">
+          {updates.map((entry) => (
+            <li>
+              <span class="date">{formatDate(locale, entry.date)}</span>
+              {entry.isNew && <span class="new-badge">{t(locale, 'common.newBadge')}</span>}
+              <br />
+              <span class="title">{t(locale, `updates.${entry.key}.title`)}</span>
+              <p>{t(locale, `updates.${entry.key}.body`)}</p>
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <p>{t(locale, 'home.newsNone')}</p>
+      )
+    }
+  </section>
+
+  <div class="today-joke">
+    <p class="today-joke__label">{t(locale, 'home.todayJoke')}</p>
+    <p class="today-joke__text">{t(locale, `jokes.items.${jokeId}`)}</p>
+  </div>
+
+  <section id="about" class="section-block">
+    <h2 class="rainbow">{t(locale, 'home.aboutHeading')}</h2>
+    <p>{t(locale, 'home.aboutBody')}</p>
+    <p>{t(locale, 'home.aboutBody2')}</p>
+    <p class="note">
+      <a href={`/${locale}/admin/`}>{t(locale, 'home.originLink')}</a>
+    </p>
+  </section>
+
+  <JoinCard locale={locale} />
+  <CheerBox locale={locale} />
+
+  <section id="rules" class="section-block">
+    <h2 class="rainbow">{t(locale, 'home.rulesHeading')}</h2>
+    <ol class="rule-list">
+      {rules.map((rule) => <li>{rule}</li>)}
+    </ol>
+  </section>
+</BaseLayout>

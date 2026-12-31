@@ -1,0 +1,41 @@
+---
+import { t } from '../i18n';
+import { hqPath } from '../lib/site';
+
+interface Props {
+  locale: string;
+  halo?: boolean;
+}
+
+const { locale, halo = false } = Astro.props;
+const copyright = t(locale, 'footer.copyright');
+const markIndex = copyright.indexOf('©');
+const before = markIndex >= 0 ? copyright.slice(0, markIndex) : copyright;
+const after = markIndex >= 0 ? copyright.slice(markIndex + 1) : '';
+const markAria = halo ? t(locale, 'entrance.copyrightAria') : t(locale, 'common.home');
+---
+
+<footer class="site-footer">
+  {
+    halo && (
+      <a class="footer-halo" href={`/${locale}/attic/`} aria-label={t(locale, 'entrance.haloAria')}>
+        <span aria-hidden="true">◯</span>
+      </a>
+    )
+  }
+  <p class="copyright">
+    {before}{markIndex >= 0 && (
+      <a href={hqPath(locale)} aria-label={markAria}>©</a>
+    )}{after}
+  </p>
+  <p>{t(locale, 'footer.recommended')}</p>
+  <p>{t(locale, 'footer.construction')}</p>
+  <p>{t(locale, 'jokes.items.footer')}</p>
+  <p>{t(locale, 'footer.poweredBy')}</p>
+  <nav class="footer-links" aria-label={t(locale, 'home.menuHeading')}>
+    <a href={`/${locale}/banners/`}>{t(locale, 'home.menuBanners')}</a>
+    <a href={`/${locale}/ring/`}>{t(locale, 'home.menuRing')}</a>
+    <a href="/languages/">{t(locale, 'language.indexLink')}</a>
+    <a href={`/${locale}/admin/`}>{t(locale, 'home.menuAdmin')}</a>
+  </nav>
+</footer>

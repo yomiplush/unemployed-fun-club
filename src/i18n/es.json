@@ -1,0 +1,593 @@
+{
+  "site": {
+    "name": "Club sin empleo",
+    "nameEn": "Unemployed Fun Club",
+    "shortName": "CLUB",
+    "tagline": "¡Que todos estemos felizmente desempleados, miau!",
+    "hashtag": "#2027Goals #2027年の目標",
+    "description": "¡Que todos estemos felizmente desempleados, miau! Un club multilingüe al que pueden unirse personas que trabajan, personas que buscan trabajo y personas que se toman un descanso. Únase y obtenga su propia tarjeta de membresía para gatos.",
+    "bannerAltSuffix": "sede"
+  },
+  "meta": {
+    "entrance": {
+      "title": "Club sin empleo 👀 La entrada está en algún lado",
+      "description": "¡Que todos estemos felizmente desempleados, miau! La entrada al Club sin empleo."
+    },
+    "home": {
+      "title": "Club sin empleo ☆彡 Cyber ​​HQ",
+      "description": "La Cyber ​​HQ del Club sin empleo. Cómo unirse, tarjetas de membresía para gatos, World Cheer Box y las reglas del club."
+    },
+    "trap": {
+      "title": "El centro de trabajo para gatos | club sin empleo",
+      "description": "¿Trajiste tu currículum? ¡Demasiado! Este es el Centro de Empleo Cat."
+    },
+    "exit": {
+      "title": "Cuídate | club sin empleo",
+      "description": "Me encantaría decirte que no te dejaré ir... pero ya has hecho suficiente hoy."
+    },
+    "attic": {
+      "title": "El ático del ángel caído | club sin empleo",
+      "description": "Habitación oculta: El ático del ángel caído. El enfoque que solías encontrar en esto quedaría bien en un currículum, miau."
+    },
+    "tea": {
+      "title": "El salón de té | club sin empleo",
+      "description": "Hasta que el té se enfríe, no hacer nada está bien, miau."
+    },
+    "kiriban": {
+      "title": "El Museo de Kiriban | club sin empleo",
+      "description": "Póngase un kiriban y llévese a casa una imagen de recuerdo con el número."
+    },
+    "works": {
+      "title": "En construcción | club sin empleo",
+      "description": "Finalización prevista: mañana. Progreso: 99%. El 1% restante queda para el yo de mañana."
+    },
+    "banners": {
+      "title": "Estante para pancartas | club sin empleo",
+      "description": "Banners del club sin empleo para cada idioma publicado. Llévalos a casa, miau."
+    },
+    "ring": {
+      "title": "El Club sin empleo WebRing | club sin empleo",
+      "description": "Un WebRing para todo el mundo. La lista de miembros y cómo unirse."
+    },
+    "ringMember": {
+      "title": "{title} | Club sin empleo WebRing",
+      "description": "Página de retransmisión WebRing para {title}."
+    },
+    "admin": {
+      "title": "Sala del administrador | Club sin empleo",
+      "description": "Por qué existe el club, cómo ponerse en contacto, privacidad y el libro de chistes de autodesprecio."
+    },
+    "languages": {
+      "title": "Idiomas del Mundo | club sin empleo",
+      "description": "Un índice de idiomas disponibles ahora y los idiomas que nos gustaría agregar."
+    },
+    "notFound": {
+      "title": "404 Página no encontrada | club sin empleo",
+      "description": "Página no encontrada, miau."
+    }
+  },
+  "common": {
+    "skip": "Saltar al contenido",
+    "backToEntrance": "De vuelta a la entrada",
+    "goToHq": "Directo a la sede",
+    "home": "sede",
+    "entrance": "Entrada",
+    "copy": "Copiar",
+    "copied": "Copiado, miau",
+    "copyFailed": "No se pudo copiar. Selecciona el texto y cópialo a mano, miau.",
+    "loading": "Cargando…",
+    "error": "Algo salió mal, miau",
+    "close": "Cerrar",
+    "cancel": "Cancelar",
+    "retry": "Intentar otra vez",
+    "save": "Ahorrar",
+    "newBadge": "NEW!",
+    "official": "OFICIAL",
+    "sample": "MUESTRA",
+    "officialEn": "OFFICIAL",
+    "sampleEn": "SAMPLE",
+    "noScript": "Active JavaScript para crear su tarjeta de membresía y usar Cheer Box. El texto principal todavía es legible.",
+    "externalNote": "Sitio externo",
+    "pageTop": "Volver arriba"
+  },
+  "language": {
+    "label": "Idiomas del mundo",
+    "go": "GO!",
+    "search": "Idiomas de búsqueda",
+    "searchPlaceholder": "Deutsch, alemán, ドイツ語, de, etc.",
+    "device": "Sugerido para tu dispositivo",
+    "recent": "Usado recientemente",
+    "all": "Todos los idiomas",
+    "more": "Mostrar más ({count} izquierda)",
+    "noResults": "No encontré nada, miau. Envíe una solicitud para agregarlo.",
+    "resultsCount": "resultados de {count}",
+    "status": {
+      "reviewed": "Revisado",
+      "machine": "Traducido automáticamente",
+      "translating": "Se busca traducción"
+    },
+    "optionLabel": "{autonym} ({name}) · {status}",
+    "autonymOnly": "{autonym}",
+    "selected": "Seleccionado",
+    "selectLabel": "Elija el idioma para mostrar",
+    "openList": "Abrir las sugerencias de idiomas",
+    "ariaList": "Sugerencias de idiomas",
+    "switchNote": "Cambia al idioma seleccionado en esta misma página, miau. Su elección de rol, fecha de emisión y número de visitante permanecen vigentes.",
+    "missingNote": "¿No ves tu idioma? Hágaselo saber a la sala del gerente, miau.",
+    "notTranslatedTitle": "{language} — se busca traducción",
+    "notTranslatedBody": "Lo siento, miau, {language} aún no está listo. En su lugar, puede elegir un idioma cercano, inglés o japonés.",
+    "fallback": "{language} (idioma más cercano)",
+    "english": "English",
+    "japanese": "日本語",
+    "stay": "Quédate en esta página",
+    "addRequest": "Solicitar un idioma",
+    "requestText": "Idioma que quieres añadir\nNombre nativo: \nRegión: \nSistema de escritura: \n",
+    "requestCopied": "Solicitar copia de texto, miau. Envíalo a través de la Sala del Gerente.",
+    "indexLink": "Ver todos los idiomas",
+    "staticIndex": "Índice de idiomas",
+    "devicesEmpty": "Ningún idioma coincide con tu dispositivo, miau.",
+    "detailsNote": "\"Mostrar más\" agrega 50 a la vez. La búsqueda siempre cubre todos los idiomas.",
+    "detected": "El idioma de su navegador es {language}.",
+    "detectedLink": "Leer en {language}",
+    "saved": "La última vez que usaste {language}.",
+    "switchTo": "Cambiar a {language}",
+    "viewOriginal": "Ver el original"
+  },
+  "footer": {
+    "recommended": "Se ve mejor a 800×600 o más, con espacio en tu corazón",
+    "construction": "Esta página estará en construcción por siempre.",
+    "poweredBy": "Desarrollado por Linux, Cloudflare y Desempleo. Hecho con amor y absolutamente sin salario.",
+    "copyright": "Copyright © 2027 Unemployed Fun Club."
+  },
+  "counter": {
+    "you": "Eres",
+    "suffix": "ángel caído para visitar.",
+    "valueLabel": "¡Bienvenido, ángel caído n.º {number}!",
+    "loading": "Despertando el mostrador…",
+    "sleeping": "El mostrador está tomando una siesta ahora mismo.",
+    "total": "Huellas hasta ahora: {total}",
+    "nextKiriban": "Siguiente kiriban: {number}. Atropellar y darse a la fuga está bien (risas)",
+    "nextKiribanNone": "El próximo kiriban aún está indeciso.",
+    "conditionsHeading": "Condiciones de Kiriban",
+    "condMultiple": "Un múltiplo de 100",
+    "condRepeat": "Tres o más dígitos, todos iguales",
+    "cond1234": "1234",
+    "kiribanTitle": "¡KIRIBÁN! ¡Lo acertaste!",
+    "kiribanText": "Llévate este gato a casa como recuerdo.",
+    "kiribanImageAlt": "Imagen de recuerdo de Kiriban para {number}",
+    "reissue": "Reemitir el souvenir PNG",
+    "current": "Número de esta pestaña: {number}",
+    "currentNone": "Esta pestaña aún no tiene un número.",
+    "eligible": "¡Le diste a un kiriban! Puedes reeditar la imagen de recuerdo.",
+    "notEligible": "El número de esta pestaña no es un kiriban.",
+    "nextAfter": "Siguiente kiriban: {number}.",
+    "note": "Los números se rellenan con ceros hasta llegar a seis dígitos. Nunca se acortan siete o más dígitos.",
+    "explanation": "Esto cuenta las visitas a la página por pestaña. Está separado del conteo de miembros o porristas.",
+    "kiriKita": "{number} ｷﾀ━━(ﾟ∀ﾟ)━━!!",
+    "download": "Guarda la imagen de recuerdo."
+  },
+  "jokes": {
+    "dailyHeading": "el pensamiento de hoy",
+    "allHeading": "Libro de chistes de autodesprecio",
+    "items": {
+      "announce": "El servidor funciona las 24 horas del día, los 365 días del año. El gerente no.",
+      "leader": "Mi historial de trabajo está en blanco, pero mi GitHub está en verde...",
+      "outage": "La conexión con la motivación laboral se ha agotado.",
+      "recovery": "El reinicio del servidor fue exitoso. La motivación laboral no se recuperó.",
+      "language": "Plurilingüe. Idioma desempleado aún no disponible.",
+      "feedback": "Recibimos comentarios: \"Si tienes tiempo para construir este sitio, consigue un trabajo\". Actualmente estamos desarrollando la capacidad de argumentar en varios idiomas.",
+      "footer": "Se suponía que este sitio cerraría tan pronto como encontrara trabajo, pero ahora se espera que funcione a largo plazo."
+    },
+    "locations": {
+      "announce": "Aviso del gerente",
+      "leader": "Las divagaciones del líder",
+      "outage": "Informe de interrupción ficticio",
+      "recovery": "Informe de recuperación ficticio",
+      "language": "Debajo del selector de idioma",
+      "feedback": "Comentarios al gerente",
+      "footer": "Pie de página"
+    }
+  },
+  "status": {
+    "title": "Las estadísticas del entrenador (todos los chistes)",
+    "job": "Ocupación",
+    "jobValue": "404 Not Found",
+    "money": "Ahorros",
+    "moneyValue": "403 Forbidden",
+    "credit": "Credibilidad social",
+    "creditValue": "502 Bad Gateway",
+    "motivation": "Motivación laboral",
+    "motivationValue": "0%",
+    "sleep": "Dormir",
+    "sleepValue": "120%",
+    "skill": "Habilidades",
+    "skillValue": "Overqualified",
+    "future": "Perspectivas de futuro",
+    "futureValue": "Under Construction",
+    "note": "Todas las cifras son bromas."
+  },
+  "diary": {
+    "title": "El diario del líder",
+    "note": "Un registro de cambios ficticio, mantenido separado del real.",
+    "entries": [
+      "Año Nuevo　Fundé el Club sin empleo. Registré la búsqueda de empleo como un Issue de GitHub.",
+      "Al día siguiente　Encontré un fallo más urgente: «la taza está vacía».",
+      "Tercer día　Preparé té. El primer Issue se cerró como wontfix."
+    ]
+  },
+  "auth": {
+    "title": "Verificación de desempleo (solo por diversión)",
+    "note": "Un extra opcional, miau. Nada de lo que usted marca se guarda o envía, y no es una condición para unirse.",
+    "robot": "no soy un robot",
+    "employee": "yo tampoco soy empleado",
+    "button": "Verificar y tomar una siesta",
+    "result": "El examinador está dormido, así que todos pasan."
+  },
+  "updates": {
+    "designV3": {
+      "title": "Se agregó el documento de diseño v3.0.",
+      "body": "El documento de diseño integrado para dsh web."
+    },
+    "release": {
+      "title": "Sitio implementado",
+      "body": "La entrada, la sede, la tarjeta de membresía, el palco, los carteles y el WebRing están disponibles."
+    },
+    "initial": {
+      "title": "Repositorio iniciado",
+      "body": "Abierto el repositorio del Club sin empleo."
+    }
+  },
+  "entrance": {
+    "welcome": "☆彡 ¡Bienvenidos a la página de inicio del Club sin empleo! ☆彡",
+    "intro": "Este es un lugar de encuentro para gente que se va a poner seria a partir de mañana.",
+    "warning": "Trolls, doxxers, personas que obligan a otros a trabajar y el padre del gerente, por favor absténganse.",
+    "enter": "【 ENTER 】",
+    "exit": "【 EXIT 】",
+    "enterAria": "Gran ENTRADA. Ir al Centro de Trabajo Cat",
+    "exitAria": "SALIDA. Ver una cara dormida y tomar un descanso",
+    "skipPlay": "Sáltate los juegos y ve a la sede",
+    "hintsTitle": "Consejo para la entrada",
+    "hintText": "En algún lugar cerca de los derechos de autor, hay un pequeño anillo más...",
+    "copyrightAria": "La entrada real: a Cyber ​​HQ",
+    "leaderAlt": "Desempleado-kun, un líder gato ángel caído blanco con un halo dorado y una taza de té",
+    "leaderItems": "Las pertenencias del líder.",
+    "halo": "aureola dorada",
+    "mug": "Taza para té",
+    "number": "Número de visitante",
+    "haloAria": "Aureola dorada. A la habitación oculta, el ático del ángel caído.",
+    "mugAria": "Taza para té. Al salón de té",
+    "numberAria": "Número de visitante. Al Museo de Kiriban",
+    "works": "Bajo signo de construcción",
+    "worksAria": "Cartel de obras. A la página de obras",
+    "hqDirect": "Directo a la sede cibernética",
+    "aaDescription": "Arte ASCII: un gato blanco con un halo dorado y una taza de té",
+    "aaWelcomeDescription": "Arte ASCII: un gato blanco que te recibe con una estrella",
+    "aaKiribanDescription": "Arte ASCII: un gato blanco celebrando con los brazos en alto",
+    "aaNapDescription": "Arte ASCII: un gato blanco acurrucado dormido",
+    "aaSimpleDescription": "Arte de gato ASCII simple",
+    "svgFallback": "Para dispositivos donde los anchos ASCII se rompen, aquí hay el mismo arte que un SVG"
+  },
+  "home": {
+    "welcome": "☆彡 ¡Bienvenidos a la página de inicio del Club sin empleo! ☆彡",
+    "tagline": "¡Que todos estemos felizmente desempleados, miau!",
+    "declaration": "¡Estamos llevando el Club sin empleo a todo el mundo!",
+    "declarationTag": "#2027Goals",
+    "declarationAria": "Abra la página de etiquetas de objetivos de 2027",
+    "invite": "¿Te sobra una pata? Únete, tengas trabajo o no.",
+    "cta": "Únete al club",
+    "noDues": "Sin cuotas. No se requiere asistencia.",
+    "issued": "Bienvenido a bordo. Eso es todo por hoy.",
+    "menuHeading": "menú de la sede",
+    "menuAbout": "Cómo unirse",
+    "menuJoin": "Oficina de tarjetas de membresía",
+    "menuCheers": "Caja de ánimos del mundo",
+    "menuBanners": "Estante para pancartas",
+    "menuRing": "Club sin empleo WebRing",
+    "menuAdmin": "Sala del administrador",
+    "recruiting": "★ Buscando intercambios de enlaces ★　Tanto los miembros como el manager están durmiendo la siesta actualmente.",
+    "todayJoke": "el pensamiento de hoy",
+    "newsHeading": "Registro de cambios",
+    "newsNote": "Sólo se enumeran las fechas de actualización reales.",
+    "newsNone": "Aún no hay actualizaciones.",
+    "aboutHeading": "Cómo unirse",
+    "aboutBody": "El Club sin empleo es un lugar de encuentro entre gente que trabaja, gente que busca trabajo y gente que se toma un descanso. No preguntamos su trabajo, ingresos, nombre o dónde vive.",
+    "aboutBody2": "Desde el enlace directo a tu tarjeta de socio: 30 segundos o menos. Sin cuotas, sin asistencia.",
+    "joinHeading": "Oficina de tarjetas de membresía",
+    "joinNote": "Elija un rol y emita su tarjeta. Sin cuenta, sin envío al servidor.",
+    "rulesHeading": "Tres reglas del club",
+    "rules": [
+      "Usted pertenece aquí con o sin un puesto de trabajo.",
+      "Que cada uno elija cuándo trabajar o descansar.",
+      "Si alguien está descansando, cúbrele con una manta."
+    ],
+    "heroAlt": "Un gato blanco ángel caído durmiendo con un halo dorado como almohada, junto a un cono de tráfico en construcción",
+    "worksLink": "Ver el cartel en construcción.",
+    "originLink": "La historia del origen del club está en la Sala del administrador.",
+    "footerNote": "Esta página estará en construcción por siempre."
+  },
+  "card": {
+    "heading": "Oficina de tarjetas de membresía",
+    "intro": "Elige un rol y obtén tu tarjeta de membresía para gatos. Sin cuenta, sin envío al servidor, miau.",
+    "roleLegend": "Elige un rol",
+    "roles": {
+      "nap": {
+        "name": "Capitán de la Siesta",
+        "english": "Nap Captain",
+        "pose": "Acurrucado con la Tierra de almohada",
+        "firstTask": "Mi primera tarea es dormir la siesta."
+      },
+      "tea": {
+        "name": "Mayordomo del Té",
+        "english": "Tea Steward",
+        "pose": "Sosteniendo una taza de té con ambas patas.",
+        "firstTask": ""
+      },
+      "cheer": {
+        "name": "Capitán de los Ánimos",
+        "english": "Cheer Captain",
+        "pose": "Sosteniendo un megáfono al revés",
+        "firstTask": ""
+      },
+      "watch": {
+        "name": "Compañero Silencioso",
+        "english": "Quiet Companion",
+        "pose": "Extendiendo una manta a su lado",
+        "firstTask": ""
+      }
+    },
+    "issue": "Emitir mi tarjeta",
+    "issueAgain": "Volver a crear mi tarjeta",
+    "issuing": "Preparando tu tarjeta…",
+    "termLabel": "Periodo",
+    "termValue": "Mientras quieras",
+    "issuedOn": "Emitido el",
+    "cardTitle": "Tarjeta de socio del Club sin empleo",
+    "sampleAria": "Ejemplo de tarjeta de membresía: {role}",
+    "issuedAria": "Tarjeta de membresía emitida: {role}",
+    "imageAlt": "Tarjeta de membresía {role}",
+    "sampleNote": "Esta es una muestra. Una vez emitida, recibirás una tarjeta con la fecha de hoy.",
+    "issuedNote": "Emitido, miau. Guarda la imagen y ponla donde quieras.",
+    "htmlHeading": "Contenido de la tarjeta",
+    "savePng": "Salvar el imagen",
+    "openImage": "Abrir imagen (mantenga presionada para guardar)",
+    "share": "Compartir",
+    "shareDialogTitle": "Revisa el texto y la imagen de tu publicación.",
+    "shareConfirm": "Abrir la hoja para compartir",
+    "sharePreviewAlt": "Tarjeta de membresía para compartir",
+    "copyPost": "Copiar texto",
+    "postWithTask": "Me uní al Club sin empleo como {role}. {firstTask} 🐾\n{tagline} {hashtag}",
+    "postWithoutTask": "Me uní al Club sin empleo como {role}. 🐾\n{tagline} {hashtag}",
+    "shareTitle": "Mi tarjeta de socio del Club sin empleo",
+    "shareUnsupported": "Este dispositivo no puede abrir la hoja para compartir, miau. Guarde la imagen y copie el texto en su lugar.",
+    "shareFailed": "Compartir no funcionó, miau. Tu tarjeta todavía está aquí.",
+    "savedNotice": "Guardó su tarjeta de membresía en este dispositivo.",
+    "saveFailed": "No se pudo guardar en este dispositivo, miau. Guarde la imagen antes de cerrar esta pantalla.",
+    "clear": "Eliminar la tarjeta de membresía en este dispositivo",
+    "clearWarning": "Esto solo elimina el registro en este dispositivo. Las imágenes guardadas y las publicaciones compartidas permanecen.",
+    "cleared": "Se eliminó la tarjeta de membresía en este dispositivo.",
+    "fontPending": "La fuente aún se está preparando. Espere un momento y presione nuevamente.",
+    "storageNote": "La información de su tarjeta de membresía solo se guarda en este dispositivo.",
+    "saveHint": "Si su dispositivo no guarda el PNG, abra la imagen y mantenga presionada para guardar.",
+    "roleLabel": "Role"
+  },
+  "cheers": {
+    "heading": "Caja de ánimos del mundo",
+    "tagline": "Para alguien que está superando el día de hoy.",
+    "totalLabel": "Ánimos recibidos hasta ahora",
+    "firstPaw": "Sé la primera huella.",
+    "send": "Enviar un ánimo",
+    "sending": "Envío…",
+    "success": "Tu ánimo llegó a la Caja de ánimos del mundo.",
+    "error": "No pudimos confirmar que llegó.",
+    "retry": "Vuelve a intentarlo con las mismas palabras.",
+    "chooseLabel": "palabras para enviar",
+    "kinds": {
+      "rest": "Está bien descansar hoy.",
+      "tea": "Te preparé un poco de té.",
+      "here": "Me alegro que estés aquí."
+    },
+    "staticHeading": "Llévate un poco de ánimo a casa",
+    "staticBody": "La caja de ánimos de este sitio está durmiendo ahora mismo. Llévate las palabras contigo.",
+    "copyPhrase": "Copiar",
+    "copiedPhrase": "Copiado, miau",
+    "copyPhraseAria": "Copiar “{kind}”",
+    "loading": "Cargando saludos...",
+    "loadFailed": "No se pudieron cargar los conteos, miau. Aún puedes llevarte las palabras contigo.",
+    "rateLimited": "Tómate un breve descanso, miau. Puede volver a intentarlo desde {time}.",
+    "count": "{count}",
+    "kindCount": "“{kind}”: {count}",
+    "totalValue": "Ánimos recibidos hasta ahora: {count}",
+    "privacyLink": "Privacidad",
+    "apiNote": "Puedes enviar sin tarjeta de socio. Sólo se cuentan las frases fijas.",
+    "youSent": "Enviado, miau."
+  },
+  "banners": {
+    "heading": "Estante para pancartas",
+    "intro1": "¡Enlazar es gratis! Es mejor llevarse las pancartas a casa, miau. Por favor, no hagas hotlinks.",
+    "intro2": "¡También es bienvenido colocar un cartel! ¿Quieres unirte al ring? Consulte las instrucciones a continuación.",
+    "generalHeading": "pancartas de enlace",
+    "sizeLabel": "{w}×{h}px",
+    "originalLabel": "tamaño completo",
+    "enlargedLabel": "Vista previa ampliada",
+    "enlargedNote": "La vista previa ampliada no es el archivo de distribución. Guarde la imagen en tamaño completo con el botón Guardar.",
+    "save": "Ahorrar",
+    "saveFile": "Guardar como {size}.png",
+    "htmlHeading": "HTML",
+    "copyHtml": "Copiar HTML",
+    "copyHtmlAria": "Copie HTML para el banner {size}",
+    "copied": "Copiado, miau",
+    "copyFailed": "No se pudo copiar. Seleccione el campo y cópielo a mano.",
+    "linkTarget": "Enlaces a: la entrada en {language}",
+    "fileNote": "Guarde la imagen como {file} en la misma carpeta que su HTML.",
+    "bannerAlt": "Sede {name}",
+    "universalHeading": "Banner compartido sin texto",
+    "universalNote": "Un cartel en forma de gato y globo terráqueo para idiomas que aún no hemos traducido.",
+    "ringSectionHeading": "Para miembros de WebRing",
+    "ringIntro": "Elija la ID fija de su sitio para obtener el código. Solo puede elegir entre nombres de sitios registrados.",
+    "ringSelect": "Sitio registrado",
+    "ringNone": "Aún no hay sitios en el ring.",
+    "ringNotMember": "Este sitio no está en el ring. Consulte la página de la lista para saber cómo unirse.",
+    "ringCodeHeading": "código para insertar",
+    "ringFileNote": "Guarde la imagen como 200x40.png en la misma carpeta que su HTML.",
+    "joinLink": "Cómo unirse",
+    "ringActiveOnly": "Sólo se pueden seleccionar sitios activos.",
+    "bannerLanguage": "{language}",
+    "sectionLanguageNote": "Muestras y textos para cada idioma."
+  },
+  "ring": {
+    "heading": "Club sin empleo WebRing",
+    "lead": "Un anillo para todo el mundo, no dividido por idiomas. Puede filtrar la lista por idioma.",
+    "rosterHeading": "Lista",
+    "filterLabel": "Filtrar por idioma",
+    "filterAll": "Todo",
+    "empty": "¡Se busca sitio fundador!",
+    "emptyBody": "Ningún sitio se ha unido todavía, miau. Todavía puedes llevarte una pancarta a casa hoy.",
+    "siteCount": "Sitios {count}",
+    "status": {
+      "active": "Abierto",
+      "paused": "descansando"
+    },
+    "languagesLabel": "Idiomas",
+    "openSite": "sitio abierto",
+    "joinHeading": "Cómo unirse",
+    "joinSteps": {
+      "step1": "Envíe el nombre del sitio, la URL HTTPS pública y los idiomas al administrador.",
+      "step2": "El administrador verifica la solicitud y el destino y luego emite una identificación fija.",
+      "step3": "Coloque el código emitido en su sitio. El manager lo revisa y te agrega a la lista.",
+      "step4": "Los cambios, pausas y salidas utilizan el mismo contacto. Los datos de contacto nunca aparecen en la lista."
+    },
+    "contact": "Contacta con el gerente",
+    "contactPending": "Próximamente inscripción",
+    "contactNote": "Los datos de contacto nunca se incluyen en la lista pública.",
+    "codeHeading": "código para insertar",
+    "codeLink": "Puede crear su código de inserción en Banner Shelf.",
+    "ringNavLabel": "Club sin empleo WebRing",
+    "prev": "← Anterior",
+    "next": "Siguiente →",
+    "random": "Aleatorio",
+    "roster": "Lista",
+    "memberLink": "Ir a {title}",
+    "notFound": "No se encontró ningún sitio con esa identificación, miau. Puede que esté pausado o que se haya ido.",
+    "backToRoster": "Volver a la lista",
+    "redirecting": "Redirigiendo…",
+    "redirectNote": "Si no se mueve, abra el destino a continuación.",
+    "destinationLink": "Destino abierto",
+    "endWrap": "En cada extremo, se enrolla hacia el otro lado.",
+    "onlySelf": "No hay otros sitios, por lo que regresará a la sede.",
+    "randomNote": "Selecciones aleatorias con la misma probabilidad de todos excepto de este sitio.",
+    "languageFilterEmpty": "Aún no hay sitios en este idioma, miau.",
+    "backToEntrance": "De vuelta a la entrada"
+  },
+  "admin": {
+    "heading": "Sala del administrador",
+    "lead": "Todo aquí es público. Aquí no se guardan secretos, miau.",
+    "originHeading": "¿Por qué existe este club?",
+    "originBody": "Nuestro objetivo para 2027 es brindarles a todos, en todas partes, un amigo que diga: \"Está bien tomarse un descanso hoy\".",
+    "originBody2": "El Club sin empleo es un primer paso: un lugar de encuentro para personas que trabajan, buscan trabajo o se toman un descanso.",
+    "linksHeading": "Enlace",
+    "linksBody": "Los carteles son tuyos para llevártelos a casa. Por favor, no hagas hotlinks. Banner Shelf tiene un código listo para usar.",
+    "bannerLink": "Al estante de pancartas",
+    "contactHeading": "Unirse, cambiar o abandonar",
+    "contactBody": "Las aplicaciones de Ring, los cambios de nombre del sitio/URL/idioma, pausas y salidas pasan por este contacto. Los datos de contacto no se muestran en la lista pública.",
+    "contactPending": "Próximamente inscripción",
+    "privacyHeading": "Privacidad",
+    "privacyItems": [
+      "La función de la tarjeta de membresía y la fecha de emisión se guardan en el almacenamiento local de este dispositivo. La elección de rol antes de la emisión se guarda solo en la pestaña.",
+      "La elección del idioma se guarda en localStorage; Los números de visita y los ID de porristas no enviados se guardan en sessionStorage.",
+      "El contador de visitantes envía una identificación de visita aleatoria. Los recibos se eliminan después de 48 horas; sólo queda el número acumulado.",
+      "Cheer Box recibe solo la ID de frase fija y una ID de envío. Los recibos se eliminan después de 48 horas; sólo quedan los recuentos acumulativos de tres frases.",
+      "Su dirección IP se utiliza temporalmente para limitar la velocidad. No está escrito en registros de aplicaciones persistentes.",
+      "Los registros de acceso mantenidos por el proveedor de alojamiento siguen la política de ese proveedor.",
+      "No se utilizan análisis, anuncios, inicios de sesión ni publicaciones de formato libre."
+    ],
+    "counterHeading": "Acerca del contador del ángel caído",
+    "languageStatsHeading": "Cobertura lingüística medida",
+    "languageStats": "Idiomas de búsqueda {searchable} / Revisado {reviewed} / Traducido automáticamente {machine} / Se busca traducción {translating}",
+    "languageStatsUpdated": "Actualizado: {date}",
+    "languageSource": "Datos de origen: {source} ({version})",
+    "requestHeading": "¿Quieres agregar un idioma?",
+    "requestBody": "Si falta un idioma, copie la plantilla de solicitud (autónimo, región, escritura opcional) y envíela a través del contacto.",
+    "requestCopy": "Solicitud de copia",
+    "jokesHeading": "Libro de chistes de autodesprecio",
+    "jokeLocation": "Mostrado en: {location}",
+    "statusHeading": "Las estadísticas del entrenador (chistes)",
+    "diaryHeading": "El diario del líder",
+    "authHeading": "Verificación de desempleo (solo por diversión)",
+    "updatesHeading": "Registro de cambios reales",
+    "updatesNote": "Sólo se enumeran las fechas de actualización reales.",
+    "newsNone": "Aún no hay actualizaciones.",
+    "backTop": "Volver arriba"
+  },
+  "trap": {
+    "heading": "El Centro de Empleo para Gatos",
+    "resumeQuestion": "¿Trajiste tu currículum?",
+    "strong": "¡Qué lástima! Este es el Centro de Empleo para Gatos.",
+    "job": "Apertura de hoy: Cuidador de manchas solares calentado, 1 posición",
+    "hours": "Horario: hasta que llega el gato. Paga: el derecho a ceder tu asiento",
+    "back": "Rompe el currículum y regresa.",
+    "toHq": "Ir directamente a la sede",
+    "note": "El chiste termina en esta página, miau. Sin selector de archivos, sin transferencia a sitios de trabajo, sin información personal."
+  },
+  "exit": {
+    "heading": "Cuidarse",
+    "message": "Me encantaría decirte que no te dejaré ir... pero ya has hecho suficiente hoy.",
+    "sleep": "Disfruta de la cara dormida...",
+    "note": "Retroceder y cerrar la pestaña no están bloqueados."
+  },
+  "attic": {
+    "heading": "El ático del ángel caído",
+    "secret": "La concentración que usaste para encontrar esto se vería bien en un currículum, miau.",
+    "bannerText": "Desván del ángel",
+    "bannerAlt": "Estandarte dorado limitado del ático del ángel caído",
+    "saveBanner": "Guarde el banner limitado",
+    "note": "Esta es una página pública que cualquiera puede leer, miau. Aquí no hay secretos."
+  },
+  "tea": {
+    "heading": "El salón de té",
+    "message": "Hasta que el té se enfríe, no hacer nada está bien, miau.",
+    "refill": "Rellenar",
+    "refilled": "El vapor sube, miau.",
+    "steamLabel": "Vapor",
+    "note": "Pulsa recargar y el vapor sube una vez."
+  },
+  "kiriban": {
+    "heading": "El Museo de Kiriban",
+    "intro": "Póngase un kiriban y llévese a casa una imagen de recuerdo con el número.",
+    "note": "La imagen de recuerdo se hace en este dispositivo. Guardarlo no agrega otra visita."
+  },
+  "works": {
+    "heading": "Under Construction",
+    "completion": "Finalización prevista: mañana",
+    "progressLabel": "Progreso",
+    "progressValue": "99%",
+    "remaining": "El 1% restante queda para el yo de mañana.",
+    "note": "Siempre en construcción."
+  },
+  "languages": {
+    "heading": "Idiomas del mundo",
+    "intro": "Un índice de idiomas que puede leer y los idiomas que nos gustaría agregar.",
+    "published": "Disponible ahora",
+    "publishedNote": "Idiomas con el texto completo listo.",
+    "other": "subiendo",
+    "otherNote": "Aún no hay mensajes de texto, pero puedes solicitarlos.",
+    "statusLabel": "Estado",
+    "count": "resultados de {count}",
+    "searchNote": "Utilice la página de búsqueda de su navegador para buscar.",
+    "requestHeading": "¿Quieres agregar un idioma?",
+    "requestBody": "Si falta un idioma, copie la plantilla de solicitud (autónimo, región, escritura opcional) y envíela a través del contacto.",
+    "requestCopy": "Solicitud de copia",
+    "contact": "Contacta con el gerente",
+    "contactPending": "Próximamente inscripción",
+    "searchableStat": "Idiomas buscables: {count}",
+    "backToIndex": "De vuelta a la entrada",
+    "detectedHeading": "El idioma de tu navegador",
+    "detectedAction": "Leer en {language}",
+    "signVideoNote": "Los vídeos en lengua de signos aún no están disponibles, miau. Son independientes de la traducción de texto y aparecerán más adelante."
+  },
+  "notFound": {
+    "heading": "Página no encontrada, miau",
+    "body": "Verifique la URL o busque en la lista.",
+    "home": "A la sede",
+    "ring": "A la lista del ring"
+  }
+}

@@ -1,0 +1,22 @@
+---
+import { AA_POSES, type AaPose } from '../data/aa';
+
+interface Props {
+  pose: AaPose;
+  caption: string;
+  fallbackLabel: string;
+  large?: boolean;
+}
+
+const { pose, caption, fallbackLabel, large = false } = Astro.props;
+const text = AA_POSES[pose];
+---
+
+<div class="aa-wrap">
+  <pre class={large ? 'aa aa--large' : 'aa'} dir="ltr" role="img" aria-label={caption} data-aa>{text}</pre>
+  <a class="aa-fallback" href={`/assets/aa/${pose}.svg`} hidden>{fallbackLabel}</a>
+</div>
+
+<script>
+  import '../scripts/aa';
+</script>

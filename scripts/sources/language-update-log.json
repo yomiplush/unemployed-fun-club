@@ -1,0 +1,59 @@
+[
+  {
+    "date": "2026-12-31T12:41:42.500Z",
+    "total": 7088,
+    "counts": {
+      "searchable": 7088,
+      "reviewed": 6,
+      "machine": 0,
+      "translating": 7082,
+      "autonymKnown": 246
+    },
+    "addedCount": 7088,
+    "removedCount": 0,
+    "added": [],
+    "removed": [],
+    "statusChanges": [],
+    "ianaFileDate": "2026-12-29",
+    "cldrVersion": "49.0.0"
+  },
+  {
+    "date": "2026-12-31T13:13:09.155Z",
+    "total": 7088,
+    "counts": {
+      "searchable": 7088,
+      "reviewed": 2,
+      "machine": 4,
+      "translating": 7082,
+      "autonymKnown": 246
+    },
+    "addedCount": 0,
+    "removedCount": 0,
+    "added": [],
+    "removed": [],
+    "statusChanges": [
+      {
+        "tag": "pt-BR",
+        "from": "reviewed",
+        "to": "machine"
+      },
+      {
+        "tag": "ko",
+        "from": "reviewed",
+        "to": "machine"
+      },
+      {
+        "tag": "zh-Hans",
+        "from": "reviewed",
+        "to": "machine"
+      },
+      {
+        "tag": "es",
+        "from": "reviewed",
+        "to": "machine"
+      }
+    ],
+    "ianaFileDate": "2026-12-29",
+    "cldrVersion": "49.0.0"
+  }
+]

@@ -1,0 +1,38 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ConstructionCone from '../../../components/ConstructionCone.astro';
+import { t } from '../../../i18n';
+import { localeStaticPaths } from '../../../i18n/locales';
+
+export function getStaticPaths() {
+  return localeStaticPaths();
+}
+const { locale } = Astro.props;
+---
+
+<BaseLayout
+  locale={locale}
+  title={t(locale, 'meta.works.title')}
+  description={t(locale, 'meta.works.description')}
+  pathSuffix="/works/"
+  canonicalPath={`/${locale}/works/`}
+>
+  <h1 class="rainbow">{t(locale, 'works.heading')}</h1>
+  <ConstructionCone label={t(locale, 'works.heading')} />
+  <p class="center lead">{t(locale, 'works.completion')}</p>
+  <p class="center">
+    {t(locale, 'works.progressLabel')} {t(locale, 'works.progressValue')}
+  </p>
+  <div
+    class="progress"
+    role="progressbar"
+    aria-valuemin="0"
+    aria-valuemax="100"
+    aria-valuenow="99"
+    aria-label={t(locale, 'works.progressLabel')}
+  >
+    <div class="progress__bar"></div>
+  </div>
+  <p class="center">{t(locale, 'works.remaining')}</p>
+  <p class="note center">{t(locale, 'works.note')}</p>
+</BaseLayout>

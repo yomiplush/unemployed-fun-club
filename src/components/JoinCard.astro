@@ -1,0 +1,206 @@
+---
+import { t } from '../i18n';
+import { intlLocale } from '../i18n/locales';
+import { SITE_URL, isShareableOrigin } from '../lib/site';
+
+interface Props {
+  locale: string;
+}
+
+const { locale } = Astro.props;
+const roleIds = ['nap', 'tea', 'cheer', 'watch'] as const;
+const roles = roleIds.map((id) => ({
+  id,
+  name: t(locale, `card.roles.${id}.name`),
+  english: t(locale, `card.roles.${id}.english`),
+  pose: t(locale, `card.roles.${id}.pose`),
+  firstTask: t(locale, `card.roles.${id}.firstTask`),
+}));
+const firstRole = roles[0];
+const showEnglishTerm = locale !== 'en';
+const officialLabel = t(locale, 'common.official');
+const officialEn = t(locale, 'common.officialEn');
+const sampleLabel = t(locale, 'common.sample');
+const sampleEn = t(locale, 'common.sampleEn');
+const sampleMarkup = sampleLabel === sampleEn ? sampleLabel : `${sampleLabel} / ${sampleEn}`;
+const officialMarkup = officialLabel === officialEn ? officialLabel : `${officialLabel} / ${officialEn}`;
+
+const config = {
+  locale,
+  intlLocale: intlLocale(locale),
+  cardStorageKey: 'mushoku.card.v1',
+  roleStorageKey: 'mushoku.role.v1',
+  cardUrlBase: '/assets/cat/role-',
+  shareOrigin: SITE_URL,
+  shareUrlAllowed: isShareableOrigin(SITE_URL),
+  localePath: `/${locale}/`,
+  roles,
+  labels: {
+    issue: t(locale, 'card.issue'),
+    issueAgain: t(locale, 'card.issueAgain'),
+    issuing: t(locale, 'card.issuing'),
+    termLabel: t(locale, 'card.termLabel'),
+    termValue: t(locale, 'card.termValue'),
+    termLabelEn: t('en', 'card.termLabel'),
+    termValueEn: t('en', 'card.termValue'),
+    issuedOn: t(locale, 'card.issuedOn'),
+    cardTitle: t(locale, 'card.cardTitle'),
+    roleLabel: t(locale, 'card.roleLabel'),
+    imageAlt: t(locale, 'card.imageAlt'),
+    sampleAria: t(locale, 'card.sampleAria'),
+    issuedAria: t(locale, 'card.issuedAria'),
+    sampleNote: t(locale, 'card.sampleNote'),
+    issuedNote: t(locale, 'card.issuedNote'),
+    savePng: t(locale, 'card.savePng'),
+    share: t(locale, 'card.share'),
+    shareDialogTitle: t(locale, 'card.shareDialogTitle'),
+    shareConfirm: t(locale, 'card.shareConfirm'),
+    sharePreviewAlt: t(locale, 'card.sharePreviewAlt'),
+    copyPost: t(locale, 'card.copyPost'),
+    postWithTask: t(locale, 'card.postWithTask'),
+    postWithoutTask: t(locale, 'card.postWithoutTask'),
+    shareTitle: t(locale, 'card.shareTitle'),
+    shareUnsupported: t(locale, 'card.shareUnsupported'),
+    shareFailed: t(locale, 'card.shareFailed'),
+    saveFailed: t(locale, 'card.saveFailed'),
+    cleared: t(locale, 'card.cleared'),
+    clear: t(locale, 'card.clear'),
+    clearWarning: t(locale, 'card.clearWarning'),
+    fontPending: t(locale, 'card.fontPending'),
+    error: t(locale, 'common.error'),
+    copyFailed: t(locale, 'common.copyFailed'),
+    copied: t(locale, 'common.copied'),
+    close: t(locale, 'common.close'),
+    official: officialLabel,
+    officialEn,
+    siteName: t(locale, 'site.name'),
+    siteNameEn: t(locale, 'site.nameEn'),
+    tagline: t(locale, 'site.tagline'),
+    postHashtag: t(locale, 'site.hashtag'),
+    sampleMarkup,
+    officialMarkup,
+    cardHashtag: '#2027年の目標',
+    showEnglishTerm,
+  },
+};
+---
+
+<section id="join" class="section-block card-office" aria-labelledby="join-heading" data-card data-config={JSON.stringify(config)}>
+  <h2 class="rainbow" id="join-heading">{t(locale, 'card.heading')}</h2>
+  <p class="center">{t(locale, 'card.intro')}</p>
+
+  <fieldset>
+    <legend>{t(locale, 'card.roleLegend')}</legend>
+    <div class="radio-list">
+      {
+        roles.map((role) => (
+          <label class="radio-option">
+            <input
+              type="radio"
+              name="card-role"
+              value={role.id}
+              checked={role.id === 'nap'}
+              data-card-role-input
+            />
+            <span>
+              <strong>{role.name}</strong>
+              <span class="radio-option__desc">{role.english} — {role.pose}</span>
+            </span>
+          </label>
+        ))
+      }
+    </div>
+  </fieldset>
+
+  <p class="form-row js-only">
+    <button type="button" class="button button--primary" data-card-issue>{t(locale, 'card.issue')}</button>
+  </p>
+
+  <div class="card-preview">
+    <div class="card-sample" data-card-sample>
+      <div class="card-sample__art">
+        <img
+          src="/assets/cat/role-nap.svg"
+          width="600"
+          height="600"
+          data-card-sample-art
+          alt={t(locale, 'card.sampleAria', { role: firstRole.name })}
+        />
+      </div>
+      <div class="card-sample__body">
+        <div class="card-sample__title">{t(locale, 'card.cardTitle')}</div>
+        <div class="card-sample__role" data-card-sample-role>{firstRole.name}</div>
+        <div class="card-sample__english" data-card-sample-english>{firstRole.english}</div>
+        <div class="card-sample__term">
+          {t(locale, 'card.termLabel')}　{t(locale, 'card.termValue')}
+          {showEnglishTerm && (
+            <>
+              <br />{t('en', 'card.termLabel')}: {t('en', 'card.termValue')}
+            </>
+          )}
+        </div>
+        <div class="card-sample__meta">
+          {t(locale, 'card.issuedOn')}: —<br />#2027年の目標
+        </div>
+      </div>
+      <span class="stamp stamp--sample">{sampleMarkup}</span>
+    </div>
+
+    <img class="card-image" data-card-image hidden alt="" />
+
+    <p class="note" data-card-sample-note>{t(locale, 'card.sampleNote')}</p>
+    <p class="note" data-card-issued-note hidden>{t(locale, 'card.issuedNote')}</p>
+  <p class="note" data-card-complete hidden>{t(locale, 'home.issued')}</p>
+  </div>
+
+  <div class="card-html" data-card-html hidden>
+    <p class="card-html__title" data-card-html-title>{t(locale, 'card.cardTitle')}</p>
+    <dl>
+      <dt>{t(locale, 'card.roleLabel')}</dt>
+      <dd data-card-html-role></dd>
+      <dt>{t(locale, 'card.termLabel')}</dt>
+      <dd data-card-html-term></dd>
+      <dt>{t(locale, 'card.issuedOn')}</dt>
+      <dd data-card-html-date></dd>
+    </dl>
+    <p>{officialMarkup} · #2027年の目標</p>
+  </div>
+
+  <div class="card-actions js-only" data-card-actions hidden>
+    <a class="button" data-card-save download>{t(locale, 'card.savePng')}</a>
+    <a class="button" data-card-open target="_blank" rel="noopener">{t(locale, 'card.openImage')}</a>
+    <button type="button" class="button" data-card-share>{t(locale, 'card.share')}</button>
+  </div>
+
+  <p class="inline-message" role="status" aria-live="polite" data-card-message></p>
+
+  <div class="js-only" data-card-clear-zone hidden>
+    <p class="note">{t(locale, 'card.clearWarning')}</p>
+    <p>
+      <button type="button" class="button" data-card-clear>{t(locale, 'card.clear')}</button>
+    </p>
+  </div>
+
+  <p class="note">{t(locale, 'card.saveHint')}</p>
+  <p class="note">{t(locale, 'card.storageNote')}</p>
+</section>
+
+<dialog class="share-dialog" data-card-share-dialog aria-labelledby="card-share-heading">
+  <h2 id="card-share-heading">{t(locale, 'card.shareDialogTitle')}</h2>
+  <p class="note" data-card-share-note>{t(locale, 'card.shareUnsupported')}</p>
+  <textarea class="code-field code-field--light" readonly spellcheck="false" data-card-post-text></textarea>
+  <p class="inline-message" role="status" aria-live="polite" data-card-share-status></p>
+  <img class="share-dialog__preview" data-card-share-image alt={t(locale, 'card.sharePreviewAlt')} />
+  <div class="share-dialog__actions">
+    <button type="button" class="button button--primary" data-card-share-confirm hidden>
+      {t(locale, 'card.shareConfirm')}
+    </button>
+    <a class="button" data-card-dialog-save download>{t(locale, 'card.savePng')}</a>
+    <button type="button" class="button" data-card-copy>{t(locale, 'card.copyPost')}</button>
+    <button type="button" class="button" data-card-dialog-close>{t(locale, 'common.close')}</button>
+  </div>
+</dialog>
+
+<script>
+  import '../scripts/card';
+</script>

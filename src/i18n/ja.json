@@ -1,0 +1,593 @@
+{
+  "site": {
+    "name": "無職応援団",
+    "nameEn": "Unemployed Fun Club",
+    "shortName": "無職",
+    "tagline": "みんにゃが無職ににゃりますように",
+    "hashtag": "#2027年の目標",
+    "description": "みんにゃが無職ににゃりますように。働いている人も、仕事を探している人も、休んでいる人も参加できる、多言語の無職応援団。入団すると猫の団員証がもらえるにゃ。",
+    "bannerAltSuffix": "本部"
+  },
+  "meta": {
+    "entrance": {
+      "title": "無職応援団 👀 入口はどこかにあります",
+      "description": "みんにゃが無職ににゃりますように。無職応援団の表玄関にゃ。"
+    },
+    "home": {
+      "title": "無職応援団 ☆彡 電脳本部",
+      "description": "無職応援団の電脳本部。入団案内、猫の団員証、世界の応援箱、団則があるにゃ。"
+    },
+    "trap": {
+      "title": "猫の職業安定所｜無職応援団",
+      "description": "履歴書を持ってきたか？ 残念！ ここは猫の職業安定所にゃ。"
+    },
+    "exit": {
+      "title": "おつかれさまでした｜無職応援団",
+      "description": "逃がさないにゃ……と言いたいところですが、おつかれさまでした。"
+    },
+    "attic": {
+      "title": "堕天使の屋根裏｜無職応援団",
+      "description": "隠し部屋「堕天使の屋根裏」。ここを見つける集中力、履歴書に書いていいにゃ。"
+    },
+    "tea": {
+      "title": "お茶の間｜無職応援団",
+      "description": "お茶が冷めるまでは、何もしなくていいにゃ。"
+    },
+    "kiriban": {
+      "title": "キリ番記念館｜無職応援団",
+      "description": "キリ番を踏んだら、番号入りの記念画像を持ち帰れるにゃ。"
+    },
+    "works": {
+      "title": "工事中｜無職応援団",
+      "description": "完成予定日 明日。進捗99％。残りの１％は明日の自分に任せました。"
+    },
+    "banners": {
+      "title": "バナー置き場｜無職応援団",
+      "description": "無職応援団のバナーを公開言語ごとに用意したにゃ。画像はお持ち帰り推奨にゃ。"
+    },
+    "ring": {
+      "title": "無職同盟の輪｜無職応援団",
+      "description": "世界でひとつの無職同盟の輪。参加サイトの名簿と参加案内にゃ。"
+    },
+    "ringMember": {
+      "title": "{title}｜無職同盟の輪",
+      "description": "{title} のりんぐ中継ページにゃ。"
+    },
+    "admin": {
+      "title": "管理人室｜無職応援団",
+      "description": "無職応援団の企画の由来、窓口、プライバシー、自虐ネタ帳にゃ。"
+    },
+    "languages": {
+      "title": "世界のことば｜無職応援団",
+      "description": "使えることばと、これから増やしたいことばの索引にゃ。"
+    },
+    "notFound": {
+      "title": "404 ページが見つからないにゃ｜無職応援団",
+      "description": "ページが見つからなかったにゃ。"
+    }
+  },
+  "common": {
+    "skip": "本文へスキップ",
+    "backToEntrance": "表玄関に戻る",
+    "goToHq": "本部へ直行",
+    "home": "本部",
+    "entrance": "表玄関",
+    "copy": "コピー",
+    "copied": "コピーしたにゃ",
+    "copyFailed": "コピーできなかったにゃ。選択して手動でコピーしてにゃ。",
+    "loading": "読み込み中…",
+    "error": "うまくいかなかったにゃ",
+    "close": "閉じる",
+    "cancel": "やめる",
+    "retry": "もう一度",
+    "save": "保存",
+    "newBadge": "NEW!",
+    "official": "公認",
+    "sample": "見本",
+    "officialEn": "OFFICIAL",
+    "sampleEn": "SAMPLE",
+    "noScript": "JavaScriptを有効にすると、団員証や応援箱が使えるにゃ。本文はそのまま読めるにゃ。",
+    "externalNote": "外部サイト",
+    "pageTop": "ページの上へ"
+  },
+  "language": {
+    "label": "世界のことば",
+    "go": "GO!",
+    "search": "ことばを検索",
+    "searchPlaceholder": "Deutsch、ドイツ語、German、de など",
+    "device": "端末の候補",
+    "recent": "最近使った言語",
+    "all": "すべての言語",
+    "more": "続きを表示（残り {count} 件）",
+    "noResults": "見つからなかったにゃ。追加依頼を出してにゃ。",
+    "resultsCount": "{count} 件",
+    "status": {
+      "reviewed": "校閲済み",
+      "machine": "自動翻訳",
+      "translating": "翻訳募集中"
+    },
+    "optionLabel": "{autonym}（{name}）・{status}",
+    "autonymOnly": "{autonym}",
+    "selected": "選択中",
+    "selectLabel": "表示する言語を選ぶ",
+    "openList": "言語の候補を開く",
+    "ariaList": "言語の候補",
+    "switchNote": "同じページのまま、選んだ言語に切り替わるにゃ。係の選択・発行日・訪問番号はそのままにゃ。",
+    "missingNote": "お探しのことばがないときは、管理人室までお知らせくださいにゃ。",
+    "notTranslatedTitle": "{language}は翻訳募集中",
+    "notTranslatedBody": "ごめんにゃ、まだ{language}の本文は用意できていないにゃ。近いことばか、英語・日本語から選んでにゃ。",
+    "fallback": "{language}（近いことば）",
+    "english": "English",
+    "japanese": "日本語",
+    "stay": "このページに留まる",
+    "addRequest": "言語を追加してほしい",
+    "requestText": "追加してほしい言語\n自称: \n地域: \n文字体系: \n",
+    "requestCopied": "依頼文をコピーしたにゃ。管理人室の窓口から送ってにゃ。",
+    "indexLink": "すべての言語を見る",
+    "staticIndex": "ことばの索引へ",
+    "devicesEmpty": "端末の候補は見つからなかったにゃ。",
+    "detailsNote": "「続きを表示」で50件ずつ増えるにゃ。検索はいまある全件が対象にゃ。",
+    "detected": "ブラウザのことばは {language} にゃ。",
+    "detectedLink": "{language}で読む",
+    "saved": "前回使ったことばは {language} にゃ。",
+    "switchTo": "{language}に切り替える",
+    "viewOriginal": "原文を見る"
+  },
+  "footer": {
+    "recommended": "推奨環境　800×600以上・心にゆとりのある方",
+    "construction": "このページはいつまでも工事中です。",
+    "poweredBy": "Powered by Linux・Cloudflare・そして無職。お給料ゼロの愛でできています。",
+    "copyright": "Copyright © 2027 Unemployed Fun Club."
+  },
+  "counter": {
+    "you": "あなたは",
+    "suffix": "人目の堕天使です。",
+    "valueLabel": "あなたは {number} 人目の堕天使です",
+    "loading": "カウンターを読み込み中にゃ……",
+    "sleeping": "カウンターは只今お昼寝中",
+    "total": "これまでの足あと：{total}",
+    "nextKiriban": "次のキリ番は {number} です。踏み逃げＯＫです（爆）",
+    "nextKiribanNone": "次のキリ番はまだ決まっていないにゃ。",
+    "conditionsHeading": "キリ番の条件",
+    "condMultiple": "100の倍数",
+    "condRepeat": "3桁以上のゾロ目",
+    "cond1234": "1234",
+    "kiribanTitle": "祝！ キリ番ゲット！",
+    "kiribanText": "記念にこの猫をお持ち帰りください。",
+    "kiribanImageAlt": "{number} のキリ番記念画像",
+    "reissue": "記念PNGを再発行する",
+    "current": "このタブの番号：{number}",
+    "currentNone": "このタブの番号はまだないにゃ。",
+    "eligible": "キリ番にゃ！ 記念画像を再発行できるにゃ。",
+    "notEligible": "このタブの番号はキリ番ではないにゃ。",
+    "nextAfter": "次のキリ番は {number} にゃ。",
+    "note": "番号は6桁でゼロ埋め。7桁以降も省略しないにゃ。",
+    "explanation": "タブ単位の延べ訪問数です。団員数・応援数とは別集計です。",
+    "kiriKita": "{number} ｷﾀ━━(ﾟ∀ﾟ)━━!!",
+    "download": "記念画像を保存する"
+  },
+  "jokes": {
+    "dailyHeading": "今日のひとりごと",
+    "allHeading": "自虐ネタ帳",
+    "items": {
+      "announce": "サーバーは24時間365日稼働していますが、管理人は稼働していません。",
+      "leader": "職歴は空白だけど、GitHubは緑色にゃ……",
+      "outage": "労働意欲への接続がタイムアウトしました。",
+      "recovery": "サーバーの再起動に成功しました。労働意欲は復旧しませんでした。",
+      "language": "多言語対応。就職未対応。",
+      "feedback": "「このサイトを作る暇があったら働け」というご意見をいただきました。現在、多言語で反論できるよう開発を進めております。",
+      "footer": "当サイトは就職が決まり次第閉鎖する予定でしたが、長期運営が見込まれます。"
+    },
+    "locations": {
+      "announce": "管理人からのお知らせ",
+      "leader": "団長の独り言",
+      "outage": "架空の障害情報",
+      "recovery": "架空の復旧情報",
+      "language": "言語選択の下",
+      "feedback": "管理人へのご意見",
+      "footer": "フッター"
+    }
+  },
+  "status": {
+    "title": "管理人のステータス（ネタ）",
+    "job": "職業",
+    "jobValue": "404 Not Found",
+    "money": "所持金",
+    "moneyValue": "403 Forbidden",
+    "credit": "社会的信用",
+    "creditValue": "502 Bad Gateway",
+    "motivation": "労働意欲",
+    "motivationValue": "0%",
+    "sleep": "睡眠時間",
+    "sleepValue": "120%",
+    "skill": "技術力",
+    "skillValue": "Overqualified",
+    "future": "将来性",
+    "futureValue": "Under Construction",
+    "note": "すべてネタにゃ。"
+  },
+  "diary": {
+    "title": "団長の日記",
+    "note": "架空の更新履歴にゃ。実際の更新履歴とは別枠にゃ。",
+    "entries": [
+      "元日　無職応援団を結成。就職活動をGitHubのIssueに登録。",
+      "翌日　もっと緊急の不具合「湯のみが空」を発見。",
+      "三日目　お茶を入れた。最初のIssueは wontfix で終了。"
+    ]
+  },
+  "auth": {
+    "title": "無職認証ごっこ",
+    "note": "任意のおまけにゃ。チェック内容は保存も送信もしないにゃ。入団の条件にもならないにゃ。",
+    "robot": "私はロボットではありません",
+    "employee": "私は従業員でもありません",
+    "button": "認証して昼寝する",
+    "result": "審査員が寝ているため、全員合格です。"
+  },
+  "updates": {
+    "designV3": {
+      "title": "設計書 v3.0 を追加",
+      "body": "dsh web 向けの統合設計書にゃ。"
+    },
+    "release": {
+      "title": "サイトを実装",
+      "body": "表玄関・本部・団員証・応援箱・バナー・リングを実装したにゃ。"
+    },
+    "initial": {
+      "title": "リポジトリを開始",
+      "body": "無職応援団のリポジトリを開いたにゃ。"
+    }
+  },
+  "entrance": {
+    "welcome": "☆彡 ようこそ！ 無職応援団のほ～むぺ～じへ ☆彡",
+    "intro": "ここは、明日から本気を出す人たちの集会所です。",
+    "warning": "荒らし・晒し目的の方、労働を強要する方、それから管理人のお父さんは、どうかご遠慮ください。",
+    "enter": "【 ＥＮＴＥＲ 】",
+    "exit": "【 EXIT 】",
+    "enterAria": "巨大なENTER。猫の職業安定所へ行くにゃ",
+    "exitAria": "EXIT。おつかれさまの寝顔を見るにゃ",
+    "skipPlay": "遊びを飛ばして本部へ",
+    "hintsTitle": "入口のヒント",
+    "hintText": "著作権のあたりに、小さな輪っかがもうひとつ……",
+    "copyrightAria": "本物の入口・電脳本部へ",
+    "leaderAlt": "金色の輪と湯のみを持った白い堕天使猫の団長「あんえんぷろいどくん」",
+    "leaderItems": "団長の持ち物",
+    "halo": "天使の輪",
+    "mug": "湯のみ",
+    "number": "訪問番号",
+    "haloAria": "天使の輪。隠し部屋「堕天使の屋根裏」へ",
+    "mugAria": "湯のみ。お茶の間へ",
+    "numberAria": "訪問番号。キリ番記念館へ",
+    "works": "工事中の看板",
+    "worksAria": "工事中の看板。工事中ページへ",
+    "hqDirect": "電脳本部へ直行",
+    "aaDescription": "AAアート：金色の輪と湯のみを持った白い猫",
+    "aaWelcomeDescription": "AAアート：歓迎して星を振る白い猫",
+    "aaKiribanDescription": "AAアート：両手を上げて喜ぶ白い猫",
+    "aaNapDescription": "AAアート：丸くなって眠る白い猫",
+    "aaSimpleDescription": "簡単な猫のAAアート",
+    "svgFallback": "AAの文字幅が崩れる端末向けに、同じAAのSVG版を用意したにゃ"
+  },
+  "home": {
+    "welcome": "☆彡 ようこそ！ 無職応援団のほ～むぺ～じへ ☆彡",
+    "tagline": "みんにゃが無職ににゃりますように",
+    "declaration": "無職応援団をGlobalで結成します",
+    "declarationTag": "#2027年の目標",
+    "declarationAria": "2027年の目標タグのページを開く",
+    "invite": "お仕事の有無は問いません。猫の手、余ってたら貸してにゃ。",
+    "cta": "入団するにゃ",
+    "noDues": "会費ゼロ。出席ゼロでも、ずっと団員。",
+    "issued": "入団おめでとう。今日の活動はこれで終了です。",
+    "menuHeading": "本部メニュー",
+    "menuAbout": "入団案内",
+    "menuJoin": "団員証発行所",
+    "menuCheers": "世界の応援箱",
+    "menuBanners": "バナー置き場",
+    "menuRing": "無職同盟の輪",
+    "menuAdmin": "管理人室",
+    "recruiting": "★ 相互リンク募集中 ★　ただいま団員も管理人もお休み中です。",
+    "todayJoke": "今日のひとりごと",
+    "newsHeading": "更新履歴",
+    "newsNote": "実際の更新日だけを載せているにゃ。",
+    "newsNone": "まだ更新はないにゃ。",
+    "aboutHeading": "入団案内",
+    "aboutBody": "無職応援団は、働いている人も、仕事を探している人も、休んでいる人も参加できる集会所にゃ。職業、収入、氏名、居住地は聞かないにゃ。",
+    "aboutBody2": "直行リンクから団員証までは30秒以内。会費も、出席もいらないにゃ。",
+    "joinHeading": "団員証発行所",
+    "joinNote": "係をひとつ選んで、団員証を発行するだけにゃ。アカウントもサーバー送信もいらないにゃ。",
+    "rulesHeading": "団則三か条",
+    "rules": [
+      "肩書きがなくても、ここにいていい。",
+      "働くのも、休むのも、決めるのは本人。",
+      "誰かが休んでいたら、そっと毛布をかける。"
+    ],
+    "heroAlt": "金色の輪を枕に眠る白い堕天使猫と、工事中の三角コーン",
+    "worksLink": "工事中の看板を見る",
+    "originLink": "企画の由来は管理人室にあるにゃ。",
+    "footerNote": "このページはいつまでも工事中です。"
+  },
+  "card": {
+    "heading": "団員証発行所",
+    "intro": "係をひとつ選ぶと、猫の団員証がもらえるにゃ。アカウント作成もサーバー送信もないにゃ。",
+    "roleLegend": "係をひとつ選ぶ",
+    "roles": {
+      "nap": {
+        "name": "昼寝係",
+        "english": "Nap Captain",
+        "pose": "地球を枕に丸まる",
+        "firstTask": "初仕事は、寝ることです。"
+      },
+      "tea": {
+        "name": "お茶係",
+        "english": "Tea Steward",
+        "pose": "湯のみを両手で抱える",
+        "firstTask": ""
+      },
+      "cheer": {
+        "name": "応援係",
+        "english": "Cheer Captain",
+        "pose": "メガホンを逆に持つ",
+        "firstTask": ""
+      },
+      "watch": {
+        "name": "見守り係",
+        "english": "Quiet Companion",
+        "pose": "毛布を隣に広げる",
+        "firstTask": ""
+      }
+    },
+    "issue": "団員証を発行",
+    "issueAgain": "団員証を作り直す",
+    "issuing": "団員証を準備中…",
+    "termLabel": "任期",
+    "termValue": "気が向くまで",
+    "issuedOn": "発行日",
+    "cardTitle": "無職応援団 団員証",
+    "sampleAria": "団員証の見本。{role}",
+    "issuedAria": "発行した団員証。{role}",
+    "imageAlt": "{role}の団員証",
+    "sampleNote": "いまは見本にゃ。発行すると、発行日入りの団員証になるにゃ。",
+    "issuedNote": "発行したにゃ。画像を保存して、好きなところに飾ってね。",
+    "htmlHeading": "団員証の内容",
+    "savePng": "画像を保存",
+    "openImage": "画像を開く（長押しで保存）",
+    "share": "共有する",
+    "shareDialogTitle": "投稿文と画像を確認",
+    "shareConfirm": "共有画面を開く",
+    "sharePreviewAlt": "共有する団員証",
+    "copyPost": "文章をコピー",
+    "postWithTask": "無職応援団の{role}になりました。{firstTask}🐾\n{tagline} {hashtag}",
+    "postWithoutTask": "無職応援団の{role}になりました。🐾\n{tagline} {hashtag}",
+    "shareTitle": "無職応援団の団員証",
+    "shareUnsupported": "この端末では共有画面を開けないにゃ。画像を保存して、文章をコピーしてね。",
+    "shareFailed": "共有できなかったにゃ。団員証はそのまま残っているにゃ。",
+    "savedNotice": "団員証をこの端末に保存したにゃ。",
+    "saveFailed": "この端末に保存できなかったにゃ。この画面を閉じる前に画像を保存してにゃ。",
+    "clear": "この端末の団員証を消す",
+    "clearWarning": "消すのはこの端末の記録だけにゃ。保存した画像や共有した投稿は残るにゃ。",
+    "cleared": "この端末の団員証を消したにゃ。",
+    "fontPending": "フォントの準備中にゃ。少し待ってからもう一度押してにゃ。",
+    "storageNote": "団員証の情報はこの端末の中だけに保存するにゃ。",
+    "saveHint": "PNGを保存できない端末では、画像を開いて長押しで保存してにゃ。",
+    "roleLabel": "係"
+  },
+  "cheers": {
+    "heading": "世界の応援箱",
+    "tagline": "世界のどこかで、今日を過ごす誰かへ。",
+    "totalLabel": "これまでに届いた応援",
+    "firstPaw": "最初の肉球をどうぞ。",
+    "send": "応援を送る",
+    "sending": "送信中…",
+    "success": "世界の応援箱に届いたにゃ",
+    "error": "届いたか確認できませんでした",
+    "retry": "同じことばで再試行する",
+    "chooseLabel": "届けたいことば",
+    "kinds": {
+      "rest": "今日は休んでいいにゃ",
+      "tea": "お茶、いれといたよ",
+      "here": "ここにいてくれてうれしい"
+    },
+    "staticHeading": "応援のことばを持ち帰る",
+    "staticBody": "このサイトの応援箱はお昼寝中にゃ。ことばだけ持って帰ってにゃ。",
+    "copyPhrase": "コピー",
+    "copiedPhrase": "コピーしたにゃ",
+    "copyPhraseAria": "「{kind}」をコピー",
+    "loading": "応援の数を読み込み中…",
+    "loadFailed": "件数を読み込めなかったにゃ。ことばは持ち帰れるにゃ。",
+    "rateLimited": "少し休んでからにしてにゃ。再試行できるのは {time} から。",
+    "count": "{count} 件",
+    "kindCount": "「{kind}」{count} 件",
+    "totalValue": "これまでに届いた応援：{count} 件",
+    "privacyLink": "プライバシーについて",
+    "apiNote": "団員証がなくても送れるにゃ。定型文だけを数えるにゃ。",
+    "youSent": "送ったにゃ。"
+  },
+  "banners": {
+    "heading": "バナー置き場",
+    "intro1": "当サイトはリンクフリーです。バナーはお持ち帰り推奨にゃ。直リンクはご遠慮くださいませ。",
+    "intro2": "バナーを貼るだけでも大歓迎！　輪に入りたい方は下の参加案内へどうぞ。",
+    "generalHeading": "応援リンク",
+    "sizeLabel": "{w}×{h}px",
+    "originalLabel": "原寸",
+    "enlargedLabel": "拡大見本",
+    "enlargedNote": "拡大見本は配布ファイルではないにゃ。保存ボタンから原寸を保存してにゃ。",
+    "save": "保存",
+    "saveFile": "{size}.png として保存してにゃ",
+    "htmlHeading": "HTML",
+    "copyHtml": "HTMLをコピー",
+    "copyHtmlAria": "{size} バナーのHTMLをコピー",
+    "copied": "コピーしたにゃ",
+    "copyFailed": "コピーできなかったにゃ。欄を選択して手動でコピーしてにゃ。",
+    "linkTarget": "リンク先：{language}の表玄関",
+    "fileNote": "画像は自分のHTMLと同じディレクトリに {file} として保存してにゃ。",
+    "bannerAlt": "{name} 本部",
+    "universalHeading": "文字なし共通バナー",
+    "universalNote": "まだ翻訳されていない言語のための、猫と地球だけのバナーにゃ。",
+    "ringSectionHeading": "リング会員用",
+    "ringIntro": "参加サイトの固定IDを選ぶと、貼るコードが出るにゃ。登録済みのサイト名だけから選べるにゃ。",
+    "ringSelect": "登録サイト",
+    "ringNone": "名簿に参加しているサイトがまだないにゃ。",
+    "ringNotMember": "リング会員ではないにゃ。参加案内は名簿ページを見てにゃ。",
+    "ringCodeHeading": "貼付コード",
+    "ringFileNote": "画像は自分のHTMLと同じディレクトリに 200x40.png として保存してにゃ。",
+    "joinLink": "参加案内へ",
+    "ringActiveOnly": "いま active のサイトだけを選べるにゃ。",
+    "bannerLanguage": "{language}",
+    "sectionLanguageNote": "言語ごとの見本にゃ。"
+  },
+  "ring": {
+    "heading": "無職同盟の輪",
+    "lead": "言語別に分断しない、世界でひとつの輪にゃ。名簿はことばで絞り込めるにゃ。",
+    "rosterHeading": "名簿",
+    "filterLabel": "ことばで絞り込む",
+    "filterAll": "すべて",
+    "empty": "第一号サイト募集中",
+    "emptyBody": "参加するサイトはまだないにゃ。バナーは今から持ち帰れるにゃ。",
+    "siteCount": "{count} サイト",
+    "status": {
+      "active": "営業中",
+      "paused": "お休み中"
+    },
+    "languagesLabel": "使用言語",
+    "openSite": "サイトを開く",
+    "joinHeading": "参加の流れ",
+    "joinSteps": {
+      "step1": "サイト名・公開HTTPS URL・使用言語を管理人に知らせるにゃ。",
+      "step2": "管理人が申請元と掲載先を確認して、固定IDを発行するにゃ。",
+      "step3": "発行されたコードをサイトに貼るにゃ。管理人が確認して名簿に載せるにゃ。",
+      "step4": "変更・休止・退会も同じ窓口で受け付けるにゃ。連絡先は名簿に載せないにゃ。"
+    },
+    "contact": "管理人に連絡する",
+    "contactPending": "参加受付準備中",
+    "contactNote": "連絡先は公開名簿に含めないにゃ。",
+    "codeHeading": "貼付コード",
+    "codeLink": "貼付コードはバナー置き場で作れるにゃ。",
+    "ringNavLabel": "無職同盟の輪",
+    "prev": "← 前へ",
+    "next": "次へ →",
+    "random": "気まぐれ",
+    "roster": "名簿",
+    "memberLink": "{title} のページへ",
+    "notFound": "そのIDのサイトは見つからなかったにゃ。休止・退会したかもしれないにゃ。",
+    "backToRoster": "名簿に戻る",
+    "redirecting": "移動中にゃ……",
+    "redirectNote": "うまく移動しないときは、行き先を開いてね。",
+    "destinationLink": "行き先を開く",
+    "endWrap": "端では反対側に折り返すにゃ。",
+    "onlySelf": "ほかに参加サイトがないから、本部に戻すにゃ。",
+    "randomNote": "気まぐれは自分以外から等確率にゃ。",
+    "languageFilterEmpty": "このことばのサイトはまだないにゃ。",
+    "backToEntrance": "表玄関に戻る"
+  },
+  "admin": {
+    "heading": "管理人室",
+    "lead": "ここはぜんぶ公開されているにゃ。秘密情報は置いていないにゃ。",
+    "originHeading": "企画の由来",
+    "originBody": "2027年の目標は、世界中に「今日は休んでいいよ」と言ってくれる仲間をつくること。",
+    "originBody2": "無職応援団は、その第一歩として、働いている人も、仕事を探している人も、休んでいる人も参加できる集会所を目指すにゃ。",
+    "linksHeading": "リンク方法",
+    "linksBody": "バナーは自由に持ち帰れるにゃ。直リンクはご遠慮くださいにゃ。バナー置き場にコードを置いてあるにゃ。",
+    "bannerLink": "バナー置き場へ",
+    "contactHeading": "参加・変更・退会の窓口",
+    "contactBody": "リングへの参加、サイト名・URL・言語の変更、休止、退会は、この窓口から受け付けるにゃ。連絡先は公開名簿に載せないにゃ。",
+    "contactPending": "参加受付準備中",
+    "privacyHeading": "プライバシー",
+    "privacyItems": [
+      "団員証の係と発行日は、この端末の localStorage に保存するにゃ。未発行の係選択はタブの中だけに保存するにゃ。",
+      "言語の選択は localStorage、訪問番号と未送信の応援IDは sessionStorage に保存するにゃ。",
+      "訪問カウンターには、ランダムな訪問IDを1回送るにゃ。受領記録は48時間で削除し、残るのは累計の番号だけにゃ。",
+      "応援箱には、定型文のIDと送信IDだけを送るにゃ。受領記録は48時間で削除し、残るのは3種類の延べ送信回数だけにゃ。",
+      "IPアドレスは送信制限のために一時的に使うにゃ。アプリの永続ログには書かないにゃ。",
+      "配信事業者のアクセスログの扱いは、その事業者のポリシーに従うにゃ。",
+      "解析・広告・ログイン・自由投稿は使っていないにゃ。"
+    ],
+    "counterHeading": "堕天使カウンターについて",
+    "languageStatsHeading": "ことばの実測値",
+    "languageStats": "検索可能な言語数 {searchable} ／ 校閲済み {reviewed} ／ 自動翻訳 {machine} ／ 翻訳募集中 {translating}",
+    "languageStatsUpdated": "更新日：{date}",
+    "languageSource": "元データ：{source}（{version}）",
+    "requestHeading": "言語を追加してほしいとき",
+    "requestBody": "未収録のことばは、自称・地域・文字体系を任意で記した依頼文をコピーして、窓口から送ってにゃ。",
+    "requestCopy": "依頼文をコピー",
+    "jokesHeading": "自虐ネタ帳",
+    "jokeLocation": "掲載場所：{location}",
+    "statusHeading": "管理人のステータス（ネタ）",
+    "diaryHeading": "団長の日記",
+    "authHeading": "無職認証ごっこ",
+    "updatesHeading": "実際の更新履歴",
+    "updatesNote": "日付は実際の更新日だけにゃ。",
+    "newsNone": "まだ更新はないにゃ。",
+    "backTop": "ページの上へ"
+  },
+  "trap": {
+    "heading": "猫の職業安定所",
+    "resumeQuestion": "履歴書を持ってきたか？",
+    "strong": "残念！ ここは猫の職業安定所です。",
+    "job": "本日の求人　猫のひなたを温めておく係　１名",
+    "hours": "勤務時間　猫が来るまで　　報酬　席を譲る権利",
+    "back": "履歴書を破り捨てて戻る",
+    "toHq": "そのまま本部へ",
+    "note": "ジョークはこのページの中で完結するにゃ。ファイル選択も、求人サイトへの転送も、個人情報の入力もないにゃ。"
+  },
+  "exit": {
+    "heading": "おつかれさまでした",
+    "message": "逃がさないにゃ……と言いたいところですが、おつかれさまでした。",
+    "sleep": "寝顔をどうぞにゃ……",
+    "note": "戻る操作も、タブを閉じる操作も止めないにゃ。"
+  },
+  "attic": {
+    "heading": "堕天使の屋根裏",
+    "secret": "ここを見つける集中力、履歴書に書いていいにゃ",
+    "bannerText": "堕天使の屋根裏",
+    "bannerAlt": "堕天使の屋根裏 限定の金色バナー",
+    "saveBanner": "限定バナーを保存",
+    "note": "ここは誰でも読める公開ページにゃ。秘密情報は置いていないにゃ。"
+  },
+  "tea": {
+    "heading": "お茶の間",
+    "message": "お茶が冷めるまでは、何もしなくていいにゃ。",
+    "refill": "おかわり",
+    "refilled": "湯気が立ったにゃ。",
+    "steamLabel": "湯気",
+    "note": "おかわりを押すと、湯気が一度だけ立つにゃ。"
+  },
+  "kiriban": {
+    "heading": "キリ番記念館",
+    "intro": "キリ番を踏んだら、番号入りの記念画像を持ち帰れるにゃ。",
+    "note": "記念画像はこの端末で作るにゃ。保存しても番号は増えないにゃ。"
+  },
+  "works": {
+    "heading": "工事中",
+    "completion": "完成予定日　明日",
+    "progressLabel": "進捗",
+    "progressValue": "99％",
+    "remaining": "残りの１％は明日の自分に任せました",
+    "note": "いつまでも工事中にゃ。"
+  },
+  "languages": {
+    "heading": "世界のことば",
+    "intro": "使えることばと、これから増やしたいことばの索引にゃ。",
+    "published": "いま読めることば",
+    "publishedNote": "本文を用意できていることばにゃ。",
+    "other": "これからのことば",
+    "otherNote": "まだ本文はないけれど、追加依頼を出せることばにゃ。",
+    "statusLabel": "状態",
+    "count": "{count} 件",
+    "searchNote": "ブラウザのページ内検索で探せるにゃ。",
+    "requestHeading": "言語を追加してほしい",
+    "requestBody": "未収録のことばは、自称・地域・文字体系を任意で記した依頼文をコピーして、窓口から送ってにゃ。",
+    "requestCopy": "依頼文をコピー",
+    "contact": "管理人に連絡する",
+    "contactPending": "参加受付準備中",
+    "searchableStat": "検索できることば：{count}",
+    "backToIndex": "表玄関に戻る",
+    "detectedHeading": "ブラウザのことば",
+    "detectedAction": "{language}で読む",
+    "signVideoNote": "手話動画はまだ用意していないにゃ。文章の翻訳とは別に、これから増やすにゃ。"
+  },
+  "notFound": {
+    "heading": "ページが見つからないにゃ",
+    "body": "URLを確かめるか、名簿から探してにゃ。",
+    "home": "本部へ",
+    "ring": "リング名簿へ"
+  }
+}

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" role="img" aria-label="A white fallen-angel cat sleeping with a golden halo as its pillow, next to an under-construction traffic cone">
+  <title>Sleeping Unemployed-kun on a halo pillow, with a construction cone</title>
+  <ellipse cx="320" cy="330" rx="290" ry="95" fill="#7a8cff" opacity="0.13"/>
+  <!-- golden halo pillow -->
+  <ellipse cx="300" cy="332" rx="224" ry="54" fill="none" stroke="#fff3a0" stroke-width="42" opacity="0.25"/>
+  <ellipse cx="300" cy="332" rx="224" ry="54" fill="none" stroke="#ffd23f" stroke-width="24"/>
+  <path d="M96 326 Q300 274 504 326" fill="none" stroke="#fff8cf" stroke-width="6" stroke-linecap="round" opacity="0.85"/>
+  <!-- small black wings -->
+  <g fill="#19192f" stroke="#0c0c1c" stroke-width="6" stroke-linejoin="round">
+    <path d="M160 250 C130 225 90 215 55 220 C75 235 90 247 100 262 C80 262 62 267 48 277 C75 282 96 291 112 303 C92 308 78 317 68 330 C100 328 130 320 154 306 Z"/>
+    <path d="M440 250 C470 225 510 215 545 220 C525 235 510 247 500 262 C520 262 538 267 552 277 C525 282 504 291 488 303 C508 308 522 317 532 330 C500 328 470 320 446 306 Z"/>
+  </g>
+  <g fill="#373765" opacity="0.9">
+    <path d="M130 250 C110 238 90 232 70 228 C86 238 100 248 112 260 Z"/>
+    <path d="M470 250 C490 238 510 232 530 228 C514 238 500 248 488 260 Z"/>
+  </g>
+  <!-- curled body -->
+  <ellipse cx="250" cy="292" rx="208" ry="84" fill="#fffdf7" stroke="#cfc9bb" stroke-width="7"/>
+  <path d="M250 236 C350 236 420 262 448 310 C396 354 116 364 64 324 C94 268 158 236 250 236 Z" fill="#fff7e6" opacity="0.5"/>
+  <!-- tail curling on the left -->
+  <path d="M90 316 C42 324 16 356 34 382 C54 408 100 412 136 394" fill="none" stroke="#cfc9bb" stroke-width="42" stroke-linecap="round"/>
+  <path d="M90 316 C42 324 16 356 34 382 C54 408 100 412 136 394" fill="none" stroke="#fffdf7" stroke-width="30" stroke-linecap="round"/>
+  <!-- head resting on the halo pillow -->
+  <g transform="rotate(8 410 238)">
+    <path d="M342 226 L352 140 L418 190 Z" fill="#fffdf7" stroke="#cfc9bb" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M478 226 L468 140 L402 190 Z" fill="#fffdf7" stroke="#cfc9bb" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M358 210 L362 160 L400 192 Z" fill="#ffc3d2"/>
+    <path d="M462 210 L458 160 L420 192 Z" fill="#ffc3d2"/>
+    <ellipse cx="410" cy="242" rx="92" ry="76" fill="#fffdf7" stroke="#cfc9bb" stroke-width="7"/>
+    <path d="M376 246 Q392 260 408 246" fill="none" stroke="#24243a" stroke-width="9" stroke-linecap="round"/>
+    <path d="M412 246 Q428 260 444 246" fill="none" stroke="#24243a" stroke-width="9" stroke-linecap="round"/>
+    <ellipse cx="366" cy="274" rx="20" ry="10" fill="#ffc3d2" opacity="0.65"/>
+    <ellipse cx="454" cy="274" rx="20" ry="10" fill="#ffc3d2" opacity="0.65"/>
+    <path d="M404 266 Q410 260 416 266 Q410 274 404 266 Z" fill="#ff9bb5"/>
+    <path d="M410 272 Q402 282 394 272 M410 272 Q418 282 426 272" fill="none" stroke="#5a4a4a" stroke-width="4" stroke-linecap="round"/>
+    <g stroke="#cfc9bb" stroke-width="3.5" stroke-linecap="round" opacity="0.85">
+      <path d="M350 270 L294 262 M348 280 L290 284 M352 290 L298 302"/>
+      <path d="M470 270 L526 262 M472 280 L530 284 M468 290 L522 302"/>
+    </g>
+  </g>
+  <!-- one paw tucked under the head -->
+  <ellipse cx="330" cy="318" rx="42" ry="28" fill="#fffdf7" stroke="#cfc9bb" stroke-width="7"/>
+  <path d="M316 320 h3 M330 314 v12 M344 320 h3" stroke="#d8ccb8" stroke-width="4" stroke-linecap="round"/>
+  <!-- sleepy zzz -->
+  <g font-family="'Noto Sans JP','Noto Sans CJK JP',sans-serif" font-weight="700" fill="#fff7c8">
+    <text x="508" y="168" font-size="24">z</text>
+    <text x="530" y="138" font-size="32">z</text>
+    <text x="556" y="102" font-size="42">z</text>
+  </g>
+  <!-- construction cone -->
+  <g transform="translate(486 186) scale(0.82)">
+    <ellipse cx="100" cy="196" rx="80" ry="16" fill="#000000" opacity="0.4"/>
+    <path d="M100 18 L168 184 H32 Z" fill="#ff7a1a" stroke="#8a3500" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M64 78 H136 L146 104 H54 Z" fill="#ffffff" opacity="0.92"/>
+    <path d="M48 126 H152 L160 148 H40 Z" fill="#ffffff" opacity="0.92"/>
+    <path d="M30 184 H170 L182 206 H18 Z" fill="#ff7a1a" stroke="#8a3500" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M52 190 H148 M40 199 H160" stroke="#8a3500" stroke-width="3" opacity="0.55"/>
+  </g>
+  <g fill="#fff3a0" opacity="0.9">
+    <path d="M96 150 l7 15 15 7 -15 7 -7 15 -7 -15 -15 -7 15 -7z"/>
+    <path d="M570 250 l5 11 11 5 -11 5 -5 11 -5 -11 -11 -5 11 -5z"/>
+  </g>
+</svg>

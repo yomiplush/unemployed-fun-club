@@ -1,0 +1,593 @@
+{
+  "site": {
+    "name": "Unemployed Fun Club",
+    "nameEn": "Unemployed Fun Club",
+    "shortName": "FUN",
+    "tagline": "May we all be happily unemployed, meow!",
+    "hashtag": "#2027Goals #2027年の目標",
+    "description": "May we all be happily unemployed, meow! A multilingual club where people who work, people looking for work, and people taking a break can all join. Join and get your very own cat membership card.",
+    "bannerAltSuffix": "HQ"
+  },
+  "meta": {
+    "entrance": {
+      "title": "Unemployed Fun Club 👀 The entrance is somewhere",
+      "description": "May we all be happily unemployed, meow! The entrance to the Unemployed Fun Club."
+    },
+    "home": {
+      "title": "Unemployed Fun Club ☆彡 Cyber HQ",
+      "description": "The Cyber HQ of the Unemployed Fun Club. How to join, cat membership cards, the World Cheer Box, and the club rules."
+    },
+    "trap": {
+      "title": "The Cat Job Center | Unemployed Fun Club",
+      "description": "Did you bring your résumé? Too bad! This is the Cat Job Center."
+    },
+    "exit": {
+      "title": "Take care | Unemployed Fun Club",
+      "description": "I'd love to say I won't let you leave… but you've done enough today."
+    },
+    "attic": {
+      "title": "The Fallen Angel's Attic | Unemployed Fun Club",
+      "description": "Hidden room: The Fallen Angel's Attic. The focus you used to find this would look good on a résumé, meow."
+    },
+    "tea": {
+      "title": "The Tea Room | Unemployed Fun Club",
+      "description": "Until the tea goes cold, doing nothing is okay, meow."
+    },
+    "kiriban": {
+      "title": "The Kiriban Museum | Unemployed Fun Club",
+      "description": "Hit a kiriban and take home a souvenir image with the number."
+    },
+    "works": {
+      "title": "Under Construction | Unemployed Fun Club",
+      "description": "Expected completion: tomorrow. Progress: 99%. The remaining 1% is left to tomorrow's me."
+    },
+    "banners": {
+      "title": "Banner Shelf | Unemployed Fun Club",
+      "description": "Unemployed Fun Club banners for each published language. Take them home, meow."
+    },
+    "ring": {
+      "title": "The Unemployed Fun Club WebRing | Unemployed Fun Club",
+      "description": "One WebRing for the whole world. The member roster and how to join."
+    },
+    "ringMember": {
+      "title": "{title} | Unemployed Fun Club WebRing",
+      "description": "WebRing relay page for {title}."
+    },
+    "admin": {
+      "title": "Manager's Room | Unemployed Fun Club",
+      "description": "Why the club exists, how to get in touch, privacy, and the self-deprecation joke book."
+    },
+    "languages": {
+      "title": "World Languages | Unemployed Fun Club",
+      "description": "An index of languages available now and languages we'd like to add."
+    },
+    "notFound": {
+      "title": "404 Page Not Found | Unemployed Fun Club",
+      "description": "Page not found, meow."
+    }
+  },
+  "common": {
+    "skip": "Skip to content",
+    "backToEntrance": "Back to the entrance",
+    "goToHq": "Straight to HQ",
+    "home": "HQ",
+    "entrance": "Entrance",
+    "copy": "Copy",
+    "copied": "Copied, meow",
+    "copyFailed": "Couldn't copy. Select the text and copy it by hand, meow.",
+    "loading": "Loading…",
+    "error": "Something went wrong, meow",
+    "close": "Close",
+    "cancel": "Cancel",
+    "retry": "Try again",
+    "save": "Save",
+    "newBadge": "NEW!",
+    "official": "OFFICIAL",
+    "sample": "SAMPLE",
+    "officialEn": "OFFICIAL",
+    "sampleEn": "SAMPLE",
+    "noScript": "Turn on JavaScript to make your membership card and use the Cheer Box. The main text is still readable.",
+    "externalNote": "External site",
+    "pageTop": "Back to top"
+  },
+  "language": {
+    "label": "World Languages",
+    "go": "GO!",
+    "search": "Search languages",
+    "searchPlaceholder": "Deutsch, German, ドイツ語, de, etc.",
+    "device": "Suggested for your device",
+    "recent": "Recently used",
+    "all": "All languages",
+    "more": "Show more ({count} left)",
+    "noResults": "Nothing found, meow. Send a request to add it.",
+    "resultsCount": "{count} results",
+    "status": {
+      "reviewed": "Reviewed",
+      "machine": "Machine translated",
+      "translating": "Translation wanted"
+    },
+    "optionLabel": "{autonym} ({name}) · {status}",
+    "autonymOnly": "{autonym}",
+    "selected": "Selected",
+    "selectLabel": "Choose the language to display",
+    "openList": "Open the language suggestions",
+    "ariaList": "Language suggestions",
+    "switchNote": "Switches to the selected language on this same page, meow. Your role choice, issue date, and visitor number stay put.",
+    "missingNote": "Don't see your language? Let the Manager's Room know, meow.",
+    "notTranslatedTitle": "{language} — translation wanted",
+    "notTranslatedBody": "Sorry, meow — {language} isn't ready yet. You can pick a close language, English, or Japanese instead.",
+    "fallback": "{language} (closest language)",
+    "english": "English",
+    "japanese": "日本語",
+    "stay": "Stay on this page",
+    "addRequest": "Request a language",
+    "requestText": "Language to add\nAutonym: \nRegion: \nScript: \n",
+    "requestCopied": "Request text copied, meow. Send it through the Manager's Room.",
+    "indexLink": "See all languages",
+    "staticIndex": "Language index",
+    "devicesEmpty": "No languages matched your device, meow.",
+    "detailsNote": "\"Show more\" adds 50 at a time. Search always covers every language.",
+    "detected": "Your browser language is {language}.",
+    "detectedLink": "Read in {language}",
+    "saved": "Last time you used {language}.",
+    "switchTo": "Switch to {language}",
+    "viewOriginal": "View the original"
+  },
+  "footer": {
+    "recommended": "Best viewed at 800×600 or larger, with room in your heart",
+    "construction": "This page will be under construction forever.",
+    "poweredBy": "Powered by Linux, Cloudflare and Unemployment. Made with love and absolutely no salary.",
+    "copyright": "Copyright © 2027 Unemployed Fun Club."
+  },
+  "counter": {
+    "you": "You are",
+    "suffix": "fallen angel to visit.",
+    "valueLabel": "You are fallen angel No. {number}!",
+    "loading": "Waking up the counter…",
+    "sleeping": "The counter is taking a nap right now",
+    "total": "Footprints so far: {total}",
+    "nextKiriban": "Next kiriban: {number}. Hit-and-run is OK (lol)",
+    "nextKiribanNone": "The next kiriban is still undecided.",
+    "conditionsHeading": "Kiriban conditions",
+    "condMultiple": "A multiple of 100",
+    "condRepeat": "Three or more digits, all the same",
+    "cond1234": "1234",
+    "kiribanTitle": "KIRIBAN! You hit it!",
+    "kiribanText": "Take this cat home as a souvenir.",
+    "kiribanImageAlt": "Kiriban souvenir image for {number}",
+    "reissue": "Reissue the souvenir PNG",
+    "current": "This tab's number: {number}",
+    "currentNone": "This tab doesn't have a number yet.",
+    "eligible": "You hit a kiriban! You can reissue the souvenir image.",
+    "notEligible": "This tab's number isn't a kiriban.",
+    "nextAfter": "Next kiriban: {number}.",
+    "note": "Numbers are zero-padded to six digits. Seven or more digits are never shortened.",
+    "explanation": "This counts page visits per tab. It's separate from member or cheer counts.",
+    "kiriKita": "{number} ｷﾀ━━(ﾟ∀ﾟ)━━!!",
+    "download": "Save the souvenir image"
+  },
+  "jokes": {
+    "dailyHeading": "Today's thought",
+    "allHeading": "Self-Deprecation Joke Book",
+    "items": {
+      "announce": "The server runs 24 hours a day, 365 days a year. The manager does not.",
+      "leader": "My work history is blank, but my GitHub is green…",
+      "outage": "Connection to work motivation has timed out.",
+      "recovery": "Server restart succeeded. Work motivation was not restored.",
+      "language": "Multilingual. Unemployed-language still unavailable.",
+      "feedback": "We received the feedback “If you have time to build this site, get a job.” We are currently developing the ability to argue back in multiple languages.",
+      "footer": "This site was supposed to close as soon as I found a job, but long-term operation is now expected."
+    },
+    "locations": {
+      "announce": "Notice from the manager",
+      "leader": "The Leader's Ramblings",
+      "outage": "Fictional outage report",
+      "recovery": "Fictional recovery report",
+      "language": "Below the language selector",
+      "feedback": "Feedback to the manager",
+      "footer": "Footer"
+    }
+  },
+  "status": {
+    "title": "The Manager's Stats (All Jokes)",
+    "job": "Occupation",
+    "jobValue": "404 Not Found",
+    "money": "Savings",
+    "moneyValue": "403 Forbidden",
+    "credit": "Social credibility",
+    "creditValue": "502 Bad Gateway",
+    "motivation": "Work motivation",
+    "motivationValue": "0%",
+    "sleep": "Sleep",
+    "sleepValue": "120%",
+    "skill": "Skills",
+    "skillValue": "Overqualified",
+    "future": "Future prospects",
+    "futureValue": "Under Construction",
+    "note": "All figures are jokes."
+  },
+  "diary": {
+    "title": "The Leader's Diary",
+    "note": "A fictional changelog, kept separate from the real one.",
+    "entries": [
+      "New Year's Day　Founded the Unemployed Fun Club. Filed job hunting as a GitHub Issue.",
+      "The next day　Founded a more urgent bug: “the teacup is empty.”",
+      "Day three　Made tea. The first Issue was closed as wontfix."
+    ]
+  },
+  "auth": {
+    "title": "Unemployment Verification (Just for Fun)",
+    "note": "An optional extra, meow. Nothing you check is saved or sent, and it isn't a condition for joining.",
+    "robot": "I am not a robot",
+    "employee": "I am not an employee either",
+    "button": "Verify and take a nap",
+    "result": "The examiner is asleep, so everyone passes."
+  },
+  "updates": {
+    "designV3": {
+      "title": "Design doc v3.0 added",
+      "body": "The integrated design doc for dsh web."
+    },
+    "release": {
+      "title": "Site implemented",
+      "body": "Entrance, HQ, membership card, cheer box, banners, and WebRing are in."
+    },
+    "initial": {
+      "title": "Repository started",
+      "body": "Opened the Unemployed Fun Club repository."
+    }
+  },
+  "entrance": {
+    "welcome": "☆彡 Welcome to the Unemployed Fun Club home page! ☆彡",
+    "intro": "This is a meeting place for people who are going to get serious starting tomorrow.",
+    "warning": "Trolls, doxxers, people who force others to work, and the manager's dad, please refrain.",
+    "enter": "【 ENTER 】",
+    "exit": "【 EXIT 】",
+    "enterAria": "Big ENTER. Go to the Cat Job Center",
+    "exitAria": "EXIT. See a sleeping face and take a break",
+    "skipPlay": "Skip the games and go to HQ",
+    "hintsTitle": "Hint for the entrance",
+    "hintText": "Somewhere near the copyright, there is one more little ring……",
+    "copyrightAria": "The real entrance — to the Cyber HQ",
+    "leaderAlt": "Unemployed-kun, a white fallen-angel cat leader with a golden halo and a teacup",
+    "leaderItems": "The leader's belongings",
+    "halo": "Golden halo",
+    "mug": "Teacup",
+    "number": "Visitor number",
+    "haloAria": "Golden halo. To the hidden room, the Fallen Angel's Attic",
+    "mugAria": "Teacup. To the Tea Room",
+    "numberAria": "Visitor number. To the Kiriban Museum",
+    "works": "Under construction sign",
+    "worksAria": "Under construction sign. To the works page",
+    "hqDirect": "Straight to the Cyber HQ",
+    "aaDescription": "ASCII art: a white cat with a golden halo and a teacup",
+    "aaWelcomeDescription": "ASCII art: a white cat welcoming you with a star",
+    "aaKiribanDescription": "ASCII art: a white cat celebrating with arms up",
+    "aaNapDescription": "ASCII art: a white cat curled up asleep",
+    "aaSimpleDescription": "Simple ASCII cat art",
+    "svgFallback": "For devices where the ASCII widths break, here is the same art as an SVG"
+  },
+  "home": {
+    "welcome": "☆彡 Welcome to the Unemployed Fun Club home page! ☆彡",
+    "tagline": "May we all be happily unemployed, meow!",
+    "declaration": "We’re taking the Unemployed Fun Club worldwide!",
+    "declarationTag": "#2027Goals",
+    "declarationAria": "Open the 2027 goals tag page",
+    "invite": "Got a spare paw? Join us, whatever your job situation.",
+    "cta": "Join the club",
+    "noDues": "No dues. No attendance required.",
+    "issued": "Welcome aboard. That’s all for today.",
+    "menuHeading": "HQ menu",
+    "menuAbout": "How to join",
+    "menuJoin": "Membership card office",
+    "menuCheers": "World Cheer Box",
+    "menuBanners": "Banner Shelf",
+    "menuRing": "Unemployed Fun Club WebRing",
+    "menuAdmin": "Manager's Room",
+    "recruiting": "★ Looking for link exchanges ★　Both members and manager are currently napping.",
+    "todayJoke": "Today's thought",
+    "newsHeading": "Changelog",
+    "newsNote": "Only real update dates are listed.",
+    "newsNone": "No updates yet.",
+    "aboutHeading": "How to join",
+    "aboutBody": "The Unemployed Fun Club is a meeting place for people who work, people looking for work, and people taking a break. We don't ask your job, income, name, or where you live.",
+    "aboutBody2": "From the direct link to your membership card: 30 seconds or less. No dues, no attendance.",
+    "joinHeading": "Membership card office",
+    "joinNote": "Pick one role and issue your card. No account, no server submission.",
+    "rulesHeading": "Three Club Rules",
+    "rules": [
+      "You belong here with or without a job title.",
+      "Let each person choose when to work or rest.",
+      "If someone’s resting, tuck them in."
+    ],
+    "heroAlt": "A white fallen-angel cat sleeping with a golden halo as its pillow, next to an under-construction traffic cone",
+    "worksLink": "See the under-construction sign",
+    "originLink": "The club's origin story is in the Manager's Room.",
+    "footerNote": "This page will be under construction forever."
+  },
+  "card": {
+    "heading": "Membership Card Office",
+    "intro": "Pick a role and get your cat membership card. No account, no server submission, meow.",
+    "roleLegend": "Pick one role",
+    "roles": {
+      "nap": {
+        "name": "Nap Captain",
+        "english": "Nap Captain",
+        "pose": "Curled up on the Earth as a pillow",
+        "firstTask": "My first assignment is a nap."
+      },
+      "tea": {
+        "name": "Tea Steward",
+        "english": "Tea Steward",
+        "pose": "Holding a teacup with both paws",
+        "firstTask": ""
+      },
+      "cheer": {
+        "name": "Cheer Captain",
+        "english": "Cheer Captain",
+        "pose": "Holding a megaphone backwards",
+        "firstTask": ""
+      },
+      "watch": {
+        "name": "Quiet Companion",
+        "english": "Quiet Companion",
+        "pose": "Spreading a blanket beside them",
+        "firstTask": ""
+      }
+    },
+    "issue": "Issue my card",
+    "issueAgain": "Make my card again",
+    "issuing": "Preparing your card…",
+    "termLabel": "Term",
+    "termValue": "As long as you like",
+    "issuedOn": "Issued on",
+    "cardTitle": "Unemployed Fun Club Membership Card",
+    "sampleAria": "Sample membership card: {role}",
+    "issuedAria": "Issued membership card: {role}",
+    "imageAlt": "{role} membership card",
+    "sampleNote": "This is a sample. Once issued, you get a card with today's date.",
+    "issuedNote": "Issued, meow. Save the image and put it wherever you like.",
+    "htmlHeading": "Card contents",
+    "savePng": "Save image",
+    "openImage": "Open image (long-press to save)",
+    "share": "Share",
+    "shareDialogTitle": "Check your post text and image",
+    "shareConfirm": "Open the share sheet",
+    "sharePreviewAlt": "Membership card to share",
+    "copyPost": "Copy text",
+    "postWithTask": "I joined the Unemployed Fun Club as {role}. {firstTask} 🐾\n#2027Goals #2027年の目標",
+    "postWithoutTask": "I joined the Unemployed Fun Club as {role}. 🐾\n#2027Goals #2027年の目標",
+    "shareTitle": "My Unemployed Fun Club membership card",
+    "shareUnsupported": "This device can't open the share sheet, meow. Save the image and copy the text instead.",
+    "shareFailed": "Sharing didn't work, meow. Your card is still here.",
+    "savedNotice": "Saved your membership card on this device.",
+    "saveFailed": "Couldn't save on this device, meow. Save the image before you close this screen.",
+    "clear": "Delete the membership card on this device",
+    "clearWarning": "This only deletes the record on this device. Saved images and shared posts stay.",
+    "cleared": "Deleted the membership card on this device.",
+    "fontPending": "The font is still getting ready. Wait a moment and press again.",
+    "storageNote": "Your membership card info is only saved on this device.",
+    "saveHint": "If your device won't save the PNG, open the image and long-press to save.",
+    "roleLabel": "Role"
+  },
+  "cheers": {
+    "heading": "World Cheer Box",
+    "tagline": "For someone out there getting through today.",
+    "totalLabel": "Cheers received so far",
+    "firstPaw": "Be the first paw print.",
+    "send": "Send a cheer",
+    "sending": "Sending…",
+    "success": "Your cheer reached the World Cheer Box.",
+    "error": "We couldn't confirm that it arrived.",
+    "retry": "Retry with the same words",
+    "chooseLabel": "Words to send",
+    "kinds": {
+      "rest": "It’s okay to rest today.",
+      "tea": "I made you some tea.",
+      "here": "I’m glad you’re here."
+    },
+    "staticHeading": "Take some cheer home",
+    "staticBody": "This site's cheer box is napping right now. Take the words with you.",
+    "copyPhrase": "Copy",
+    "copiedPhrase": "Copied, meow",
+    "copyPhraseAria": "Copy “{kind}”",
+    "loading": "Loading cheers…",
+    "loadFailed": "Couldn't load the counts, meow. You can still take the words with you.",
+    "rateLimited": "Take a short break, meow. You can retry from {time}.",
+    "count": "{count}",
+    "kindCount": "“{kind}”: {count}",
+    "totalValue": "Cheers received so far: {count}",
+    "privacyLink": "Privacy",
+    "apiNote": "You can send without a membership card. Only the fixed phrases are counted.",
+    "youSent": "Sent, meow."
+  },
+  "banners": {
+    "heading": "Banner Shelf",
+    "intro1": "Linking is free! Banners are best taken home, meow. Please don't hotlink.",
+    "intro2": "Just putting up a banner is welcome too! Want to join the ring? See the instructions below.",
+    "generalHeading": "Link banners",
+    "sizeLabel": "{w}×{h}px",
+    "originalLabel": "Full size",
+    "enlargedLabel": "Enlarged preview",
+    "enlargedNote": "The enlarged preview is not the distribution file. Save the full-size image with the save button.",
+    "save": "Save",
+    "saveFile": "Save as {size}.png",
+    "htmlHeading": "HTML",
+    "copyHtml": "Copy HTML",
+    "copyHtmlAria": "Copy HTML for the {size} banner",
+    "copied": "Copied, meow",
+    "copyFailed": "Couldn't copy. Select the field and copy it by hand.",
+    "linkTarget": "Links to: the entrance in {language}",
+    "fileNote": "Save the image as {file} in the same folder as your HTML.",
+    "bannerAlt": "{name} HQ",
+    "universalHeading": "Text-free shared banner",
+    "universalNote": "A cat-and-globe banner for languages we haven't translated yet.",
+    "ringSectionHeading": "For WebRing members",
+    "ringIntro": "Choose your site's fixed ID to get the code. You can only choose from registered site names.",
+    "ringSelect": "Registered site",
+    "ringNone": "There are no sites in the ring yet.",
+    "ringNotMember": "This site isn't in the ring. See the roster page for how to join.",
+    "ringCodeHeading": "Embed code",
+    "ringFileNote": "Save the image as 200x40.png in the same folder as your HTML.",
+    "joinLink": "How to join",
+    "ringActiveOnly": "Only active sites can be selected.",
+    "bannerLanguage": "{language}",
+    "sectionLanguageNote": "Samples and text for each language."
+  },
+  "ring": {
+    "heading": "Unemployed Fun Club WebRing",
+    "lead": "One ring for the whole world, not split by language. You can filter the roster by language.",
+    "rosterHeading": "Roster",
+    "filterLabel": "Filter by language",
+    "filterAll": "All",
+    "empty": "Founding site wanted!",
+    "emptyBody": "No sites have joined yet, meow. You can still take a banner home today.",
+    "siteCount": "{count} sites",
+    "status": {
+      "active": "Open",
+      "paused": "Resting"
+    },
+    "languagesLabel": "Languages",
+    "openSite": "Open site",
+    "joinHeading": "How to join",
+    "joinSteps": {
+      "step1": "Send the site name, public HTTPS URL, and languages to the manager.",
+      "step2": "The manager checks the application and destination, then issues a fixed ID.",
+      "step3": "Put the issued code on your site. The manager checks it and adds you to the roster.",
+      "step4": "Changes, pauses, and departures use the same contact. Contact details never appear in the roster."
+    },
+    "contact": "Contact the manager",
+    "contactPending": "Registration coming soon",
+    "contactNote": "Contact details are never included in the public roster.",
+    "codeHeading": "Embed code",
+    "codeLink": "You can make your embed code on the Banner Shelf.",
+    "ringNavLabel": "Unemployed Fun Club WebRing",
+    "prev": "← Prev",
+    "next": "Next →",
+    "random": "Random",
+    "roster": "Roster",
+    "memberLink": "Go to {title}",
+    "notFound": "No site with that ID was found, meow. It may be paused or have left.",
+    "backToRoster": "Back to the roster",
+    "redirecting": "Redirecting…",
+    "redirectNote": "If it doesn't move, open the destination below.",
+    "destinationLink": "Open destination",
+    "endWrap": "At either end, it wraps around to the other side.",
+    "onlySelf": "There are no other sites, so you're going back to HQ.",
+    "randomNote": "Random picks with equal probability from everyone except this site.",
+    "languageFilterEmpty": "No sites in this language yet, meow.",
+    "backToEntrance": "Back to the entrance"
+  },
+  "admin": {
+    "heading": "Manager's Room",
+    "lead": "Everything here is public. No secrets are kept here, meow.",
+    "originHeading": "Why this club exists",
+    "originBody": "Our goal for 2027 is to give everyone, everywhere, a friend who says, ‘It’s okay to take today off.’",
+    "originBody2": "The Unemployed Fun Club is a first step: a meeting place for people who work, are looking for work, or are taking a break.",
+    "linksHeading": "Linking",
+    "linksBody": "Banners are yours to take home. Please don't hotlink. The Banner Shelf has ready-made code.",
+    "bannerLink": "To the Banner Shelf",
+    "contactHeading": "Join, change, or leave",
+    "contactBody": "Ring applications, site name / URL / language changes, pauses, and departures go through this contact. Contact details are not shown on the public roster.",
+    "contactPending": "Registration coming soon",
+    "privacyHeading": "Privacy",
+    "privacyItems": [
+      "The membership card role and issue date are saved in localStorage on this device. A role choice before issuing is kept only in the tab.",
+      "Language choice is saved in localStorage; visit numbers and unsent cheer IDs are saved in sessionStorage.",
+      "The visitor counter sends one random visit ID. Receipts are deleted after 48 hours; only the cumulative number remains.",
+      "The Cheer Box receives only the fixed phrase ID and a send ID. Receipts are deleted after 48 hours; only the cumulative counts for three phrases remain.",
+      "Your IP address is used temporarily for rate limiting. It is not written to persistent application logs.",
+      "Access logs kept by the hosting provider follow that provider's policy.",
+      "No analytics, ads, logins, or free-form posts are used."
+    ],
+    "counterHeading": "About the Fallen Angel Counter",
+    "languageStatsHeading": "Measured language coverage",
+    "languageStats": "Searchable languages {searchable} / Reviewed {reviewed} / Machine translated {machine} / Translation wanted {translating}",
+    "languageStatsUpdated": "Updated: {date}",
+    "languageSource": "Source data: {source} ({version})",
+    "requestHeading": "Want a language added?",
+    "requestBody": "For a missing language, copy the request template (autonym, region, script optional) and send it through the contact.",
+    "requestCopy": "Copy request",
+    "jokesHeading": "Self-Deprecation Joke Book",
+    "jokeLocation": "Shown at: {location}",
+    "statusHeading": "The Manager's Stats (Jokes)",
+    "diaryHeading": "The Leader's Diary",
+    "authHeading": "Unemployment Verification (Just for Fun)",
+    "updatesHeading": "Real changelog",
+    "updatesNote": "Only real update dates are listed.",
+    "newsNone": "No updates yet.",
+    "backTop": "Back to top"
+  },
+  "trap": {
+    "heading": "The Cat Job Center",
+    "resumeQuestion": "Did you bring your résumé?",
+    "strong": "Too bad! This is the Cat Job Center.",
+    "job": "Today's opening: Warmed-sunspot-sitter, 1 position",
+    "hours": "Hours: until the cat arrives. Pay: the right to give up your seat",
+    "back": "Tear up the résumé and go back",
+    "toHq": "Go straight to HQ",
+    "note": "The joke ends on this page, meow. No file picker, no transfer to job sites, no personal information."
+  },
+  "exit": {
+    "heading": "Take care",
+    "message": "I'd love to say I won't let you leave… but you've done enough today.",
+    "sleep": "Enjoy the sleeping face…",
+    "note": "Going back and closing the tab are not blocked."
+  },
+  "attic": {
+    "heading": "The Fallen Angel's Attic",
+    "secret": "The focus you used to find this would look good on a résumé, meow.",
+    "bannerText": "The Fallen Angel's Attic",
+    "bannerAlt": "The Fallen Angel's Attic limited gold banner",
+    "saveBanner": "Save the limited banner",
+    "note": "This is a public page anyone can read, meow. No secrets here."
+  },
+  "tea": {
+    "heading": "The Tea Room",
+    "message": "Until the tea goes cold, doing nothing is okay, meow.",
+    "refill": "Refill",
+    "refilled": "Steam is rising, meow.",
+    "steamLabel": "Steam",
+    "note": "Press refill and the steam rises once."
+  },
+  "kiriban": {
+    "heading": "The Kiriban Museum",
+    "intro": "Hit a kiriban and take home a souvenir image with the number.",
+    "note": "The souvenir image is made on this device. Saving it doesn't add another visit."
+  },
+  "works": {
+    "heading": "Under Construction",
+    "completion": "Expected completion: tomorrow",
+    "progressLabel": "Progress",
+    "progressValue": "99%",
+    "remaining": "The remaining 1% is left to tomorrow's me.",
+    "note": "Forever under construction."
+  },
+  "languages": {
+    "heading": "World Languages",
+    "intro": "An index of languages you can read and languages we'd like to add.",
+    "published": "Available now",
+    "publishedNote": "Languages with the full text ready.",
+    "other": "Coming up",
+    "otherNote": "No text yet, but you can request them.",
+    "statusLabel": "Status",
+    "count": "{count} results",
+    "searchNote": "Use your browser's find-in-page to search.",
+    "requestHeading": "Want a language added?",
+    "requestBody": "For a missing language, copy the request template (autonym, region, script optional) and send it through the contact.",
+    "requestCopy": "Copy request",
+    "contact": "Contact the manager",
+    "contactPending": "Registration coming soon",
+    "searchableStat": "Searchable languages: {count}",
+    "backToIndex": "Back to the entrance",
+    "detectedHeading": "Your browser language",
+    "detectedAction": "Read in {language}",
+    "signVideoNote": "Sign-language videos are not available yet, meow. They are separate from text translation and will come later."
+  },
+  "notFound": {
+    "heading": "Page not found, meow",
+    "body": "Check the URL, or look in the roster.",
+    "home": "To HQ",
+    "ring": "To the ring roster"
+  }
+}

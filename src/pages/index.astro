@@ -1,0 +1,21 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import EntranceContent from '../components/EntranceContent.astro';
+import RootHint from '../components/RootHint.astro';
+import { t } from '../i18n';
+---
+
+<BaseLayout
+  locale="ja"
+  title={t('ja', 'meta.entrance.title')}
+  description={t('ja', 'meta.entrance.description')}
+  pathSuffix="/"
+  canonicalPath="/"
+  showReturnLinks={false}
+  footerHalo
+  root
+  pageKind="root"
+>
+  <RootHint />
+  <EntranceContent locale="ja" />
+</BaseLayout>

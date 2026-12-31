@@ -1,0 +1,30 @@
+---
+import LanguagePicker from './LanguagePicker.astro';
+import { t } from '../i18n';
+import { entrancePath } from '../lib/site';
+import LanguageJoke from './LanguageJoke.astro';
+import PixelCatBlink from './PixelCatBlink.astro';
+
+interface Props {
+  locale: string;
+  root?: boolean;
+  pageKind?: 'page' | 'root' | 'languages' | 'notFound';
+}
+
+const { locale, root = false, pageKind = 'page' } = Astro.props;
+---
+
+<header class="language-bar">
+  <a class="site-mark" href={root ? '/' : entrancePath(locale)}>
+    <PixelCatBlink />
+    <span>{t(locale, 'site.name')}</span>
+  </a>
+  <LanguagePicker locale={locale} pageKind={pageKind} />
+</header>
+<LanguageJoke locale={locale} />
+
+<noscript>
+  <p class="center">
+    <a class="button button--small" href="/languages/">{t(locale, 'language.staticIndex')}</a>
+  </p>
+</noscript>

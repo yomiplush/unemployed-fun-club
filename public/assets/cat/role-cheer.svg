@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600" role="img" aria-label="A white fallen-angel cat holding a megaphone backwards">
+  <title>Cheer Captain — Unemployed-kun</title>
+  <ellipse cx="300" cy="104" rx="132" ry="32" fill="none" stroke="#fff3a0" stroke-width="22" opacity="0.28"/>
+  <ellipse cx="300" cy="104" rx="132" ry="32" fill="none" stroke="#ffd23f" stroke-width="14"/>
+  <path d="M196 96 Q300 66 404 96" fill="none" stroke="#fff8cf" stroke-width="4" stroke-linecap="round" opacity="0.9"/>
+  <g fill="#19192f" stroke="#0c0c1c" stroke-width="6" stroke-linejoin="round">
+    <path d="M188 326 C160 302 118 288 74 288 C94 302 110 318 120 336 C96 332 78 334 60 342 C86 352 106 364 120 380 C98 384 80 392 66 406 C100 406 136 398 162 384 Z"/>
+    <path d="M412 326 C440 302 482 288 526 288 C506 302 490 318 480 336 C504 332 522 334 540 342 C514 352 494 364 480 380 C502 384 520 392 534 406 C500 406 464 398 438 384 Z"/>
+  </g>
+  <g fill="#373765" opacity="0.9">
+    <path d="M150 322 C128 312 106 304 84 300 C102 312 118 324 130 340 Z"/>
+    <path d="M450 322 C472 312 494 304 516 300 C498 312 482 324 470 340 Z"/>
+  </g>
+  <path d="M446 498 C534 524 578 470 555 423 C543 399 511 396 501 418" fill="none" stroke="#cfc9bb" stroke-width="44" stroke-linecap="round"/>
+  <path d="M446 498 C534 524 578 470 555 423 C543 399 511 396 501 418" fill="none" stroke="#fffdf7" stroke-width="32" stroke-linecap="round"/>
+  <ellipse cx="300" cy="430" rx="168" ry="138" fill="#fffdf7" stroke="#cfc9bb" stroke-width="7"/>
+  <path d="M300 332 C382 332 448 388 456 448 C410 494 190 494 144 448 C152 388 218 332 300 332 Z" fill="#fff7e6" opacity="0.5"/>
+  <ellipse cx="232" cy="548" rx="58" ry="30" fill="#fffdf7" stroke="#cfc9bb" stroke-width="7"/>
+  <ellipse cx="368" cy="548" rx="58" ry="30" fill="#fffdf7" stroke="#cfc9bb" stroke-width="7"/>
+  <path d="M210 548 v18 M232 546 v20 M254 548 v18" stroke="#d8ccb8" stroke-width="4" stroke-linecap="round"/>
+  <path d="M346 548 v18 M368 546 v20 M390 548 v18" stroke="#d8ccb8" stroke-width="4" stroke-linecap="round"/>
+  <path d="M158 232 L176 104 L258 176 Z" fill="#fffdf7" stroke="#cfc9bb" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M442 232 L424 104 L342 176 Z" fill="#fffdf7" stroke="#cfc9bb" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M182 210 L190 138 L238 180 Z" fill="#ffc3d2"/>
+  <path d="M418 210 L410 138 L362 180 Z" fill="#ffc3d2"/>
+  <ellipse cx="300" cy="272" rx="152" ry="126" fill="#fffdf7" stroke="#cfc9bb" stroke-width="7"/>
+  <!-- happy closed eyes -->
+  <path d="M216 276 Q238 248 260 276" fill="none" stroke="#24243a" stroke-width="11" stroke-linecap="round"/>
+  <path d="M340 276 Q362 248 384 276" fill="none" stroke="#24243a" stroke-width="11" stroke-linecap="round"/>
+  <ellipse cx="204" cy="318" rx="26" ry="13" fill="#ffc3d2" opacity="0.65"/>
+  <ellipse cx="396" cy="318" rx="26" ry="13" fill="#ffc3d2" opacity="0.65"/>
+  <path d="M291 298 Q300 289 309 298 Q300 309 291 298 Z" fill="#ff9bb5"/>
+  <path d="M270 316 Q300 356 330 316 Z" fill="#7a2f45" stroke="#5a4a4a" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M284 334 Q300 350 316 334 Q300 326 284 334 Z" fill="#ff9bb5"/>
+  <g stroke="#cfc9bb" stroke-width="4" stroke-linecap="round" opacity="0.9">
+    <path d="M218 312 L140 298 M214 324 L132 326 M218 336 L142 354"/>
+    <path d="M382 312 L460 298 M386 324 L468 326 M382 336 L458 354"/>
+  </g>
+  <!-- megaphone, held backwards -->
+  <g>
+    <path d="M356 352 L512 406 L512 452 L356 506 Z" fill="#ffd23f" stroke="#8a6500" stroke-width="7" stroke-linejoin="round"/>
+    <ellipse cx="356" cy="429" rx="34" ry="78" fill="#7a5a00" stroke="#8a6500" stroke-width="8"/>
+    <ellipse cx="356" cy="429" rx="22" ry="60" fill="#3c2c00" opacity="0.9"/>
+    <rect x="500" y="408" width="30" height="42" rx="7" fill="#8a6500"/>
+    <path d="M420 498 q14 48 54 58" fill="none" stroke="#8a6500" stroke-width="12" stroke-linecap="round"/>
+    <path d="M420 498 q14 48 54 58" fill="none" stroke="#fff2cc" stroke-width="4" stroke-linecap="round"/>
+    <path d="M376 380 L492 424" stroke="#fff3a0" stroke-width="5" opacity="0.8"/>
+    <path d="M376 482 L492 440" stroke="#fff3a0" stroke-width="5" opacity="0.8"/>
+  </g>
+  <!-- paws -->
+  <ellipse cx="388" cy="474" rx="40" ry="30" fill="#fffdf7" stroke="#cfc9bb" stroke-width="7"/>
+  <ellipse cx="470" cy="430" rx="36" ry="28" fill="#fffdf7" stroke="#cfc9bb" stroke-width="7"/>
+  <path d="M374 476 h3 M388 470 v12 M402 476 h3" stroke="#d8ccb8" stroke-width="4" stroke-linecap="round"/>
+  <path d="M456 432 h3 M470 426 v12 M484 432 h3" stroke="#d8ccb8" stroke-width="4" stroke-linecap="round"/>
+  <!-- floating star confetti -->
+  <g fill="#fff3a0">
+    <path d="M84 172 l7 15 15 7 -15 7 -7 15 -7 -15 -15 -7 15 -7z"/>
+    <path d="M512 220 l5 11 11 5 -11 5 -5 11 -5 -11 -11 -5 11 -5z"/>
+    <path d="M72 430 l5 10 10 5 -10 5 -5 10 -5 -10 -10 -5 10 -5z"/>
+    <path d="M532 486 l6 12 12 6 -12 6 -6 12 -6 -12 -12 -6 12 -6z" opacity="0.8"/>
+    <circle cx="116" cy="246" r="5" fill="#ff99ff"/>
+    <circle cx="486" cy="176" r="5" fill="#99ddff"/>
+    <circle cx="530" cy="544" r="4" fill="#ff99ff"/>
+    <circle cx="86" cy="536" r="4" fill="#99ddff"/>
+  </g>
+</svg>

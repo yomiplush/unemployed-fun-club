@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600" role="img" aria-label="A white fallen-angel cat spreading a blanket beside it">
+  <title>Quiet Companion — Unemployed-kun</title>
+  <ellipse cx="300" cy="104" rx="132" ry="32" fill="none" stroke="#fff3a0" stroke-width="22" opacity="0.28"/>
+  <ellipse cx="300" cy="104" rx="132" ry="32" fill="none" stroke="#ffd23f" stroke-width="14"/>
+  <path d="M196 96 Q300 66 404 96" fill="none" stroke="#fff8cf" stroke-width="4" stroke-linecap="round" opacity="0.9"/>
+  <g fill="#19192f" stroke="#0c0c1c" stroke-width="6" stroke-linejoin="round">
+    <path d="M188 326 C160 302 118 288 74 288 C94 302 110 318 120 336 C96 332 78 334 60 342 C86 352 106 364 120 380 C98 384 80 392 66 406 C100 406 136 398 162 384 Z"/>
+    <path d="M412 326 C440 302 482 288 526 288 C506 302 490 318 480 336 C504 332 522 334 540 342 C514 352 494 364 480 380 C502 384 520 392 534 406 C500 406 464 398 438 384 Z"/>
+  </g>
+  <g fill="#373765" opacity="0.9">
+    <path d="M150 322 C128 312 106 304 84 300 C102 312 118 324 130 340 Z"/>
+    <path d="M450 322 C472 312 494 304 516 300 C498 312 482 324 470 340 Z"/>
+  </g>
+  <path d="M446 498 C534 524 578 470 555 423 C543 399 511 396 501 418" fill="none" stroke="#cfc9bb" stroke-width="44" stroke-linecap="round"/>
+  <path d="M446 498 C534 524 578 470 555 423 C543 399 511 396 501 418" fill="none" stroke="#fffdf7" stroke-width="32" stroke-linecap="round"/>
+  <ellipse cx="300" cy="430" rx="168" ry="138" fill="#fffdf7" stroke="#cfc9bb" stroke-width="7"/>
+  <path d="M300 332 C382 332 448 388 456 448 C410 494 190 494 144 448 C152 388 218 332 300 332 Z" fill="#fff7e6" opacity="0.5"/>
+  <ellipse cx="232" cy="548" rx="58" ry="30" fill="#fffdf7" stroke="#cfc9bb" stroke-width="7"/>
+  <ellipse cx="368" cy="548" rx="58" ry="30" fill="#fffdf7" stroke="#cfc9bb" stroke-width="7"/>
+  <path d="M210 548 v18 M232 546 v20 M254 548 v18" stroke="#d8ccb8" stroke-width="4" stroke-linecap="round"/>
+  <path d="M346 548 v18 M368 546 v20 M390 548 v18" stroke="#d8ccb8" stroke-width="4" stroke-linecap="round"/>
+  <path d="M158 232 L176 104 L258 176 Z" fill="#fffdf7" stroke="#cfc9bb" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M442 232 L424 104 L342 176 Z" fill="#fffdf7" stroke="#cfc9bb" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M182 210 L190 138 L238 180 Z" fill="#ffc3d2"/>
+  <path d="M418 210 L410 138 L362 180 Z" fill="#ffc3d2"/>
+  <ellipse cx="300" cy="272" rx="152" ry="126" fill="#fffdf7" stroke="#cfc9bb" stroke-width="7"/>
+  <ellipse cx="238" cy="270" rx="19" ry="25" fill="#24243a"/>
+  <ellipse cx="362" cy="270" rx="19" ry="25" fill="#24243a"/>
+  <circle cx="232" cy="261" r="6" fill="#ffffff"/>
+  <circle cx="356" cy="261" r="6" fill="#ffffff"/>
+  <ellipse cx="204" cy="318" rx="26" ry="13" fill="#ffc3d2" opacity="0.6"/>
+  <ellipse cx="396" cy="318" rx="26" ry="13" fill="#ffc3d2" opacity="0.6"/>
+  <path d="M291 300 Q300 291 309 300 Q300 311 291 300 Z" fill="#ff9bb5"/>
+  <path d="M300 308 Q288 320 276 308 M300 308 Q312 320 324 308" fill="none" stroke="#5a4a4a" stroke-width="5" stroke-linecap="round"/>
+  <g stroke="#cfc9bb" stroke-width="4" stroke-linecap="round" opacity="0.9">
+    <path d="M218 314 L140 300 M214 326 L132 328 M218 338 L142 356"/>
+    <path d="M382 314 L460 300 M386 326 L468 328 M382 338 L458 356"/>
+  </g>
+  <!-- soft blanket spread beside the cat -->
+  <g>
+    <path d="M392 494 L566 468 L590 566 L414 588 Z" fill="#b8a6ff" stroke="#5a4aa8" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M392 494 L566 468 L574 496 L400 522 Z" fill="#d6ccff" opacity="0.85"/>
+    <g stroke="#8f7be0" stroke-width="3" opacity="0.8">
+      <path d="M448 512 L466 578 M494 504 L512 570 M540 498 L556 558"/>
+      <path d="M408 532 L566 506 M422 558 L576 532"/>
+    </g>
+    <path d="M458 534 a15 15 0 1 0 20 22 a19 19 0 1 1 -20 -22z" fill="#fff3a0" opacity="0.9"/>
+    <path d="M522 522 l5 11 11 5 -11 5 -5 11 -5 -11 -11 -5 11 -5z" fill="#fff3a0" opacity="0.75"/>
+  </g>
+  <!-- paw resting on the blanket -->
+  <ellipse cx="414" cy="492" rx="46" ry="32" fill="#fffdf7" stroke="#cfc9bb" stroke-width="7"/>
+  <path d="M398 494 h3 M414 488 v12 M430 494 h3" stroke="#d8ccb8" stroke-width="4" stroke-linecap="round"/>
+  <!-- other front paw -->
+  <ellipse cx="246" cy="512" rx="42" ry="30" fill="#fffdf7" stroke="#cfc9bb" stroke-width="7"/>
+  <path d="M232 514 h3 M246 508 v12 M260 514 h3" stroke="#d8ccb8" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#fff3a0" opacity="0.9">
+    <path d="M90 178 l7 15 15 7 -15 7 -7 15 -7 -15 -15 -7 15 -7z"/>
+    <path d="M514 226 l5 11 11 5 -11 5 -5 11 -5 -11 -11 -5 11 -5z"/>
+  </g>
+</svg>

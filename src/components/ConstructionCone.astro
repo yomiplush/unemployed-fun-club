@@ -1,0 +1,13 @@
+---
+interface Props { label: string; }
+const { label } = Astro.props;
+---
+<svg class="cone-art" viewBox="0 0 200 220" role="img" aria-label={label} xmlns="http://www.w3.org/2000/svg">
+  <ellipse cx="100" cy="196" rx="80" ry="16" fill="#000000" opacity="0.45" />
+  <path d="M100 18 L168 184 H32 Z" fill="#ff7a1a" stroke="#8a3500" stroke-width="6" stroke-linejoin="round" />
+  <path d="M64 78 H136 L146 104 H54 Z" fill="#ffffff" opacity="0.92" />
+  <path d="M48 126 H152 L160 148 H40 Z" fill="#ffffff" opacity="0.92" />
+  <path d="M30 184 H170 L182 206 H18 Z" fill="#ff7a1a" stroke="#8a3500" stroke-width="6" stroke-linejoin="round" />
+  <path d="M52 190 H148 M40 199 H160" stroke="#8a3500" stroke-width="3" opacity="0.55" />
+  <text x="100" y="112" text-anchor="middle" font-size="18" font-weight="700" font-family="'Noto Sans JP','Noto Sans CJK JP',sans-serif" fill="#8a3500">{label}</text>
+</svg>

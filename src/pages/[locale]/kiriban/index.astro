@@ -1,0 +1,23 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import KiribanTools from '../../../components/KiribanTools.astro';
+import { t } from '../../../i18n';
+import { localeStaticPaths } from '../../../i18n/locales';
+
+export function getStaticPaths() {
+  return localeStaticPaths();
+}
+const { locale } = Astro.props;
+---
+
+<BaseLayout
+  locale={locale}
+  title={t(locale, 'meta.kiriban.title')}
+  description={t(locale, 'meta.kiriban.description')}
+  pathSuffix="/kiriban/"
+  canonicalPath={`/${locale}/kiriban/`}
+>
+  <h1 class="rainbow">{t(locale, 'kiriban.heading')}</h1>
+  <p class="center">{t(locale, 'kiriban.intro')}</p>
+  <KiribanTools locale={locale} />
+</BaseLayout>

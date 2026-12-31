@@ -1,0 +1,76 @@
+---
+import Aa from './Aa.astro';
+import { t } from '../i18n';
+import { intlLocale } from '../i18n/locales';
+
+interface Props {
+  locale: string;
+  emphasis?: boolean;
+}
+
+const { locale, emphasis = false } = Astro.props;
+const valueLabel = t(locale, 'counter.valueLabel');
+const [labelBefore, ...labelRest] = valueLabel.split('{number}');
+const labelAfter = labelRest.join('{number}');
+
+const labels = {
+  valueLabel: t(locale, 'counter.valueLabel'),
+  total: t(locale, 'counter.total'),
+  nextKiriban: t(locale, 'counter.nextKiriban'),
+  nextKiribanNone: t(locale, 'counter.nextKiribanNone'),
+  kiribanTitle: t(locale, 'counter.kiribanTitle'),
+  kiribanText: t(locale, 'counter.kiribanText'),
+  kiribanImageAlt: t(locale, 'counter.kiribanImageAlt'),
+  kita: t(locale, 'counter.kiriKita'),
+  download: t(locale, 'counter.download'),
+  siteName: t(locale, 'site.name'),
+};
+
+const config = {
+  locale,
+  intlLocale: intlLocale(locale),
+  catUrl: '/assets/cat/role-tea.svg',
+  labels,
+};
+---
+
+<div class="counter" data-counter data-config={JSON.stringify(config)}>
+  <p
+    class:list={['counter__line', { 'counter__line--entrance': emphasis }]}
+    data-counter-line
+    hidden
+  >
+    <span>{labelBefore}</span>
+    <a class="counter__number-link" href={`/${locale}/kiriban/`}>
+      <span class="counter__display" aria-hidden="true" data-counter-display></span>
+      <span class="sr-only" data-counter-number></span>
+    </a>
+    <span>{labelAfter}</span>
+  </p>
+
+  <p class="counter__sleeping" data-counter-sleeping>{t(locale, 'counter.sleeping')}</p>
+  <p class="counter__next" data-counter-next hidden></p>
+  <p class="counter__total" data-counter-total hidden></p>
+  <p class="sr-only" role="status" aria-live="polite" data-counter-announce></p>
+
+  <section class="kiriban-celebrate" data-counter-celebrate hidden>
+    <h2>{t(locale, 'counter.kiribanTitle')}</h2>
+    <p>{t(locale, 'counter.kiribanText')}</p>
+    <Aa
+      pose="kiriban"
+      caption={t(locale, 'entrance.aaKiribanDescription')}
+      fallbackLabel={t(locale, 'entrance.svgFallback')}
+    />
+    <p class="kita" data-counter-kita></p>
+    <img data-counter-image hidden alt="" />
+    <p>
+      <a class="button button--small" data-counter-download hidden download>
+        {t(locale, 'counter.download')}
+      </a>
+    </p>
+  </section>
+</div>
+
+<script>
+  import '../scripts/visit';
+</script>

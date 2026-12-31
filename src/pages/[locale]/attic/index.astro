@@ -1,0 +1,43 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Aa from '../../../components/Aa.astro';
+import { t } from '../../../i18n';
+import { localeStaticPaths } from '../../../i18n/locales';
+
+export function getStaticPaths() {
+  return localeStaticPaths();
+}
+const { locale } = Astro.props;
+const bannerHref = `/banners/v1/${locale}/attic-200x40.png`;
+---
+
+<BaseLayout
+  locale={locale}
+  title={t(locale, 'meta.attic.title')}
+  description={t(locale, 'meta.attic.description')}
+  pathSuffix="/attic/"
+  canonicalPath={`/${locale}/attic/`}
+>
+  <h1 class="rainbow">{t(locale, 'attic.heading')}</h1>
+  <p class="lead center gold">{t(locale, 'attic.secret')}</p>
+  <Aa
+    pose="welcome"
+    caption={t(locale, 'entrance.aaWelcomeDescription')}
+    fallbackLabel={t(locale, 'entrance.svgFallback')}
+  />
+  <div class="center">
+    <img
+      class="banner-img"
+      src={bannerHref}
+      width="200"
+      height="40"
+      alt={t(locale, 'attic.bannerAlt')}
+    />
+    <p>
+      <a class="button button--small" href={bannerHref} download="attic-200x40.png">
+        {t(locale, 'attic.saveBanner')}
+      </a>
+    </p>
+  </div>
+  <p class="note center">{t(locale, 'attic.note')}</p>
+</BaseLayout>

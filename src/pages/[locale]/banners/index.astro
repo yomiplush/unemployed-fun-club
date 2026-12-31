@@ -1,0 +1,285 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { t } from '../../../i18n';
+import { LOCALES, localeMeta, localeStaticPaths } from '../../../i18n/locales';
+import { SITE_URL } from '../../../lib/site';
+import {
+  activeRingSites,
+  buildBannerCode,
+  buildRingCode,
+  validateRingSites,
+} from '../../../lib/ring';
+import ringData from '../../../data/ring.json';
+
+export function getStaticPaths() {
+  return localeStaticPaths();
+}
+
+const { locale } = Astro.props;
+const sites = validateRingSites(ringData);
+const activeSites = activeRingSites(sites);
+const sizes = [
+  { key: '200x40', width: 200, height: 40 },
+  { key: '88x31', width: 88, height: 31 },
+] as const;
+
+const groups = LOCALES.map((item) => {
+  const alt = t(item.tag, 'banners.bannerAlt', { name: t(item.tag, 'site.name') });
+  return {
+    tag: item.tag,
+    autonym: item.autonym,
+    english: item.english,
+    alt,
+    items: sizes.map((size) => {
+      const imagePath = `/banners/v1/${item.tag}/${size.key}.png`;
+      const id = `banner-${item.tag}-${size.key}`;
+      const code = buildBannerCode({
+        siteOrigin: SITE_URL,
+        locale: item.tag,
+        width: size.width,
+        height: size.height,
+        alt,
+      });
+      return { ...size, imagePath, id, code };
+    }),
+  };
+});
+
+const universalAlt = t(locale, 'banners.bannerAlt', { name: t(locale, 'site.name') });
+const universalItems = sizes.map((size) => ({
+  ...size,
+  imagePath: `/banners/v1/und/${size.key}.png`,
+  id: `banner-und-${size.key}`,
+  code: buildBannerCode({
+    siteOrigin: SITE_URL,
+    locale: null,
+    width: size.width,
+    height: size.height,
+    alt: universalAlt,
+  }),
+}));
+
+const ringCodes = activeSites.map((site, index) => ({
+  site,
+  code: buildRingCode({
+    siteOrigin: SITE_URL,
+    locale,
+    memberId: site.id,
+    labels: {
+      navLabel: t(locale, 'ring.ringNavLabel'),
+      prev: t(locale, 'ring.prev'),
+      next: t(locale, 'ring.next'),
+      random: t(locale, 'ring.random'),
+      roster: t(locale, 'ring.roster'),
+      alt: t(locale, 'banners.bannerAlt', { name: t(locale, 'site.name') }),
+    },
+  }),
+  visible: index === 0,
+}));
+const ringSelectConfig = { storageKey: 'mushoku.ringChoice.v1' };
+---
+
+<BaseLayout
+  locale={locale}
+  title={t(locale, 'meta.banners.title')}
+  description={t(locale, 'meta.banners.description')}
+  pathSuffix="/banners/"
+  canonicalPath={`/${locale}/banners/`}
+>
+  <h1 class="rainbow">{t(locale, 'banners.heading')}</h1>
+  <p class="center">{t(locale, 'banners.intro1')}</p>
+  <p class="center">{t(locale, 'banners.intro2')}</p>
+  <p class="center note">{t(locale, 'banners.enlargedNote')}</p>
+
+  <h2 class="section-title">{t(locale, 'banners.generalHeading')}</h2>
+
+  {
+    groups.map((group) => (
+      <section class="banner-group" aria-labelledby={`banner-lang-${group.tag}`}>
+        <h3 id={`banner-lang-${group.tag}`}>
+          <span lang={group.tag}>{group.autonym}</span>{' '}
+          <span class="banner-lang-name">{group.english}</span>
+        </h3>
+        {group.items.map((item) => (
+          <div class="banner-item" id={`banner-item-${group.tag}-${item.key}`}>
+            <h4>{t(locale, 'banners.sizeLabel', { w: item.width, h: item.height })}</h4>
+            <div class="banner-figures">
+              <figure class="banner-figure">
+                <img
+                  class="banner-img"
+                  src={item.imagePath}
+                  width={item.width}
+                  height={item.height}
+                  alt={group.alt}
+                />
+                <figcaption>{t(locale, 'banners.originalLabel')}</figcaption>
+              </figure>
+              <figure class="banner-figure">
+                <img
+                  class="banner-img banner-img--enlarged"
+                  src={item.imagePath}
+                  width={item.width * 2}
+                  height={item.height * 2}
+                  alt=""
+                  loading="lazy"
+                />
+                <figcaption>{t(locale, 'banners.enlargedLabel')}</figcaption>
+              </figure>
+            </div>
+            <p class="note">
+              {t(locale, 'banners.linkTarget', { language: localeMeta(group.tag).autonym })}
+            </p>
+            <div class="copy-row">
+              <a
+                class="button button--small"
+                href={item.imagePath}
+                download={`${item.key}.png`}
+              >{t(locale, 'banners.save')}</a>
+              <span class="note">{t(locale, 'banners.saveFile', { size: item.key })}</span>
+            </div>
+            <p class="note">{t(locale, 'banners.fileNote', { file: `${item.key}.png` })}</p>
+            <textarea
+              class="code-field"
+              id={item.id}
+              readonly
+              spellcheck="false"
+              aria-label={`${t(locale, 'banners.htmlHeading')} ${item.key}`}
+            >{item.code}</textarea>
+            <div class="copy-row">
+              <button
+                type="button"
+                class="button button--small js-only"
+                data-copy-button
+                data-copy-source={item.id}
+                data-copy-done={t(locale, 'banners.copied')}
+                data-copy-failed={t(locale, 'banners.copyFailed')}
+                data-copy-status="banner-copy-status"
+                aria-label={t(locale, 'banners.copyHtmlAria', { size: item.key })}
+              >{t(locale, 'banners.copyHtml')}</button>
+              <span class="note">{t(locale, 'banners.htmlHeading')}</span>
+            </div>
+          </div>
+        ))}
+      </section>
+    ))
+  }
+
+  <section class="banner-group" aria-labelledby="banner-lang-und">
+    <h3 id="banner-lang-und">{t(locale, 'banners.universalHeading')}</h3>
+    <p class="note">{t(locale, 'banners.universalNote')}</p>
+    {
+      universalItems.map((item) => (
+        <div class="banner-item" id={`banner-item-und-${item.key}`}>
+          <h4>{t(locale, 'banners.sizeLabel', { w: item.width, h: item.height })}</h4>
+          <div class="banner-figures">
+            <figure class="banner-figure">
+              <img
+                class="banner-img"
+                src={item.imagePath}
+                width={item.width}
+                height={item.height}
+                alt={universalAlt}
+              />
+              <figcaption>{t(locale, 'banners.originalLabel')}</figcaption>
+            </figure>
+            <figure class="banner-figure">
+              <img
+                class="banner-img banner-img--enlarged"
+                src={item.imagePath}
+                width={item.width * 2}
+                height={item.height * 2}
+                alt=""
+                loading="lazy"
+              />
+              <figcaption>{t(locale, 'banners.enlargedLabel')}</figcaption>
+            </figure>
+          </div>
+          <div class="copy-row">
+            <a class="button button--small" href={item.imagePath} download={`${item.key}.png`}>
+              {t(locale, 'banners.save')}
+            </a>
+            <span class="note">{t(locale, 'banners.saveFile', { size: item.key })}</span>
+          </div>
+          <p class="note">{t(locale, 'banners.fileNote', { file: `${item.key}.png` })}</p>
+          <textarea
+            class="code-field"
+            id={item.id}
+            readonly
+            spellcheck="false"
+            aria-label={`${t(locale, 'banners.htmlHeading')} ${item.key}`}
+          >{item.code}</textarea>
+          <div class="copy-row">
+            <button
+              type="button"
+              class="button button--small js-only"
+              data-copy-button
+              data-copy-source={item.id}
+              data-copy-done={t(locale, 'banners.copied')}
+              data-copy-failed={t(locale, 'banners.copyFailed')}
+              data-copy-status="banner-copy-status"
+              aria-label={t(locale, 'banners.copyHtmlAria', { size: item.key })}
+            >{t(locale, 'banners.copyHtml')}</button>
+            <span class="note">{t(locale, 'banners.htmlHeading')}</span>
+          </div>
+        </div>
+      ))
+    }
+  </section>
+
+  <p class="inline-message" id="banner-copy-status" role="status" aria-live="polite"></p>
+
+  <section id="ring-code" class="panel" data-ring-picker data-config={JSON.stringify(ringSelectConfig)}>
+    <h2 class="section-title">{t(locale, 'banners.ringSectionHeading')}</h2>
+    <p>{t(locale, 'banners.ringIntro')}</p>
+    {
+      activeSites.length === 0 ? (
+        <>
+          <p>{t(locale, 'banners.ringNone')}</p>
+          <p>
+            <a href={`/${locale}/ring/`}>{t(locale, 'banners.joinLink')}</a>
+          </p>
+        </>
+      ) : (
+        <>
+          <p class="note">{t(locale, 'banners.ringActiveOnly')}</p>
+          <div class="form-row">
+            <label for="ring-code-select">{t(locale, 'banners.ringSelect')}</label>
+            <select id="ring-code-select" class="js-only" data-ring-select>
+              {ringCodes.map((item) => (
+                <option value={item.site.id}>{item.site.title}</option>
+              ))}
+            </select>
+          </div>
+          {ringCodes.map((item) => (
+            <div data-ring-code data-ring-id={item.site.id} hidden={!item.visible}>
+              <h3>{t(locale, 'banners.ringCodeHeading')} — {item.site.title}</h3>
+              <textarea
+                class="code-field"
+                id={`ring-code-${item.site.id}`}
+                readonly
+                spellcheck="false"
+                aria-label={`${t(locale, 'banners.ringCodeHeading')} ${item.site.title}`}
+              >{item.code}</textarea>
+              <div class="copy-row">
+                <button
+                  type="button"
+                  class="button button--small js-only"
+                  data-copy-button
+                  data-copy-source={`ring-code-${item.site.id}`}
+                  data-copy-done={t(locale, 'banners.copied')}
+                  data-copy-failed={t(locale, 'banners.copyFailed')}
+                  data-copy-status="banner-copy-status"
+                >{t(locale, 'banners.copyHtml')}</button>
+              </div>
+              <p class="note">{t(locale, 'banners.ringFileNote')}</p>
+            </div>
+          ))}
+        </>
+      )
+    }
+  </section>
+</BaseLayout>
+
+<script>
+  import '../../../scripts/banners';
+</script>

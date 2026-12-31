@@ -1,0 +1,54 @@
+---
+import Counter from './Counter.astro';
+import EntranceAa from './EntranceAa.astro';
+import { t } from '../i18n';
+
+interface Props {
+  locale: string;
+}
+
+const { locale } = Astro.props;
+---
+
+<!--
+  ソースを見るとはなかなかやるにゃ……
+  このサイトを開発する能力があるのに何故働いていないのか
+  という質問にはお答えできません。
+  Issue closed as not planned.
+  ヒント　猫の頭の輪っかはひとつ。ページの下にも、もうひとつ。
+-->
+<div class="entrance">
+  <h1 class="rainbow welcome">{t(locale, 'entrance.welcome')}</h1>
+  <p class="entrance__subtitle">～ {t(locale, 'site.nameEn')} ～</p>
+
+  <Counter locale={locale} emphasis />
+
+  <EntranceAa locale={locale} />
+
+  <hr class="entrance__rule" />
+
+  <p class="entrance__intro">{t(locale, 'entrance.intro')}</p>
+  <p class="entrance__warning">{t(locale, 'entrance.warning')}</p>
+
+  <div class="enter-row">
+    <a
+      class="enter-button"
+      href={`/${locale}/trap/`}
+      aria-label={t(locale, 'entrance.enterAria')}
+    >{t(locale, 'entrance.enter')}</a>
+    <a
+      class="button exit-button"
+      href={`/${locale}/exit/`}
+      aria-label={t(locale, 'entrance.exitAria')}
+    >{t(locale, 'entrance.exit')}</a>
+  </div>
+
+  <p class="link-row">
+    <a href={`/${locale}/home/`}>{t(locale, 'entrance.skipPlay')}</a>
+  </p>
+
+  <details class="hint" id="hints">
+    <summary>{t(locale, 'entrance.hintsTitle')}</summary>
+    <p>{t(locale, 'entrance.hintText')}</p>
+  </details>
+</div>

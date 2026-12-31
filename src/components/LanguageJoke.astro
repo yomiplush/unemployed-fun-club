@@ -1,0 +1,10 @@
+---
+import { t } from '../i18n';
+
+interface Props {
+  locale: string;
+}
+const { locale } = Astro.props;
+---
+
+<p class="joke-line small">{t(locale, 'jokes.items.language')}</p>

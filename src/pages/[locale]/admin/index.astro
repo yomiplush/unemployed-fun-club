@@ -1,0 +1,233 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Aa from '../../../components/Aa.astro';
+import { t, tList } from '../../../i18n';
+import { localeStaticPaths } from '../../../i18n/locales';
+import { RING_CONTACT_URL } from '../../../lib/site';
+import { JOKE_IDS } from '../../../lib/jokes';
+import { latestUpdates } from '../../../lib/updates';
+import { formatDate, formatDateFromTimestamp, formatNumber } from '../../../lib/format';
+import languagesData from '../../../i18n/languages.json';
+
+export function getStaticPaths() {
+  return localeStaticPaths();
+}
+
+const { locale } = Astro.props;
+const stats = languagesData.meta;
+const updates = latestUpdates();
+const privacy = tList(locale, 'admin.privacyItems');
+const diary = tList(locale, 'diary.entries');
+const statusRows = [
+  ['job', 'jobValue'],
+  ['money', 'moneyValue'],
+  ['credit', 'creditValue'],
+  ['motivation', 'motivationValue'],
+  ['sleep', 'sleepValue'],
+  ['skill', 'skillValue'],
+  ['future', 'futureValue'],
+] as const;
+const requestText = t(locale, 'language.requestText');
+---
+
+<BaseLayout
+  locale={locale}
+  title={t(locale, 'meta.admin.title')}
+  description={t(locale, 'meta.admin.description')}
+  pathSuffix="/admin/"
+  canonicalPath={`/${locale}/admin/`}
+>
+  <h1 class="rainbow">{t(locale, 'admin.heading')}</h1>
+  <p class="center">{t(locale, 'admin.lead')}</p>
+
+  <section class="panel">
+    <h2 class="section-title">{t(locale, 'admin.originHeading')}</h2>
+    <p>{t(locale, 'admin.originBody')}</p>
+    <p>{t(locale, 'admin.originBody2')}</p>
+  </section>
+
+  <section class="panel">
+    <h2 class="section-title">{t(locale, 'admin.linksHeading')}</h2>
+    <p>{t(locale, 'admin.linksBody')}</p>
+    <p>
+      <a class="button button--small" href={`/${locale}/banners/`}>{t(locale, 'admin.bannerLink')}</a>
+      <a class="button button--small" href={`/${locale}/ring/`}>{t(locale, 'home.menuRing')}</a>
+    </p>
+  </section>
+
+  <section class="panel">
+    <h2 class="section-title">{t(locale, 'admin.contactHeading')}</h2>
+    <p>{t(locale, 'admin.contactBody')}</p>
+    {
+      RING_CONTACT_URL ? (
+        <p>
+          <a class="button button--primary" href={RING_CONTACT_URL} target="_blank" rel="noopener noreferrer">
+            {t(locale, 'ring.contact')}
+          </a>
+        </p>
+      ) : (
+        <p class="center gold">{t(locale, 'admin.contactPending')}</p>
+      )
+    }
+    <p class="note">{t(locale, 'ring.contactNote')}</p>
+  </section>
+
+  <section class="panel" id="privacy">
+    <h2 class="section-title">{t(locale, 'admin.privacyHeading')}</h2>
+    <ul class="notes-list">
+      {privacy.map((item) => <li>{item}</li>)}
+    </ul>
+  </section>
+
+  <section class="panel">
+    <h2 class="section-title">{t(locale, 'admin.counterHeading')}</h2>
+    <p>{t(locale, 'counter.explanation')}</p>
+    <p class="note">{t(locale, 'counter.note')}</p>
+  </section>
+
+  <section class="panel">
+    <h2 class="section-title">{t(locale, 'admin.languageStatsHeading')}</h2>
+    <p>
+      {t(locale, 'admin.languageStats', {
+        searchable: formatNumber(locale, stats.counts.searchable),
+        reviewed: formatNumber(locale, stats.counts.reviewed),
+        machine: formatNumber(locale, stats.counts.machine),
+        translating: formatNumber(locale, stats.counts.translating),
+      })}
+    </p>
+    <p class="note">{t(locale, 'admin.languageStatsUpdated', { date: formatDateFromTimestamp(locale, stats.generatedAt) })}</p>
+    <p class="note">
+      {t(locale, 'admin.languageSource', {
+        source: 'IANA / ISO 639-3 / Unicode CLDR',
+        version: `CLDR ${stats.cldrVersion} / IANA ${stats.ianaFileDate}`,
+      })}
+    </p>
+    <p class="note">{t(locale, 'languages.signVideoNote')}</p>
+  </section>
+
+  <section class="panel">
+    <h2 class="section-title">{t(locale, 'admin.requestHeading')}</h2>
+    <p>{t(locale, 'admin.requestBody')}</p>
+    <textarea
+      class="code-field code-field--wrap"
+      id="language-request-text"
+      readonly
+      spellcheck="false"
+      aria-label={t(locale, 'admin.requestCopy')}
+    >{requestText}</textarea>
+    <div class="copy-row">
+      <button
+        type="button"
+        class="button button--small js-only"
+        data-copy-button
+        data-copy-source="language-request-text"
+        data-copy-done={t(locale, 'language.requestCopied')}
+        data-copy-failed={t(locale, 'common.copyFailed')}
+        data-copy-status="admin-copy-status"
+      >{t(locale, 'admin.requestCopy')}</button>
+      {RING_CONTACT_URL && (
+        <a class="button button--small" href={RING_CONTACT_URL} target="_blank" rel="noopener noreferrer">
+          {t(locale, 'ring.contact')}
+        </a>
+      )}
+    </div>
+    {!RING_CONTACT_URL && <p class="note">{t(locale, 'admin.contactPending')}</p>}
+    <p class="inline-message" id="admin-copy-status" role="status" aria-live="polite"></p>
+  </section>
+
+  <section class="panel">
+    <h2 class="section-title">{t(locale, 'admin.jokesHeading')}</h2>
+    <ul class="joke-list">
+      {JOKE_IDS.map((id) => (
+        <li>
+          <span class="joke-location">{t(locale, `jokes.locations.${id}`)}</span>
+          <span>{t(locale, `jokes.items.${id}`)}</span>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="panel">
+    <h2 class="section-title">{t(locale, 'admin.statusHeading')}</h2>
+    <table class="status-table">
+      <tbody>
+        {statusRows.map(([label, value]) => (
+          <tr>
+            <th scope="row">{t(locale, `status.${label}`)}</th>
+            <td>{t(locale, `status.${value}`)}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+    <p class="note">{t(locale, 'status.note')}</p>
+  </section>
+
+  <section class="panel">
+    <h2 class="section-title">{t(locale, 'admin.diaryHeading')}</h2>
+    <p class="note">{t(locale, 'diary.note')}</p>
+    <div class="diary">
+      {diary.map((line) => <p>{line}</p>)}
+    </div>
+  </section>
+
+  <section class="panel" data-auth>
+    <h2 class="section-title">{t(locale, 'admin.authHeading')}</h2>
+    <p class="note">{t(locale, 'auth.note')}</p>
+    <p>
+      <label class="form-row">
+        <input type="checkbox" data-auth-check />
+        <span>{t(locale, 'auth.robot')}</span>
+      </label>
+    </p>
+    <p>
+      <label class="form-row">
+        <input type="checkbox" data-auth-check />
+        <span>{t(locale, 'auth.employee')}</span>
+      </label>
+    </p>
+    <p>
+      <button type="button" class="button button--primary js-only" data-auth-button>
+        {t(locale, 'auth.button')}
+      </button>
+    </p>
+    <p class="sr-only" role="status" aria-live="polite" data-auth-status></p>
+    <div class="auth-result" data-auth-result hidden>
+      <p>{t(locale, 'auth.result')}</p>
+      <Aa
+        pose="nap"
+        caption={t(locale, 'entrance.aaNapDescription')}
+        fallbackLabel={t(locale, 'entrance.svgFallback')}
+      />
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2 class="section-title">{t(locale, 'admin.updatesHeading')}</h2>
+    <p class="note">{t(locale, 'admin.updatesNote')}</p>
+    {
+      updates.length > 0 ? (
+        <ul class="update-list">
+          {updates.map((entry) => (
+            <li>
+              <span class="date">{formatDate(locale, entry.date)}</span>
+              {entry.isNew && <span class="new-badge">{t(locale, 'common.newBadge')}</span>}
+              <br />
+              <span class="title">{t(locale, `updates.${entry.key}.title`)}</span>
+              <p>{t(locale, `updates.${entry.key}.body`)}</p>
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <p>{t(locale, 'admin.newsNone')}</p>
+      )
+    }
+  </section>
+
+  <p class="center">
+    <a href="#main">{t(locale, 'common.pageTop')}</a>
+  </p>
+</BaseLayout>
+
+<script>
+  import '../../../scripts/auth';
+</script>

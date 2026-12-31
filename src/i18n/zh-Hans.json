@@ -1,0 +1,593 @@
+{
+  "site": {
+    "name": "无业应援团",
+    "nameEn": "Unemployed Fun Club",
+    "shortName": "无业",
+    "tagline": "祝我们失业都幸福，喵！",
+    "hashtag": "#2027Goals #2027年の目標",
+    "description": "祝我们失业都幸福，喵！一个多语言俱乐部，工作的人、找工作的人、休息的人都可以加入。加入并获得您自己的猫团员证。",
+    "bannerAltSuffix": "本部"
+  },
+  "meta": {
+    "entrance": {
+      "title": "无业应援团👀入口在某处",
+      "description": "祝我们失业都幸福，喵！无业应援团入口。"
+    },
+    "home": {
+      "title": "无业应援团☆彡网络总部",
+      "description": "无业应援团网络总部。如何加入、猫团员证、世界啦啦盒、俱乐部规则。"
+    },
+    "trap": {
+      "title": "猫就业中心 | 无业应援团",
+      "description": "你带简历了吗？太糟糕了！这是猫就业中心。"
+    },
+    "exit": {
+      "title": "保重| 无业应援团",
+      "description": "我很想说我不会让你离开……但你今天已经做得够多了。"
+    },
+    "attic": {
+      "title": "堕落天使的阁楼| 无业应援团",
+      "description": "隐藏房间：堕落天使的阁楼。你以前发现的这个焦点在简历上看起来会很好，喵。"
+    },
+    "tea": {
+      "title": "茶室| 无业应援团",
+      "description": "直到茶凉了，什么也不做也可以喵。"
+    },
+    "kiriban": {
+      "title": "基里班博物馆 | 无业应援团",
+      "description": "击中 kiriban，将带有号码的纪念照片带回家。"
+    },
+    "works": {
+      "title": "正在建设中 | 无业应援团",
+      "description": "预计完成：明天。进度：99%。剩下的1%留给明天的我。"
+    },
+    "banners": {
+      "title": "横幅架| 无业应援团",
+      "description": "无业应援团每种发布语言的横幅。带他们回家吧喵"
+    },
+    "ring": {
+      "title": "无业应援团WebRing | 无业应援团",
+      "description": "全世界的一个 WebRing。会员名册以及如何加入。"
+    },
+    "ringMember": {
+      "title": "{title} | 无业应援团 WebRing",
+      "description": "{title} 的 WebRing 中继页面。"
+    },
+    "admin": {
+      "title": "管理员室 | 无业应援团",
+      "description": "这个团体的由来、联系方式、隐私和自嘲笑话集。"
+    },
+    "languages": {
+      "title": "世界语言 | 无业应援团",
+      "description": "现在可用的语言和我们想要添加的语言的索引。"
+    },
+    "notFound": {
+      "title": "404 页面未找到 | 无业应援团",
+      "description": "找不到页面，喵。"
+    }
+  },
+  "common": {
+    "skip": "跳至内容",
+    "backToEntrance": "回到入口处",
+    "goToHq": "直达总部",
+    "home": "总部",
+    "entrance": "入口",
+    "copy": "复制",
+    "copied": "复制了喵",
+    "copyFailed": "无法复制。选择文字，然后手工复制，喵。",
+    "loading": "加载中…",
+    "error": "出了点问题喵",
+    "close": "关闭",
+    "cancel": "取消",
+    "retry": "再试一次",
+    "save": "节省",
+    "newBadge": "NEW!",
+    "official": "官方认证",
+    "sample": "样本",
+    "officialEn": "OFFICIAL",
+    "sampleEn": "SAMPLE",
+    "noScript": "打开 JavaScript 来制作您的团员证并使用 Cheer Box。主要文字仍然可读。",
+    "externalNote": "外部网站",
+    "pageTop": "返回顶部"
+  },
+  "language": {
+    "label": "世界语言",
+    "go": "GO!",
+    "search": "搜索语言",
+    "searchPlaceholder": "德语、德语、ドイツ语、de 等",
+    "device": "为您的设备推荐",
+    "recent": "最近使用过",
+    "all": "所有语言",
+    "more": "显示更多（左{count}）",
+    "noResults": "没发现什么，喵。发送请求以添加它。",
+    "resultsCount": "{count} 结果",
+    "status": {
+      "reviewed": "已审核",
+      "machine": "机器翻译",
+      "translating": "需要翻译"
+    },
+    "optionLabel": "{autonym} ({name}) · {status}",
+    "autonymOnly": "{autonym}",
+    "selected": "已选择",
+    "selectLabel": "选择要显示的语言",
+    "openList": "打开语言建议",
+    "ariaList": "语言建议",
+    "switchNote": "在同一页面切换到所选语言，喵。您的角色选择、发布日期和访客数量保持不变。",
+    "missingNote": "没有看到您的语言？通知经理室，喵。",
+    "notTranslatedTitle": "{language} — 需要翻译",
+    "notTranslatedBody": "抱歉，喵——{language} 还没准备好。您可以选择一种相近的语言：英语或日语。",
+    "fallback": "{language}（最接近的语言）",
+    "english": "English",
+    "japanese": "日本語",
+    "stay": "留在这个页面",
+    "addRequest": "请求语言",
+    "requestText": "希望添加的语言\n自称：\n地区：\n文字系统：\n",
+    "requestCopied": "请求复制文本，喵。通过经理室发送。",
+    "indexLink": "查看所有语言",
+    "staticIndex": "语言索引",
+    "devicesEmpty": "没有与您的设备匹配的语言，喵。",
+    "detailsNote": "“显示更多”一次添加 50 个。搜索始终涵盖每种语言。",
+    "detected": "您的浏览器语言是 {language}。",
+    "detectedLink": "读入{language}",
+    "saved": "上次您使用 {language} 时。",
+    "switchTo": "切换至{language}",
+    "viewOriginal": "查看原文"
+  },
+  "footer": {
+    "recommended": "最佳观看分辨率为 800×600 或更大，让您心中有空间",
+    "construction": "此页面将永远处于建设中。",
+    "poweredBy": "由 Linux、Cloudflare 和 Unemployment 提供支持。用爱制作，绝对没有薪水。",
+    "copyright": "Copyright © 2027 Unemployed Fun Club."
+  },
+  "counter": {
+    "you": "你是",
+    "suffix": "堕落天使来拜访。",
+    "valueLabel": "你是第 {number} 位堕天使",
+    "loading": "唤醒柜台...",
+    "sleeping": "柜台现在正在小睡",
+    "total": "迄今为止的足迹：{total}",
+    "nextKiriban": "下一个基里班：{number}。打了就跑就OK了（笑）",
+    "nextKiribanNone": "下一个基里班尚未确定。",
+    "conditionsHeading": "基里班条件",
+    "condMultiple": "100的倍数",
+    "condRepeat": "三位数或三位数以上，全部相同",
+    "cond1234": "1234",
+    "kiribanTitle": "基里班！你击中了！",
+    "kiribanText": "把这只猫带回家作为纪念品。",
+    "kiribanImageAlt": "{number} 的基里班纪念图片",
+    "reissue": "重新发行纪念品PNG",
+    "current": "此选项卡编号：{number}",
+    "currentNone": "此选项卡还没有编号。",
+    "eligible": "你击中了基里班！您可以重新发行纪念图像。",
+    "notEligible": "此选项卡的号码不是 kiriban。",
+    "nextAfter": "下一个基里班：{number}。",
+    "note": "数字用零填充为六位数字。七位或更多数字永远不会被缩短。",
+    "explanation": "这会计算每个选项卡的页面访问次数。它与会员或欢呼计数分开。",
+    "kiriKita": "{number} ｷﾀ━━(ﾟ∀ﾟ)━━!!",
+    "download": "保存纪念图片"
+  },
+  "jokes": {
+    "dailyHeading": "今天的想法",
+    "allHeading": "自嘲笑话书",
+    "items": {
+      "announce": "服务器全年 365 天、每天 24 小时运行。经理没有。",
+      "leader": "我的工作历史是空白的，但我的 GitHub 是绿色的……",
+      "outage": "与工作动机的联系已经超时。",
+      "recovery": "服务器重启成功。工作积极性没有恢复。",
+      "language": "多种语言。失业语言仍然无法使用。",
+      "feedback": "我们收到了反馈“如果你有时间建立这个网站，就去找一份工作。”我们目前正在开发用多种语言进行反驳的能力。",
+      "footer": "这个网站原本应该在我找到工作后就关闭，但现在预计会长期运营。"
+    },
+    "locations": {
+      "announce": "经理通知",
+      "leader": "领袖的闲言碎语",
+      "outage": "虚构的停电报告",
+      "recovery": "虚构的恢复报告",
+      "language": "在语言选择器下方",
+      "feedback": "反馈给经理",
+      "footer": "页脚"
+    }
+  },
+  "status": {
+    "title": "经理的统计数据（全是笑话）",
+    "job": "职业",
+    "jobValue": "404 Not Found",
+    "money": "储蓄",
+    "moneyValue": "403 Forbidden",
+    "credit": "社会信誉",
+    "creditValue": "502 Bad Gateway",
+    "motivation": "工作动机",
+    "motivationValue": "0%",
+    "sleep": "睡觉",
+    "sleepValue": "120%",
+    "skill": "技能",
+    "skillValue": "Overqualified",
+    "future": "前景",
+    "futureValue": "Under Construction",
+    "note": "所有数字都是笑话。"
+  },
+  "diary": {
+    "title": "领袖日记",
+    "note": "虚构的变更日志，与真实的变更日志分开。",
+    "entries": [
+      "元旦　成立无业应援团。把求职活动登记为 GitHub Issue。",
+      "次日　发现更紧急的故障「茶杯空了」。",
+      "第三天　泡了茶。第一个 Issue 以 wontfix 结束。"
+    ]
+  },
+  "auth": {
+    "title": "失业验证（仅供娱乐）",
+    "note": "可选的额外内容，喵。您检查的任何内容都不会被保存或发送，并且这不是加入的条件。",
+    "robot": "我不是机器人",
+    "employee": "我也不是员工",
+    "button": "验证并小憩一下",
+    "result": "考官睡着了，所以大家都通过了。"
+  },
+  "updates": {
+    "designV3": {
+      "title": "添加设计文档 v3.0",
+      "body": "dsh web 的集成设计文档。"
+    },
+    "release": {
+      "title": "网站已实施",
+      "body": "入口、总部、团员证、欢呼箱、横幅和 WebRing 都在。"
+    },
+    "initial": {
+      "title": "存储库已启动",
+      "body": "开放无业应援团资源库。"
+    }
+  },
+  "entrance": {
+    "welcome": "☆彡欢迎来到无业应援团主页！ ☆彡",
+    "intro": "这是明天开始认真工作的人们的聚会场所。",
+    "warning": "喷子、人肉搜索者、强迫别人工作的人以及经理的爸爸，请不要这样做。",
+    "enter": "【 ENTER 】",
+    "exit": "【 EXIT 】",
+    "enterAria": "大输入。前往猫就业中心",
+    "exitAria": "出口。看到熟睡的脸，休息一下",
+    "skipPlay": "跳过游戏并前往总部",
+    "hintsTitle": "入口提示",
+    "hintText": "在版权附近的某个地方，还多了一个小光环……",
+    "copyrightAria": "真正的入口——网络总部",
+    "leaderAlt": "失业君，金色光环和茶杯的白色堕落天使猫首领",
+    "leaderItems": "领导的随身物品",
+    "halo": "金色光环",
+    "mug": "茶碗",
+    "number": "参观人数",
+    "haloAria": "金色光环。前往隐藏的房间，堕天使的阁楼",
+    "mugAria": "茶碗。前往茶室",
+    "numberAria": "访客数量。前往基里班博物馆",
+    "works": "正在施工标志",
+    "worksAria": "施工中的告示牌。前往施工页面",
+    "hqDirect": "直接前往网络总部",
+    "aaDescription": "ASCII 艺术：一只带着金色光环和茶杯的白猫",
+    "aaWelcomeDescription": "ASCII 艺术：一只白猫用星星欢迎您",
+    "aaKiribanDescription": "ASCII 艺术：一只白猫举起双臂庆祝",
+    "aaNapDescription": "ASCII 艺术：一只蜷缩着睡着的白猫",
+    "aaSimpleDescription": "简单的 ASCII 猫艺术",
+    "svgFallback": "对于 ASCII 宽度中断的设备，这里是与 SVG 相同的艺术"
+  },
+  "home": {
+    "welcome": "☆彡欢迎来到无业应援团主页！ ☆彡",
+    "tagline": "祝我们失业都幸福，喵！",
+    "declaration": "我们要把无业应援团带到全世界！",
+    "declarationTag": "#2027Goals",
+    "declarationAria": "打开 2027 年目标标签页面",
+    "invite": "有备用爪子吗？无论您的工作情况如何，请加入我们。",
+    "cta": "加入俱乐部",
+    "noDues": "没有会费。无需出席。",
+    "issued": "欢迎入团。今天的活动到此结束。",
+    "menuHeading": "总部菜单",
+    "menuAbout": "入团指南",
+    "menuJoin": "团员证发放处",
+    "menuCheers": "世界应援箱",
+    "menuBanners": "横幅架",
+    "menuRing": "无业应援团 WebRing",
+    "menuAdmin": "管理员室",
+    "recruiting": "★ 寻找链接交换 ★成员和经理现在都在打瞌睡。",
+    "todayJoke": "今天的想法",
+    "newsHeading": "变更日志",
+    "newsNote": "仅列出真实的更新日期。",
+    "newsNone": "还没有更新。",
+    "aboutHeading": "入团指南",
+    "aboutBody": "无业应援团是工作的人、找工作的人、休息的人的聚会场所。我们不会询问您的工作、收入、姓名或居住地。",
+    "aboutBody2": "从直接链接到您的团员证：30 秒或更短。没有会费，没有出席。",
+    "joinHeading": "团员证发放处",
+    "joinNote": "选择一个角色并发行您的卡。没有帐户，没有服务器提交。",
+    "rulesHeading": "俱乐部三项规则",
+    "rules": [
+      "无论有没有职称，你都属于这里。",
+      "让每个人选择何时工作或休息。",
+      "如果有人在休息，就给他们盖被子。"
+    ],
+    "heroAlt": "一只白色的堕落天使猫正以金色光环作为枕头睡觉，旁边是一个正在建设的交通锥",
+    "worksLink": "请参阅正在施工标志",
+    "originLink": "这个团体的由来在管理员室。",
+    "footerNote": "此页面将永远处于建设中。"
+  },
+  "card": {
+    "heading": "团员证发放处",
+    "intro": "选择一个角色并获得你的猫咪团员证。没有账号，没有服务器提交，喵。",
+    "roleLegend": "选择一个角色",
+    "roles": {
+      "nap": {
+        "name": "午睡委员",
+        "english": "Nap Captain",
+        "pose": "把地球当枕头蜷成一团",
+        "firstTask": "第一项工作是睡午觉。"
+      },
+      "tea": {
+        "name": "茶水专员",
+        "english": "Tea Steward",
+        "pose": "双爪握住茶杯",
+        "firstTask": ""
+      },
+      "cheer": {
+        "name": "应援委员",
+        "english": "Cheer Captain",
+        "pose": "向后拿着扩音器",
+        "firstTask": ""
+      },
+      "watch": {
+        "name": "安静陪伴员",
+        "english": "Quiet Companion",
+        "pose": "在他们旁边铺上毯子",
+        "firstTask": ""
+      }
+    },
+    "issue": "发放我的团员证",
+    "issueAgain": "重新制作团员证",
+    "issuing": "正在准备您的卡...",
+    "termLabel": "任期",
+    "termValue": "随心而定",
+    "issuedOn": "发布于",
+    "cardTitle": "无业应援团团员证",
+    "sampleAria": "团员证样本：{role}",
+    "issuedAria": "发行团员证：{role}",
+    "imageAlt": "{role}团员证",
+    "sampleNote": "这是一个样本。签发后，您将收到一张带有今天日期的卡片。",
+    "issuedNote": "已发出，喵。保存图像并将其放在您喜欢的任何位置。",
+    "htmlHeading": "卡片内容",
+    "savePng": "保存图像",
+    "openImage": "打开图片（长按保存）",
+    "share": "分享",
+    "shareDialogTitle": "检查您的帖子文字和图像",
+    "shareConfirm": "打开分享表",
+    "sharePreviewAlt": "团员证分享",
+    "copyPost": "复制文本",
+    "postWithTask": "我成了无业应援团的{role}。{firstTask} 🐾\n{tagline} {hashtag}",
+    "postWithoutTask": "我成了无业应援团的{role}。🐾\n{tagline} {hashtag}",
+    "shareTitle": "我的无业应援团团员证",
+    "shareUnsupported": "这个设备打不开分享表，喵。保存图像并复制文本。",
+    "shareFailed": "分享没用，喵。你的卡还在这里。",
+    "savedNotice": "已在此设备上保存您的团员证。",
+    "saveFailed": "无法在此设备上保存，喵。在关闭此屏幕之前保存图像。",
+    "clear": "删除该设备上的团员证",
+    "clearWarning": "这只会删除该设备上的记录。保存的图像和共享的帖子会保留。",
+    "cleared": "删除了该设备上的团员证。",
+    "fontPending": "字体还在准备中。稍等片刻，然后再次按下。",
+    "storageNote": "您的团员证信息仅保存在此设备上。",
+    "saveHint": "如果您的设备无法保存 PNG，请打开图像并长按进行保存。",
+    "roleLabel": "角色"
+  },
+  "cheers": {
+    "heading": "世界应援箱",
+    "tagline": "送给今天正在撑过去的某个人。",
+    "totalLabel": "至今收到的应援",
+    "firstPaw": "成为第一个爪印。",
+    "send": "发送应援",
+    "sending": "正在发送...",
+    "success": "你的应援已送达世界应援箱。",
+    "error": "我们无法确认它是否已到达。",
+    "retry": "用相同的词重试",
+    "chooseLabel": "发送的话",
+    "kinds": {
+      "rest": "今天休息一下就好了。",
+      "tea": "我给你泡了茶。",
+      "here": "我很高兴你在这里。"
+    },
+    "staticHeading": "把应援的话带回家",
+    "staticBody": "本网站的应援箱正在打盹。把话带走吧。",
+    "copyPhrase": "复制",
+    "copiedPhrase": "复制了喵",
+    "copyPhraseAria": "复制“{kind}”",
+    "loading": "正在加载欢呼声...",
+    "loadFailed": "无法加载计数，喵。你仍然可以随身携带这些话。",
+    "rateLimited": "稍微休息一下吧喵您可以从 {time} 重试。",
+    "count": "{count}",
+    "kindCount": "“{kind}”：{count}",
+    "totalValue": "至今收到的应援：{count}",
+    "privacyLink": "隐私",
+    "apiNote": "无需团员证即可发送。仅计算固定短语。",
+    "youSent": "已发送，喵。"
+  },
+  "banners": {
+    "heading": "横幅架",
+    "intro1": "链接是免费的！横幅最好带回家，喵。请不要盗链。",
+    "intro2": "仅仅张贴横幅也是受欢迎的！想加入戒指吗？请参阅下面的说明。",
+    "generalHeading": "链接横幅",
+    "sizeLabel": "{w}×{h}px",
+    "originalLabel": "全尺寸",
+    "enlargedLabel": "放大预览",
+    "enlargedNote": "放大的预览不是分发文件。使用保存按钮保存全尺寸图像。",
+    "save": "节省",
+    "saveFile": "另存为 {size}.png",
+    "htmlHeading": "HTML",
+    "copyHtml": "复制 HTML",
+    "copyHtmlAria": "复制 {size} 横幅的 HTML",
+    "copied": "复制了喵",
+    "copyFailed": "无法复制。选择该字段并手动复制。",
+    "linkTarget": "链接至：{language} 的入口",
+    "fileNote": "将图像另存为 {file} 与 HTML 位于同一文件夹中。",
+    "bannerAlt": "{name}总部",
+    "universalHeading": "无文本共享横幅",
+    "universalNote": "我们尚未翻译的语言的猫和地球横幅。",
+    "ringSectionHeading": "对于 WebRing 会员",
+    "ringIntro": "选择您网站的固定 ID 以获取代码。您只能从注册的站点名称中进行选择。",
+    "ringSelect": "注册站点",
+    "ringNone": "环中还没有站点。",
+    "ringNotMember": "该站点不在环内。请参阅名册页面了解如何加入。",
+    "ringCodeHeading": "嵌入代码",
+    "ringFileNote": "将图像另存为 200x40.png，与 HTML 位于同一文件夹中。",
+    "joinLink": "如何加入",
+    "ringActiveOnly": "只能选择活动站点。",
+    "bannerLanguage": "{language}",
+    "sectionLanguageNote": "每种语言的示例和文本。"
+  },
+  "ring": {
+    "heading": "无业应援团 WebRing",
+    "lead": "一环代表整个世界，不因语言而分裂。您可以按语言过滤名册。",
+    "rosterHeading": "名册",
+    "filterLabel": "按语言过滤",
+    "filterAll": "全部",
+    "empty": "寻找创始网站！",
+    "emptyBody": "还没有站点加入，喵。今天您仍然可以将横幅带回家。",
+    "siteCount": "{count} 网站",
+    "status": {
+      "active": "打开",
+      "paused": "休息"
+    },
+    "languagesLabel": "语言",
+    "openSite": "打开站点",
+    "joinHeading": "如何加入",
+    "joinSteps": {
+      "step1": "将站点名称、公共 HTTPS URL 和语言发送给管理员。",
+      "step2": "管理者检查申请和目的地，然后发出固定的ID。",
+      "step3": "将发布的代码放在您的网站上。经理检查后将您添加到名单中。",
+      "step4": "变更、暂停和出发均使用同一联系人。联系方式从未出现在名册中。"
+    },
+    "contact": "联系经理",
+    "contactPending": "即将报名",
+    "contactNote": "联系方式从未包含在公共名册中。",
+    "codeHeading": "嵌入代码",
+    "codeLink": "您可以在横幅架上制作嵌入代码。",
+    "ringNavLabel": "无业应援团 WebRing",
+    "prev": "← 上一页",
+    "next": "下一页 →",
+    "random": "随机的",
+    "roster": "名册",
+    "memberLink": "前往{title}",
+    "notFound": "没有找到该ID的站点，喵。它可能已暂停或已离开。",
+    "backToRoster": "返回名单",
+    "redirecting": "正在重定向...",
+    "redirectNote": "如果它没有移动，请打开下面的目的地。",
+    "destinationLink": "开放目的地",
+    "endWrap": "在任一端，它都会缠绕到另一侧。",
+    "onlySelf": "没有其他站点，因此您将返回总部。",
+    "randomNote": "从除本网站之外的所有人中以相同的概率随机选择。",
+    "languageFilterEmpty": "还没有这种语言的网站，喵。",
+    "backToEntrance": "回到入口处"
+  },
+  "admin": {
+    "heading": "管理员室",
+    "lead": "这里的一切都是公开的。这里没有秘密，喵。",
+    "originHeading": "为什么这个俱乐部存在",
+    "originBody": "我们 2027 年的目标是为世界各地的每个人提供一个会说“今天休息没关系”的朋友。",
+    "originBody2": "无业应援团是第一步：为工作、找工作或休息的人们提供一个聚会场所。",
+    "linksHeading": "链接",
+    "linksBody": "横幅可以带回家。请不要盗链。横幅架有现成的代码。",
+    "bannerLink": "前往横幅架",
+    "contactHeading": "加入、改变或离开",
+    "contactBody": "响铃申请、站点名称/URL/语言更改、暂停和离开都通过此联系人进行。联系方式未显示在公共名册上。",
+    "contactPending": "即将报名",
+    "privacyHeading": "隐私",
+    "privacyItems": [
+      "团员证角色和签发日期保存在本设备的localStorage中。发布前的角色选择仅保留在选项卡中。",
+      "语言选择保存在localStorage中；访问号码和未发送的欢呼 ID 保存在 sessionStorage 中。",
+      "访客计数器发送一个随机访问 ID。收据将在 48 小时后删除；只剩下累计数量。",
+      "欢呼盒仅接收固定短语 ID 和发送 ID。收据将在 48 小时后删除；仅保留三个短语的累积计数。",
+      "您的 IP 地址暂时用于速率限制。它不会写入持久应用程序日志。",
+      "托管提供商保存的访问日志遵循该提供商的政策。",
+      "不使用分析、广告、登录或自由格式的帖子。"
+    ],
+    "counterHeading": "关于堕落天使柜台",
+    "languageStatsHeading": "测量的语言覆盖范围",
+    "languageStats": "可搜索语言 {searchable} / 已审核 {reviewed} / 机器翻译 {machine} / 需要翻译 {translating}",
+    "languageStatsUpdated": "更新：{date}",
+    "languageSource": "源数据：{source}（{version}）",
+    "requestHeading": "想要添加语言吗？",
+    "requestBody": "对于缺少的语言，请复制请求模板（姓名、区域、脚本可选）并通过联系人发送。",
+    "requestCopy": "复制请求",
+    "jokesHeading": "自嘲笑话书",
+    "jokeLocation": "显示于：{location}",
+    "statusHeading": "经理的统计数据（笑话）",
+    "diaryHeading": "领袖日记",
+    "authHeading": "失业验证（仅供娱乐）",
+    "updatesHeading": "真实的变更日志",
+    "updatesNote": "仅列出真实的更新日期。",
+    "newsNone": "还没有更新。",
+    "backTop": "返回顶部"
+  },
+  "trap": {
+    "heading": "猫的职业介绍所",
+    "resumeQuestion": "你带简历了吗？",
+    "strong": "很遗憾！这里是猫的职业介绍所。",
+    "job": "今天开盘：温暖的太阳黑子坐员，1 位置",
+    "hours": "时间：直到猫到来。付费：让座的权利",
+    "back": "撕掉简历然后回去",
+    "toHq": "直接前往总部",
+    "note": "笑话到此结束，喵。没有文件选择器，没有传输到工作地点，没有个人信息。"
+  },
+  "exit": {
+    "heading": "小心",
+    "message": "我很想说我不会让你离开……但你今天已经做得够多了。",
+    "sleep": "享受睡脸……",
+    "note": "返回和关闭选项卡不会被阻止。"
+  },
+  "attic": {
+    "heading": "堕落天使的阁楼",
+    "secret": "能找到这里的那份专注力，写进简历也不错呢，喵。",
+    "bannerText": "堕天使的阁楼",
+    "bannerAlt": "堕落天使的阁楼限量金旗",
+    "saveBanner": "保存有限横幅",
+    "note": "这是任何人都可以阅读的公共页面，喵。这里没有秘密。"
+  },
+  "tea": {
+    "heading": "茶室",
+    "message": "直到茶凉了，什么也不做也可以喵。",
+    "refill": "补充装",
+    "refilled": "蒸汽升起，喵。",
+    "steamLabel": "蒸汽",
+    "note": "按一下补充，蒸汽就会升起一次。"
+  },
+  "kiriban": {
+    "heading": "基里班博物馆",
+    "intro": "击中 kiriban，将带有号码的纪念照片带回家。",
+    "note": "纪念图像是在此设备上制作的。保存它不会增加另一次访问。"
+  },
+  "works": {
+    "heading": "Under Construction",
+    "completion": "预计完成：明天",
+    "progressLabel": "进步",
+    "progressValue": "99%",
+    "remaining": "剩下的1%留给明天的我。",
+    "note": "永远在建设中。"
+  },
+  "languages": {
+    "heading": "世界语言",
+    "intro": "您可以阅读的语言和我们想要添加的语言的索引。",
+    "published": "现已上市",
+    "publishedNote": "已准备好全文的语言。",
+    "other": "即将推出",
+    "otherNote": "目前还没有文字，但您可以请求它们。",
+    "statusLabel": "地位",
+    "count": "{count} 结果",
+    "searchNote": "使用浏览器的“在页面中查找”功能进行搜索。",
+    "requestHeading": "想要添加语言吗？",
+    "requestBody": "对于缺少的语言，请复制请求模板（姓名、区域、脚本可选）并通过联系人发送。",
+    "requestCopy": "复制请求",
+    "contact": "联系经理",
+    "contactPending": "即将报名",
+    "searchableStat": "可搜索语言：{count}",
+    "backToIndex": "回到入口处",
+    "detectedHeading": "您的浏览器语言",
+    "detectedAction": "读入{language}",
+    "signVideoNote": "手语视频还没有呢，喵。它们与文本翻译是分开的，稍后会提供。"
+  },
+  "notFound": {
+    "heading": "找不到页面喵",
+    "body": "检查 URL，或查看名册。",
+    "home": "前往总部",
+    "ring": "到环名单"
+  }
+}

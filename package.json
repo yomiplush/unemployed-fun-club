@@ -1,0 +1,43 @@
+{
+  "name": "unemployed-fun-club",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "無職応援団 / Unemployed Fun Club — みんにゃが無職ににゃりますように",
+  "license": "MIT",
+  "scripts": {
+    "dev": "astro dev --port 4322",
+    "build": "astro build",
+    "preview": "astro preview --port 4321",
+    "start": "node --env-file-if-exists=.env --import tsx server/index.ts",
+    "dev:server": "node --env-file-if-exists=.env --watch --import tsx server/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "npm run build:e2e && playwright test",
+    "typecheck": "astro check",
+    "languages": "node scripts/update-languages.mjs",
+    "db:init": "node --env-file-if-exists=.env --import tsx server/scripts/init.ts",
+    "db:seed": "node --env-file-if-exists=.env --import tsx server/scripts/seed.ts",
+    "db:backup": "node --env-file-if-exists=.env --import tsx server/scripts/backup.ts",
+    "screenshots": "npm run build:e2e && node scripts/screenshots.mjs",
+    "db:verify": "node --env-file-if-exists=.env --import tsx server/scripts/verify.ts",
+    "start:static": "API_ENABLED=false node --env-file-if-exists=.env --import tsx server/index.ts",
+    "build:e2e": "PUBLIC_SITE_URL=http://127.0.0.1:4321 PUBLIC_CHEERS_ENABLED=true astro build",
+    "test:e2e:static": "E2E_STATIC=1 PUBLIC_SITE_URL=http://127.0.0.1:4321 PUBLIC_CHEERS_ENABLED=false astro build && E2E_STATIC=1 playwright test"
+  },
+  "dependencies": {
+    "@fastify/static": "^11.0.0",
+    "astro": "^7.5.5",
+    "fastify": "^5.12.10",
+    "fontkit": "^2.0.4",
+    "sharp": "^0.35.6",
+    "tsx": "^4.20.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.4",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0",
+    "vitest": "^5.1.2"
+  }
+}

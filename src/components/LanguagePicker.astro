@@ -1,0 +1,139 @@
+---
+import { t } from '../i18n';
+import { LOCALE_TAGS, localeMeta } from '../i18n/locales';
+
+interface Props {
+  locale: string;
+  pageKind?: 'page' | 'root' | 'languages' | 'notFound';
+}
+
+const { locale, pageKind = 'page' } = Astro.props;
+const current = localeMeta(locale);
+
+const labels = {
+  loading: t(locale, 'common.loading'),
+  error: t(locale, 'common.error'),
+  close: t(locale, 'common.close'),
+  search: t(locale, 'language.search'),
+  searchPlaceholder: t(locale, 'language.searchPlaceholder'),
+  device: t(locale, 'language.device'),
+  recent: t(locale, 'language.recent'),
+  all: t(locale, 'language.all'),
+  more: t(locale, 'language.more'),
+  noResults: t(locale, 'language.noResults'),
+  resultsCount: t(locale, 'language.resultsCount'),
+  selected: t(locale, 'language.selected'),
+  status: {
+    reviewed: t(locale, 'language.status.reviewed'),
+    machine: t(locale, 'language.status.machine'),
+    translating: t(locale, 'language.status.translating'),
+  },
+  switchNote: t(locale, 'language.switchNote'),
+  missingNote: t(locale, 'language.missingNote'),
+  notTranslatedTitle: t(locale, 'language.notTranslatedTitle'),
+  notTranslatedBody: t(locale, 'language.notTranslatedBody'),
+  fallback: t(locale, 'language.fallback'),
+  english: t(locale, 'language.english'),
+  japanese: t(locale, 'language.japanese'),
+  stay: t(locale, 'language.stay'),
+  addRequest: t(locale, 'language.addRequest'),
+  requestText: t(locale, 'language.requestText'),
+  requestCopied: t(locale, 'language.requestCopied'),
+  indexLink: t(locale, 'language.indexLink'),
+  devicesEmpty: t(locale, 'language.devicesEmpty'),
+  detailsNote: t(locale, 'language.detailsNote'),
+};
+
+const config = {
+  locale,
+  intlLocale: current.intl,
+  publishedTags: LOCALE_TAGS,
+  pageKind,
+  dataUrl: '/data/languages.json',
+  indexUrl: '/languages/',
+  storageKey: 'mushoku.locale.v1',
+  labels,
+};
+---
+
+<div class="lang-picker" data-lang-picker data-config={JSON.stringify(config)}>
+  <span class="lang-picker__label" id="lp-label">{t(locale, 'language.label')}</span>
+  <button
+    type="button"
+    class="lang-button"
+    id="lp-button"
+    aria-haspopup="listbox"
+    aria-expanded="false"
+    aria-controls="lp-popup"
+    aria-labelledby="lp-label lp-button-value"
+    data-lang-open
+  >
+    <span class="lang-button__value" id="lp-button-value" lang={locale}>{current.autonym}</span>
+    <span class="lang-button__arrow" aria-hidden="true">▼</span>
+  </button>
+  <button type="button" class="lang-go" data-lang-go>{t(locale, 'language.go')}</button>
+
+  <div class="lang-popup" id="lp-popup" hidden data-lang-popup>
+    <div class="lang-popup__head">
+      <input
+        class="lang-search"
+        type="search"
+        role="combobox"
+        aria-expanded="false"
+        aria-controls="lp-list"
+        aria-autocomplete="list"
+        aria-label={t(locale, 'language.search')}
+        placeholder={t(locale, 'language.searchPlaceholder')}
+        autocomplete="off"
+        spellcheck="false"
+        data-lang-search
+      />
+      <button type="button" class="button button--small" data-lang-close>{t(locale, 'common.close')}</button>
+    </div>
+    <p class="lang-popup__status" role="status" aria-live="polite" data-lang-status></p>
+    <div
+      class="lang-list"
+      id="lp-list"
+      role="listbox"
+      aria-label={t(locale, 'language.ariaList')}
+      data-lang-list
+    ></div>
+    <div data-lang-empty></div>
+    <div data-lang-more-slot></div>
+
+    <div class="lang-dialog" role="group" aria-labelledby="lp-dialog-title" hidden data-lang-dialog>
+      <h2 id="lp-dialog-title" data-lang-dialog-title></h2>
+      <p data-lang-dialog-body></p>
+      <div class="lang-dialog__choices" data-lang-dialog-choices></div>
+    </div>
+
+    <div class="lang-popup__foot" data-lang-foot>
+      <p>{labels.switchNote}</p>
+      <p class="note">{labels.detailsNote}</p>
+      <p>{labels.missingNote}</p>
+      <div class="lang-popup__buttons">
+        <button
+          type="button"
+          class="button button--small"
+          data-lang-request
+          data-copy-done={labels.requestCopied}
+          data-copy-failed={t(locale, 'common.copyFailed')}
+        >{labels.addRequest}</button>
+        <a class="lang-index-link" href="/languages/">{labels.indexLink}</a>
+      </div>
+      <p class="note" data-lang-request-status aria-live="polite"></p>
+      <textarea
+        class="code-field code-field--light"
+        readonly
+        hidden
+        spellcheck="false"
+        aria-label={labels.addRequest}
+        data-lang-request-field
+      >{labels.requestText}</textarea>
+    </div>
+  </div>
+</div>
+
+<script>
+  import '../scripts/lang';
+</script>

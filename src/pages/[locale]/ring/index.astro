@@ -1,0 +1,113 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { t } from '../../../i18n';
+import { LOCALES, localeStaticPaths } from '../../../i18n/locales';
+import { RING_CONTACT_URL } from '../../../lib/site';
+import { validateRingSites } from '../../../lib/ring';
+import ringData from '../../../data/ring.json';
+
+export function getStaticPaths() {
+  return localeStaticPaths();
+}
+
+const { locale } = Astro.props;
+const sites = validateRingSites(ringData);
+const roster = [...sites].sort((left, right) => left.order - right.order);
+const usedLanguages = [...new Set(roster.flatMap((site) => site.languages))].sort();
+const filterConfig = { empty: t(locale, 'ring.languageFilterEmpty') };
+
+function languageLabel(tag: string): string {
+  const found = LOCALES.find((item) => item.tag === tag);
+  return found ? found.autonym : tag;
+}
+---
+
+<BaseLayout
+  locale={locale}
+  title={t(locale, 'meta.ring.title')}
+  description={t(locale, 'meta.ring.description')}
+  pathSuffix="/ring/"
+  canonicalPath={`/${locale}/ring/`}
+>
+  <h1 class="rainbow">{t(locale, 'ring.heading')}</h1>
+  <p class="center">{t(locale, 'ring.lead')}</p>
+  <p class="center note">{t(locale, 'ring.endWrap')} {t(locale, 'ring.randomNote')}</p>
+
+  <section aria-labelledby="ring-roster-heading" data-ring-roster data-config={JSON.stringify(filterConfig)}>
+    <h2 class="section-title" id="ring-roster-heading">{t(locale, 'ring.rosterHeading')}</h2>
+    <p class="center note">
+      {t(locale, 'ring.siteCount', { count: roster.length })}
+    </p>
+    {
+      roster.length === 0 ? (
+        <div class="ring-empty">
+          <p><strong>{t(locale, 'ring.empty')}</strong></p>
+          <p>{t(locale, 'ring.emptyBody')}</p>
+          <p>
+            <a class="button button--small" href={`/${locale}/banners/`}>
+              {t(locale, 'home.menuBanners')}
+            </a>
+          </p>
+        </div>
+      ) : (
+        <>
+          <div class="form-row">
+            <label for="ring-filter">{t(locale, 'ring.filterLabel')}</label>
+            <select id="ring-filter" class="js-only" data-ring-filter>
+              <option value="all">{t(locale, 'ring.filterAll')}</option>
+              {usedLanguages.map((language) => (
+                <option value={language}>{languageLabel(language)}</option>
+              ))}
+            </select>
+          </div>
+          <p class="inline-message js-only" role="status" aria-live="polite" data-ring-filter-empty hidden>
+            {t(locale, 'ring.languageFilterEmpty')}
+          </p>
+          <ul class="ring-roster">
+            {roster.map((site) => (
+              <li data-ring-site data-languages={site.languages.join(' ')}>
+                <a class="ring-site-title" href={site.url} rel="noopener">{site.title}</a>
+                <span class="ring-status" data-status={site.status}>
+                  {t(locale, `ring.status.${site.status}`)}
+                </span>
+                <div class="ring-site-meta">
+                  {t(locale, 'ring.languagesLabel')}: {site.languages.map(languageLabel).join(', ')}
+                </div>
+              </li>
+            ))}
+          </ul>
+        </>
+      )
+    }
+  </section>
+
+  <section class="panel" aria-labelledby="ring-join-heading">
+    <h2 class="section-title" id="ring-join-heading">{t(locale, 'ring.joinHeading')}</h2>
+    <ol class="ring-steps">
+      <li>{t(locale, 'ring.joinSteps.step1')}</li>
+      <li>{t(locale, 'ring.joinSteps.step2')}</li>
+      <li>{t(locale, 'ring.joinSteps.step3')}</li>
+      <li>{t(locale, 'ring.joinSteps.step4')}</li>
+    </ol>
+    {
+      RING_CONTACT_URL ? (
+        <p>
+          <a class="button button--primary" href={RING_CONTACT_URL} target="_blank" rel="noopener noreferrer">
+            {t(locale, 'ring.contact')}
+          </a>
+        </p>
+      ) : (
+        <p class="center gold">{t(locale, 'ring.contactPending')}</p>
+      )
+    }
+    <p class="note">{t(locale, 'ring.contactNote')}</p>
+  </section>
+
+  <p class="center">
+    <a href={`/${locale}/banners/#ring-code`}>{t(locale, 'ring.codeLink')}</a>
+  </p>
+</BaseLayout>
+
+<script>
+  import '../../../scripts/ring-roster';
+</script>

@@ -1,0 +1,117 @@
+---
+import { t } from '../i18n';
+import { intlLocale } from '../i18n/locales';
+import { CHEERS_ENABLED } from '../lib/site';
+
+interface Props {
+  locale: string;
+}
+
+const { locale } = Astro.props;
+const kinds = [
+  { id: 'rest', label: t(locale, 'cheers.kinds.rest') },
+  { id: 'tea', label: t(locale, 'cheers.kinds.tea') },
+  { id: 'here', label: t(locale, 'cheers.kinds.here') },
+];
+
+const config = {
+  locale,
+  intlLocale: intlLocale(locale),
+  kinds,
+  labels: {
+    loading: t(locale, 'cheers.loading'),
+    loadFailed: t(locale, 'cheers.loadFailed'),
+    send: t(locale, 'cheers.send'),
+    sending: t(locale, 'cheers.sending'),
+    success: t(locale, 'cheers.success'),
+    error: t(locale, 'cheers.error'),
+    retry: t(locale, 'cheers.retry'),
+    firstPaw: t(locale, 'cheers.firstPaw'),
+    totalValue: t(locale, 'cheers.totalValue'),
+    count: t(locale, 'cheers.count'),
+    rateLimited: t(locale, 'cheers.rateLimited'),
+  },
+};
+---
+
+<section
+  id="cheers"
+  class="section-block cheer-box"
+  aria-labelledby="cheers-heading"
+  data-cheers-mode={CHEERS_ENABLED ? 'api' : 'static'}
+  data-config={JSON.stringify(config)}
+>
+  <h2 class="rainbow" id="cheers-heading">{t(locale, 'cheers.heading')}</h2>
+  <p class="center lead">{t(locale, 'cheers.tagline')}</p>
+
+  {
+    CHEERS_ENABLED ? (
+      <div class="js-only">
+        <p class="cheers-total" data-cheers-total>{t(locale, 'cheers.loading')}</p>
+        <p class="note" role="status" aria-live="polite" data-cheers-load-error hidden />
+        <ul class="cheer-counts" data-cheers-counts hidden />
+        <fieldset>
+          <legend>{t(locale, 'cheers.chooseLabel')}</legend>
+          <div class="radio-list">
+            {kinds.map((kind) => (
+              <label class="radio-option">
+                <input
+                  type="radio"
+                  name="cheer-kind"
+                  value={kind.id}
+                  checked={kind.id === 'rest'}
+                />
+                <span>{kind.label}</span>
+              </label>
+            ))}
+          </div>
+        </fieldset>
+        <p class="form-row">
+          <button type="button" class="button button--primary" data-cheers-send disabled>
+            {t(locale, 'cheers.send')}
+          </button>
+        </p>
+        <p class="inline-message" role="status" aria-live="polite" data-cheers-status />
+        <p class="note">
+          {t(locale, 'cheers.apiNote')}{' '}
+          <a href={`/${locale}/admin/#privacy`}>{t(locale, 'cheers.privacyLink')}</a>
+        </p>
+      </div>
+    ) : (
+      <div>
+        <h3 class="cheer-static-heading">{t(locale, 'cheers.staticHeading')}</h3>
+        <p>{t(locale, 'cheers.staticBody')}</p>
+      </div>
+    )
+  }
+
+  <details class="cheer-copy-details" open={!CHEERS_ENABLED}>
+    <summary>{t(locale, 'cheers.staticHeading')}</summary>
+    <ul class="cheer-copy-list">
+      {
+        kinds.map((kind) => (
+          <li>
+            <span>{kind.label}</span>
+            <button
+              type="button"
+              class="button button--small js-only"
+              data-copy-button
+              data-copy-text={kind.label}
+              data-copy-done={t(locale, 'cheers.copiedPhrase')}
+              data-copy-failed={t(locale, 'common.copyFailed')}
+              data-copy-status="cheer-copy-status"
+              aria-label={t(locale, 'cheers.copyPhraseAria', { kind: kind.label })}
+            >
+              {t(locale, 'cheers.copyPhrase')}
+            </button>
+          </li>
+        ))
+      }
+    </ul>
+    <p class="inline-message" id="cheer-copy-status" role="status" aria-live="polite" />
+  </details>
+</section>
+
+<script>
+  import '../scripts/cheers';
+</script>

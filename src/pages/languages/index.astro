@@ -1,0 +1,156 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import RootHint from '../../components/RootHint.astro';
+import { t } from '../../i18n';
+import { RING_CONTACT_URL } from '../../lib/site';
+import languagesData from '../../i18n/languages.json';
+
+const locale = 'ja';
+const entries = languagesData.languages;
+const published = entries.filter((entry) => entry.status === 'reviewed' || entry.status === 'machine');
+const others = entries.filter((entry) => entry.status !== 'reviewed' && entry.status !== 'machine');
+const count = entries.length;
+
+interface Group {
+  key: string;
+  entries: typeof others;
+}
+
+const groupMap = new Map<string, typeof others>();
+for (const entry of others) {
+  const name = entry.names.en || entry.autonym || entry.tag;
+  const first = name[0]?.toUpperCase() ?? '#';
+  const key = /^[A-Z]$/.test(first) ? first : '#';
+  if (!groupMap.has(key)) groupMap.set(key, []);
+  groupMap.get(key)!.push(entry);
+}
+const groups: Group[] = [...groupMap.entries()]
+  .sort(([left], [right]) => {
+    if (left === '#') return 1;
+    if (right === '#') return -1;
+    return left.localeCompare(right);
+  })
+  .map(([key, groupEntries]) => ({ key, entries: groupEntries }));
+
+function nameParts(entry: (typeof entries)[number]) {
+  const parts: Array<{ name: string; lang: string | null; dir: string; kind: 'autonym' | 'ja' | 'en' }> = [];
+  const seen = new Set<string>();
+  const add = (name: string, lang: string | null, dir: string, kind: 'autonym' | 'ja' | 'en') => {
+    const key = name.trim().toLowerCase();
+    if (!key || seen.has(key)) return;
+    seen.add(key);
+    parts.push({ name, lang, dir, kind });
+  };
+  add(entry.autonym, entry.autonymKnown ? entry.tag : null, entry.autonymKnown ? entry.dir : 'auto', 'autonym');
+  add(entry.names.ja, 'ja', 'ltr', 'ja');
+  add(entry.names.en, 'en', 'ltr', 'en');
+  return parts;
+}
+
+const requestText = t(locale, 'language.requestText');
+---
+
+<BaseLayout
+  locale={locale}
+  title={t(locale, 'meta.languages.title')}
+  description={t(locale, 'meta.languages.description')}
+  canonicalPath="/languages/"
+  pageKind="languages"
+>
+  <RootHint />
+  <h1 class="rainbow">{t(locale, 'languages.heading')}</h1>
+  <p class="center">{t(locale, 'languages.intro')}</p>
+  <p class="center note">{t(locale, 'languages.searchableStat', { count })}</p>
+  <p class="center note">{t(locale, 'languages.searchNote')}</p>
+
+  <section class="section-block" aria-labelledby="published-languages">
+    <h2 class="section-title" id="published-languages">{t(locale, 'languages.published')}</h2>
+    <p class="center note">{t(locale, 'languages.publishedNote')}</p>
+    <ul class="plain-list">
+      {
+        published.map((entry) => (
+          <li>
+            <a href={`/${entry.tag}/`}>
+              <span lang={entry.autonymKnown ? entry.tag : undefined}>{entry.autonym}</span>
+            </a>{' '}
+            <code>{entry.tag}</code>{' '}
+            <span class="small">
+              {entry.names.ja !== entry.names.en
+                ? `${entry.names.ja} / ${entry.names.en}`
+                : entry.names.en}
+            </span>{' '}
+            <span class="ring-status">{t(locale, `language.status.${entry.status}`)}</span>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <section class="section-block" aria-labelledby="other-languages">
+    <h2 class="section-title" id="other-languages">{t(locale, 'languages.other')}</h2>
+    <p class="center note">{t(locale, 'languages.otherNote')}</p>
+    <nav class="language-index-nav" aria-label={t(locale, 'languages.heading')}>
+      {groups.map((group) => <a href={`#lang-group-${group.key === '#' ? 'other' : group.key}`}>{group.key}</a>)}
+    </nav>
+    <div class="lang-index-groups">
+      {
+        groups.map((group) => (
+          <section class="lang-index-group">
+            <h3 id={`lang-group-${group.key === '#' ? 'other' : group.key}`}>{group.key}</h3>
+            <ul class="lang-index-list">
+              {group.entries.map((entry) => (
+                <li>
+                  {nameParts(entry).map((part) =>
+                    part.kind === 'autonym' ? (
+                      <span class="autonym" lang={part.lang ?? undefined} dir={part.dir}>
+                        {part.name}
+                      </span>
+                    ) : (
+                      <span lang={part.lang ?? undefined}>{part.name}</span>
+                    ),
+                  )}
+                  {' '}
+                  <code>{entry.tag}</code>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))
+      }
+    </div>
+  </section>
+
+  <section class="panel" aria-labelledby="language-request-heading">
+    <h2 class="section-title" id="language-request-heading">{t(locale, 'languages.requestHeading')}</h2>
+    <p>{t(locale, 'languages.requestBody')}</p>
+    <textarea
+      class="code-field code-field--wrap"
+      id="languages-request-text"
+      readonly
+      spellcheck="false"
+      aria-label={t(locale, 'languages.requestCopy')}
+    >{requestText}</textarea>
+    <div class="copy-row">
+      <button
+        type="button"
+        class="button button--small js-only"
+        data-copy-button
+        data-copy-source="languages-request-text"
+        data-copy-done={t(locale, 'language.requestCopied')}
+        data-copy-failed={t(locale, 'common.copyFailed')}
+        data-copy-status="languages-copy-status"
+      >{t(locale, 'languages.requestCopy')}</button>
+      {
+        RING_CONTACT_URL ? (
+          <a class="button button--small" href={RING_CONTACT_URL} target="_blank" rel="noopener noreferrer">
+            {t(locale, 'languages.contact')}
+          </a>
+        ) : (
+          <span class="gold">{t(locale, 'languages.contactPending')}</span>
+        )
+      }
+    </div>
+    <p class="inline-message" id="languages-copy-status" role="status" aria-live="polite"></p>
+    <p class="note">{t(locale, 'languages.signVideoNote')}</p>
+  </section>
+</BaseLayout>
