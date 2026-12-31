@@ -106,7 +106,7 @@ npm run screenshots      # docs/screenshots を再生成
 | 一時 WebRing フィクスチャ（active 3 + paused 1）でビルド | 123ページ生成。名簿フィルタ、active のみの貼付コード、前後移動、JS の `location.replace`、休止 ID の 404 を確認 |
 | `npm run screenshots` | 6言語×11ページ（+日本語の言語索引・404）、団員証24枚、一覧画像3枚 |
 | Cloudflare Pages 本番デプロイ | `npm run build` 成功（ビルド 69ページ、Pages v3 ビルドイメージの Node.js 22.23.4、2026-12-31 時点） |
-| 公開ブラウザ確認（Chromium 390×844） | 表玄関・本部・団員証発行・言語切替・バナー・言語索引・隠し部屋・カスタム404が動作。`/api/*` は404、カウンターは「お昼寝中」、応援箱はコピー版 |
+| 公開ブラウザ確認（Chromium 390×844） | 表玄関・本部・団員証発行・言語切替・バナー・言語索引・隠し部屋・カスタム404が動作。`/api/*` は GET 404 / POST 405、カウンターは「お昼寝中」、応援箱はコピー版 |
 | 公開ページ・画像 | HTML 68ページ（404.html を除く）がすべて HTTP 200。バナー20枚・OG 6枚がローカル生成物と SHA-256 一致 |
 
 ## スクリーンショット
@@ -158,7 +158,7 @@ npm run screenshots      # docs/screenshots を再生成
 
 - ビルドは Cloudflare Pages v3 ビルドイメージの既定 Node.js 22.23.4 で、69ページを生成して成功しています。Node.js 24 と Fastify が必要なのは API サーバー用で、Pages の静的ビルドには不要です。
 - 同じ内容をローカルで作るには `PUBLIC_SITE_URL=https://unemployed-fun-club.yomiplush.dev PUBLIC_CHEERS_ENABLED=false npm run build` を実行します。
-- **API は動きません**。Pages では Fastify + SQLite を動かせないため、公開版の `/api/*` は 404、カウンターは「お昼寝中」、応援箱は定型文のコピー版です。表玄関・本部・隠し部屋・団員証・バナー・WebRing 名簿・言語切替・言語索引は静的に動作します。
+- **API は動きません**。Pages では Fastify + SQLite を動かせないため、公開版の `/api/*` は GET 404 / POST 405、カウンターは「お昼寝中」、応援箱は定型文のコピー版です。表玄関・本部・隠し部屋・団員証・バナー・WebRing 名簿・言語切替・言語索引は静的に動作します。
 - Pages プロジェクトを作り直す場合は、この表のビルド設定と環境変数を Cloudflare 側で再設定してください。
 - API を含めて公開する場合は、次の節を参照してください。
 
@@ -208,7 +208,7 @@ WantedBy=multi-user.target
 
 ## API とデータベース
 
-この API は Fastify サーバーでのみ提供します。Cloudflare Pages の公開版には API ルートも DB もありません（`/api/*` は 404）。
+この API は Fastify サーバーでのみ提供します。Cloudflare Pages の公開版には API ルートも DB もありません（GET は 404、POST は 405）。
 
 | メソッド | パス | 内容 |
 | --- | --- | --- |
