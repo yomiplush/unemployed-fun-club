@@ -4,9 +4,9 @@
 
 「無職応援団」は、働く人も、休む人も、これから何か始めたい人も歓迎するジョークサイトです。1998年ごろの個人ホームページの遊び心を、スマホ・多言語・キーボード操作でも遊べる形で作っています。
 
-- 公開予定 URL: <https://unemployed-fun-club.yomiplush.dev/>
+- 公開 URL: <https://unemployed-fun-club.yomiplush.dev/>（Cloudflare Pages の静的サイト）
 - 設計書: [設計書.md](./設計書.md)
-- この作業では **本番反映・DNS 変更・SNS 投稿は行っていません**。実装、テスト、画面キャプチャ、運用手順までが成果物です。
+- Cloudflare Pages では Fastify + SQLite の API は動かせません。公開版の訪問カウンターは「お昼寝中」、応援箱は定型文のコピー版になります。API を含めて公開する場合の手順は、下の「API を有効にする場合」にあります。
 
 ## できていること
 
@@ -19,8 +19,8 @@
 - **無職同盟の輪（WebRing）**。`src/data/ring.json` は現在空のため、名簿は「第一号サイト募集中」。0件でもバナーは持ち帰れます。名簿・中継ページ・貼付コード生成の実装と単体テストがあり、実データを入れて再ビルドすれば、前後移動・折り返し・気まぐれ・active のみの巡回が有効になります。
 - **世界のことば**。7088件の言語索引（ISO 639-3 の現存個別言語・大言語、CLDR の主要変種）を持ち、現地名・日本語名・英語名・別名・コードで検索できます。初回にプルダウンを開くまで索引 JSON を取得せず、50件ずつ表示。未翻訳言語は「近い言語・English・日本語・このページに留まる」から選択します。JS 無効時は `/languages/` の静的索引を利用できます。
 - **2100年代のアカウントや広告はありません**。解析、広告、ログイン、自由投稿、外部フォントの配信はありません。外部へのリンクは既存のネスト（`nest.yomiplush.dev`）の2リンクだけです。
-- **小さな Fastify + SQLite サーバー**。静的ファイルと API を同一オリジンで配信します。/api は同一オリジン＋JSON  Content-Type＋`Sec-Fetch-Site` を確認し、IP ごとにレート制限します。IP はアプリの永続ログに書きません。
-- **テスト**。単体テスト 118件、ブラウザ E2E 44件、静的版 E2E 1件が通っています。詳細は「検証結果」を参照してください。
+- **小さな Fastify + SQLite サーバー**（ローカル・API ホスト用）。静的ファイルと API を同一オリジンで配信します。/api は同一オリジン＋JSON Content-Type＋`Sec-Fetch-Site` を確認し、IP ごとにレート制限します。IP はアプリの永続ログに書きません。
+- **テスト**。単体テスト 122件、ブラウザ E2E 44件、静的版 E2E 1件が通っています。詳細は「検証結果」を参照してください。
 
 ![公開6言語の電脳本部トップ（スマホ表示）](./docs/screenshots/overview-home.png)
 
@@ -36,7 +36,7 @@
 
 - **Node.js 24**（確認済み: v24.23.0）。`node:sqlite` と `--import tsx` を使います。
 - npm。`package-lock.json` があるので `npm ci` が使えます。
-- PNG を本物の CJK フォントで生成するには、fontconfig と **Noto Sans CJK（JP / KR / SC）Bold** が必要です。Debian / Ubuntu なら `fonts-noto-cjk` と `fontconfig` を入れてください。フォントが無い環境でも推定幅でビルドは続きますが、本番前に文字欠けを確認してください。
+- バナーと OG 画像は、同梱の **Noto Sans CJK JP Bold サブセット**（`assets/fonts/NotoSansCJKjp-Bold-subset.otf`）をグリフパスに変換して生成します。システムの fontconfig や Noto フォントは不要です。文字を追加するときは `python3 scripts/update-banner-font.py`（要 fontTools）で再サブセットします。団員証 PNG はブラウザ内で生成します。
 - E2E とスクリーンショットには Playwright の Chromium が必要です。未導入なら `npx playwright install chromium`。
 
 ### 最短手順（API・応援箱つき）
@@ -89,14 +89,14 @@ npm run screenshots      # docs/screenshots を再生成
 - `npm run test:e2e` は `PUBLIC_SITE_URL=http://127.0.0.1:4321` で再ビルドし、自前でポート 4321 のサーバーと `var/e2e.db` を立ち上げます。**ポート 4321 を別のサーバーが使っていると失敗**します。
 - E2E のテストサーバーはレート制限を 1000/分に上げています（通常の 429 は単体テストで検証）。本番の既定値は 10/分です。
 - `npm run test:e2e:static` の後は `dist/` が静的版になります。続けて API つきで動かすときは再ビルドしてください。
-- 単体テストはネットワークを使いません。フォントが無い環境では、実フォントでの幅・欠字確認の一部がスキップされます。
+- 単体テストはネットワークを使わず、同梱フォントで幅・欠字を確認します。
 - 言語索引の再生成 `npm run languages` だけはネットワークを使います。
 
-### 検証結果（この作業時点）
+### 検証結果（2026-12-31 時点）
 
-| コマンド | 結果 |
+| 検証 | 結果 |
 | --- | --- |
-| `npm test` | 10ファイル / 118テスト成功 |
+| `npm test` | 10ファイル / 122テスト成功 |
 | `npm run typecheck` | 0 errors（`document.execCommand` のフォールバックに対する hint 1件のみ） |
 | `npm run test:e2e` | 44テスト成功（ビルド 69ページ、Chromium、モバイルエミュレーションを含む） |
 | `npm run test:e2e:static` | 1テスト成功（静的版・API 無効時） |
@@ -105,6 +105,9 @@ npm run screenshots      # docs/screenshots を再生成
 | `npm run db:init` → `db:seed -- --visits 42` → `db:backup` → 復元 → `db:verify` | 整合性 `ok`、復元後 `visits_total=42` |
 | 一時 WebRing フィクスチャ（active 3 + paused 1）でビルド | 123ページ生成。名簿フィルタ、active のみの貼付コード、前後移動、JS の `location.replace`、休止 ID の 404 を確認 |
 | `npm run screenshots` | 6言語×11ページ（+日本語の言語索引・404）、団員証24枚、一覧画像3枚 |
+| Cloudflare Pages 本番デプロイ | `npm run build` 成功（ビルド 69ページ、Pages v3 ビルドイメージの Node.js 22.23.4、2026-12-31 時点） |
+| 公開ブラウザ確認（Chromium 390×844） | 表玄関・本部・団員証発行・言語切替・バナー・言語索引・隠し部屋・カスタム404が動作。`/api/*` は404、カウンターは「お昼寝中」、応援箱はコピー版 |
+| 公開ページ・画像 | HTML 68ページ（404.html を除く）がすべて HTTP 200。バナー20枚・OG 6枚がローカル生成物と SHA-256 一致 |
 
 ## スクリーンショット
 
@@ -141,16 +144,34 @@ npm run screenshots      # docs/screenshots を再生成
 - `PUBLIC_CHEERS_ENABLED=false` のビルドでは、実行時に true にしても送信 UI は現れません。逆も同じです。
 - `PUBLIC_*` 変数はクライアント配信物に焼き込まれるので、秘密情報は入れないでください。
 
-## 本番公開のとき
+## 公開（Cloudflare Pages）
 
-以下は **未実施** の手順です。設計書どおり、既存 DNS の競合を確認してから、minipc の Cloudflare Tunnel にこのホストだけを割り当て、HTTPS 応答を確認してから HTTP をパス・クエリ維持で HTTPS へ恒久転送してください。
+現在は Cloudflare Pages の `unemployed-fun-club` プロジェクトが、GitHub の `main` を自動ビルドして公開しています。2026-12-31 時点の設定です。
 
-1. Node.js 24 と Noto CJK フォントを用意する。
-2. `.env` に `PUBLIC_SITE_URL=https://unemployed-fun-club.yomiplush.dev`、`PUBLIC_CHEERS_ENABLED=true`、必要なら `PUBLIC_RING_CONTACT_URL` を設定する。
-3. `npm ci && npm run build`。ビルドは 69ページ（リング会員がいると中継ページの分だけ増える）。
+| 項目 | 設定 |
+| --- | --- |
+| 本番 URL | <https://unemployed-fun-club.yomiplush.dev/> |
+| リポジトリ / ブランチ | `yomiplush/unemployed-fun-club` / `main` |
+| ビルドコマンド | `npm run build` |
+| 出力ディレクトリ | `dist` |
+| 環境変数（production / preview） | `PUBLIC_SITE_URL=https://unemployed-fun-club.yomiplush.dev`、`PUBLIC_CHEERS_ENABLED=false` |
+
+- ビルドは Cloudflare Pages v3 ビルドイメージの既定 Node.js 22.23.4 で、69ページを生成して成功しています。Node.js 24 と Fastify が必要なのは API サーバー用で、Pages の静的ビルドには不要です。
+- 同じ内容をローカルで作るには `PUBLIC_SITE_URL=https://unemployed-fun-club.yomiplush.dev PUBLIC_CHEERS_ENABLED=false npm run build` を実行します。
+- **API は動きません**。Pages では Fastify + SQLite を動かせないため、公開版の `/api/*` は 404、カウンターは「お昼寝中」、応援箱は定型文のコピー版です。表玄関・本部・隠し部屋・団員証・バナー・WebRing 名簿・言語切替・言語索引は静的に動作します。
+- Pages プロジェクトを作り直す場合は、この表のビルド設定と環境変数を Cloudflare 側で再設定してください。
+- API を含めて公開する場合は、次の節を参照してください。
+
+## API を有効にする場合（別ホスト・未設定）
+
+公開版を API つきにするには、静的ページと Fastify + SQLite を同じオリジンで配信する Node.js 24 のホスト（設計書では minipc）を用意し、Cloudflare Tunnel 経由で公開します。独自ドメインを Pages からトンネルへ向け直すか、`/api/*` だけを同一オリジンで転送する構成（Workers など、未実装）にします。以下は **未実施** の手順です。
+
+1. Node.js 24 を用意する。追加のシステムフォントは不要（画像は同梱フォントから生成）。
+2. `.env` に `PUBLIC_SITE_URL=https://unemployed-fun-club.yomiplush.dev`、`PUBLIC_CHEERS_ENABLED=true`、必要なら `PUBLIC_RING_CONTACT_URL` を設定する。`TRUST_PROXY=true` は Tunnel が `X-Forwarded-For` を上書きする場合だけ使う。
+3. `npm ci && npm run build`。ビルドは 69ページ（リング会員がいると中継ページの分だけ増える）。応援箱を有効にするには **ビルド時と実行時の両方**で `PUBLIC_CHEERS_ENABLED=true` にする。
 4. 本番 DB を 0 から始める（`npm run db:init` のみ。`db:seed` は本番では使わない）。
-5. `npm start` を 127.0.0.1 で起動する。Cloudflare Tunnel からこのホストのみを `http://127.0.0.1:4321` に転送する。トンネルが `X-Forwarded-For` を上書きするなら `TRUST_PROXY=true`、レート制限は設計どおり 10/分を基本にし、負荷に応じて調整する。
-6. 証明書・HTTPS・HTTP→HTTPS リダイレクト・canonical/hreflang の絶対 URL を、公開 URL であらためて確認する。
+5. `npm start` を 127.0.0.1 で起動し、Cloudflare Tunnel からこのホストのみを `http://127.0.0.1:4321` に転送する。レート制限は設計どおり 10/分を基本にし、負荷に応じて調整する。
+6. 既存 DNS の競合を確認し、独自ドメインの向き先を Pages からトンネルへ切り替える。証明書・HTTPS・HTTP→HTTPS リダイレクト（パスとクエリを維持した恒久転送）・canonical/hreflang の絶対 URL を、公開 URL であらためて確認する。
 7. `DB_PATH` を公開ディレクトリ外の永続領域に置き、日次で `npm run db:backup` を回す。バックアップは秘密情報ではないが、公開配信しない。
 8. 応答ヘッダーを確認する: `/api/*` は `Cache-Control: no-store`、HTML は `no-cache`、`_astro/*` は immutable、`X-Content-Type-Options: nosniff`、`Referrer-Policy: strict-origin-when-cross-origin`。
 
@@ -173,7 +194,8 @@ WantedBy=multi-user.target
 
 ### 更新・バックアップ・復旧
 
-- コード更新: 新しいコミットを取得 → `npm ci` → `npm run build` → サーバー再起動。DB は `DB_PATH` に残り、テーブルは起動時に `CREATE TABLE IF NOT EXISTS` で維持される。
+- 公開サイト（Cloudflare Pages）: `main` に push すると自動で再ビルド・再デプロイされる。公開環境には DB がないため、バックアップは不要。
+- API ホストのコード更新: 新しいコミットを取得 → `npm ci` → `npm run build` → サーバー再起動。DB は `DB_PATH` に残り、テーブルは起動時に `CREATE TABLE IF NOT EXISTS` で維持される。
 - バックアップ: `npm run db:backup`。`VACUUM INTO` でスナップショットを取り、整合性を検査し、`BACKUP_DIR` に最新7世代を残す。
 - 復元手順:
   1. サーバーを止める。
@@ -185,6 +207,8 @@ WantedBy=multi-user.target
 - バックアップや更新の前に、テストの `npm test`、`npm run test:e2e` を確認する。
 
 ## API とデータベース
+
+この API は Fastify サーバーでのみ提供します。Cloudflare Pages の公開版には API ルートも DB もありません（`/api/*` は 404）。
 
 | メソッド | パス | 内容 |
 | --- | --- | --- |
@@ -242,11 +266,16 @@ WantedBy=multi-user.target
 ├── astro.config.mjs（PUBLIC_SITE_URL 必須ガード・.env 読み込み）
 ├── playwright.config.ts / vitest.config.ts / tsconfig.json
 ├── .env.example / .gitignore
+├── assets/fonts/
+│   ├── NotoSansCJKjp-Bold-subset.otf        バナー・OG用の同梱フォント
+│   ├── LICENSE-NotoSansCJK.txt
+│   └── README.md
 ├── public/assets/
 │   ├── cat/role-{nap,tea,cheer,watch}.svg   団員証の猫
 │   ├── home-hero.svg                        眠る猫と三角コーン
 │   └── star-tile.svg                        夜空タイル
 ├── scripts/
+│   ├── update-banner-font.py                同梱フォントの再生成
 │   ├── update-languages.mjs                 7088言語の索引生成
 │   ├── screenshots.mjs                      スマホ画面・団員証の生成
 │   └── sources/                             現地名キャッシュ・更新ログ
@@ -272,7 +301,7 @@ WantedBy=multi-user.target
 │   ├── index.ts / app.ts / config.ts / db.ts
 │   └── scripts/{init,seed,backup,verify}.ts
 ├── tests/
-│   ├── unit/                                10ファイル（118テスト）
+│   ├── unit/                                10ファイル（122テスト）
 │   └── e2e/                                 API・静的版のブラウザテスト
 ├── docs/
 │   ├── LANGUAGE-DATA.md                     言語データの出典・ライセンス・更新方法
@@ -290,9 +319,11 @@ WantedBy=multi-user.target
   - `src/{components,layouts,scripts,lib,i18n,data,styles}/`
   - `server/{index,app,config,db}.ts`, `server/scripts/`
   - `tests/unit/`, `tests/e2e/`
-  - `scripts/screenshots.mjs`, `scripts/update-languages.mjs`, `scripts/sources/`
+  - `assets/fonts/`（バナー・OG用の Noto Sans CJK JP Bold サブセットとライセンス）
+  - `scripts/screenshots.mjs`, `scripts/update-languages.mjs`, `scripts/update-banner-font.py`, `scripts/sources/`
   - `docs/LANGUAGE-DATA.md`, `docs/screenshots/`
-- すべて未コミットです。コミット・プッシュ・公開作業はしていません。
+- 2026-12-31 に実装を `main` へコミット・プッシュしました（`78ed8a7`）。Cloudflare Pages にビルドコマンド `npm run build`、出力 `dist`、環境変数 `PUBLIC_SITE_URL=https://unemployed-fun-club.yomiplush.dev` と `PUBLIC_CHEERS_ENABLED=false`（production / preview）を設定し、`main` の自動デプロイで公開しています。
+- 公開後の確認で Pages 上のバナー文字がはみ出す問題が見つかったため、画像生成を同梱フォントのグリフ描画に切り替えました（`5d295f2`）。本番で全ページ・バナー20枚・OG 6枚を再確認しています。
 
 ## 未検証の端末・制限
 
@@ -303,13 +334,13 @@ WantedBy=multi-user.target
 - **RTL 言語の公開ページはありません**。RTL 用のレイアウトは注入テストの範囲です。RTL の翻訳を公開する際は追加の表示確認が必要です。
 - **WebRing の実会員サイトとの結合**は未確認です（名簿が空のため、一時フィクスチャで検証）。連絡先 URL も未設定のため「参加受付準備中」のままです。
 - **翻訳エンジンの自動連携**は未実装です。4言語は自動翻訳として公開しており、人が校閲したものではありません。
-- **本番環境への反映、Cloudflare Tunnel の設定、DNS、TLS、HTTP→HTTPS リダイレクト、SNS 投稿**は実施していません。
-- 画像生成はサーバー上の Noto CJK フォントに依存します。別環境に移す際はフォントを入れて `npm run build` と `npm test` を再実行してください。
+- **Cloudflare Pages への静的公開は実施済み**です。一方、Fastify + SQLite の API 本番運用、Cloudflare Tunnel、独自ドメインを API ホストへ向ける DNS 変更、SNS 投稿は実施していません。
+- バナーと OG 画像は同梱フォントで描画します。団員証 PNG はブラウザのフォントを使うため、端末・OS によって字形がわずかに異なります。
 
 ## ライセンス・クレジット
 
 - コード: [MIT](./LICENSE)
-- フォント: 画像生成（バナー、OG、団員証）に **Noto Sans CJK**（SIL Open Font License 1.1）を使用。フォントファイルは同梱していません。
+- フォント: バナーと OG 画像の生成に **Noto Sans CJK JP Bold** のサブセット（SIL Open Font License 1.1）を同梱しています。ライセンス全文は [assets/fonts/LICENSE-NotoSansCJK.txt](./assets/fonts/LICENSE-NotoSansCJK.txt) にあります。団員証 PNG はブラウザのフォントを使用します。
 - 言語データ: IANA Language Subtag Registry、ISO 639-3 Code Set（SIL）、Unicode CLDR、Babel キャッシュ。出典・ライセンス・再生成方法は [docs/LANGUAGE-DATA.md](./docs/LANGUAGE-DATA.md) を参照。ISO 639-3 のコードセットそのものは再配布せず、コードと名称の参照として利用しています。
 - 既存の Nest（`nest.yomiplush.dev`）はリンク先としてのみ使用しています。
 
