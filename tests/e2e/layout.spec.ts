@@ -9,6 +9,7 @@ const MAIN_PAGES = [
   '/ja/attic/',
   '/ja/tea/',
   '/ja/kiriban/',
+  '/ja/omikuji/',
   '/ja/works/',
   '/ja/banners/',
   '/ja/ring/',

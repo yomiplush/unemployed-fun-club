@@ -18,9 +18,11 @@
 - **バナー置き場**。200×40px と 88×31px を公開6言語で生成し、`und` の文字なし共通バナーも用意。拡大見本、原寸保存、貼付 HTML のコピーに対応しています。リンク先は各言語の表玄関、画像は `./{width}x{height}.png` の相対指定です。
 - **無職同盟の輪（WebRing）**。`src/data/ring.json` は現在空のため、名簿は「第一号サイト募集中」。0件でもバナーは持ち帰れます。名簿・中継ページ・貼付コード生成の実装と単体テストがあり、実データを入れて再ビルドすれば、前後移動・折り返し・気まぐれ・active のみの巡回が有効になります。
 - **世界のことば**。7088件の言語索引（ISO 639-3 の現存個別言語・大言語、CLDR の主要変種）を持ち、現地名・日本語名・英語名・別名・コードで検索できます。初回にプルダウンを開くまで索引 JSON を取得せず、50件ずつ表示。未翻訳言語は「近い言語・English・日本語・このページに留まる」から選択します。JS 無効時は `/languages/` の静的索引を利用できます。
+- **2027年 おみくじ**。2027年1月1日 00:00 JSTから2月1日 00:00 JSTまで、おみくじページ以外の各ページ上部に季節バナーを出し、`/{locale}/omikuji/` に専用ページを用意します。大大吉〜凶の7種類を重み付き抽選し、紙札風の結果を何度でも引き直せます。期間外は季節バナーを隠し、おみくじページには終了表示を出します。
+- **クッキーの確認**。同意・拒否を同じ金色のボタンで並べ、選んだ結果を `localStorage` の `mushoku.cookieConsent.v1` に保存します。フッターの「クッキー設定」からいつでも変更でき、拒否しても基本機能はそのまま使えます。現時点で任意のクッキーは使っておらず、将来の任意クッキーに備えたテンプレートです。
 - **2100年代のアカウントや広告はありません**。解析、広告、ログイン、自由投稿、外部フォントの配信はありません。外部へのリンクは既存のネスト（`nest.yomiplush.dev`）の2リンクだけです。
 - **小さな Fastify + SQLite サーバー**（ローカル・API ホスト用）。静的ファイルと API を同一オリジンで配信します。/api は同一オリジン＋JSON Content-Type＋`Sec-Fetch-Site` を確認し、IP ごとにレート制限します。IP はアプリの永続ログに書きません。
-- **テスト**。単体テスト 122件、ブラウザ E2E 44件、静的版 E2E 1件が通っています。詳細は「検証結果」を参照してください。
+- **テスト**。単体テスト 130件、ブラウザ E2E 52件、静的版 E2E 1件が通っています。詳細は「検証結果」を参照してください。
 
 ![公開6言語の電脳本部トップ（スマホ表示）](./docs/screenshots/overview-home.png)
 
@@ -92,22 +94,22 @@ npm run screenshots      # docs/screenshots を再生成
 - 単体テストはネットワークを使わず、同梱フォントで幅・欠字を確認します。
 - 言語索引の再生成 `npm run languages` だけはネットワークを使います。
 
-### 検証結果（2026-12-31 時点）
+### 検証結果（2027-01-01 時点）
 
 | 検証 | 結果 |
 | --- | --- |
-| `npm test` | 10ファイル / 122テスト成功 |
+| `npm test` | 12ファイル / 130テスト成功 |
 | `npm run typecheck` | 0 errors（`document.execCommand` のフォールバックに対する hint 1件のみ） |
-| `npm run test:e2e` | 44テスト成功（ビルド 69ページ、Chromium、モバイルエミュレーションを含む） |
+| `npm run test:e2e` | 52テスト成功（ビルド 75ページ、Chromium、モバイルエミュレーションを含む） |
 | `npm run test:e2e:static` | 1テスト成功（静的版・API 無効時） |
-| `PUBLIC_SITE_URL=https://unemployed-fun-club.yomiplush.dev PUBLIC_CHEERS_ENABLED=true npm run build` | 69ページ生成。canonical・OG・バナーコード・共有文が公開 URL を使うことをブラウザで確認 |
+| `PUBLIC_SITE_URL=https://unemployed-fun-club.yomiplush.dev PUBLIC_CHEERS_ENABLED=true npm run build` | 75ページ生成。canonical・OG・バナーコード・共有文が公開 URL を使うことをブラウザで確認 |
 | `PUBLIC_SITE_URL` を外して `npx astro build` | 設定ガードで終了コード 1 |
 | `npm run db:init` → `db:seed -- --visits 42` → `db:backup` → 復元 → `db:verify` | 整合性 `ok`、復元後 `visits_total=42` |
-| 一時 WebRing フィクスチャ（active 3 + paused 1）でビルド | 123ページ生成。名簿フィルタ、active のみの貼付コード、前後移動、JS の `location.replace`、休止 ID の 404 を確認 |
+| 一時 WebRing フィクスチャ（active 3 + paused 1）でビルド | 名簿フィルタ、active のみの貼付コード、前後移動、JS の `location.replace`、休止 ID の 404 を確認（おみくじ追加前の検証） |
 | `npm run screenshots` | 6言語×11ページ（+日本語の言語索引・404）、団員証24枚、一覧画像3枚 |
-| Cloudflare Pages 本番デプロイ | `npm run build` 成功（ビルド 69ページ、Pages v3 ビルドイメージの Node.js 22.23.4、2026-12-31 時点） |
-| 公開ブラウザ確認（Chromium 390×844） | 表玄関・本部・団員証発行・言語切替・バナー・言語索引・隠し部屋・カスタム404が動作。`/api/*` は GET 404 / POST 405、カウンターは「お昼寝中」、応援箱はコピー版 |
-| 公開ページ・画像 | HTML 68ページ（404.html を除く）がすべて HTTP 200。バナー20枚・OG 6枚がローカル生成物と SHA-256 一致 |
+| Cloudflare Pages 本番デプロイ | `npm run build` 成功（ビルド 75ページ、Pages v3 ビルドイメージの Node.js 22.23.4、2027-01-01 時点） |
+| 公開ブラウザ確認（Chromium 390×844） | 表玄関・本部・団員証発行・言語切替・バナー・言語索引・隠し部屋・カスタム404・おみくじ（抽選 / 終了表示）・クッキーの確認（同意 / 拒否 / 再設定）が動作。`/api/*` は GET 404 / POST 405、カウンターは「お昼寝中」、応援箱はコピー版 |
+| 公開ページ・画像 | HTML 74ページ（404.html を除く）がすべて HTTP 200。バナー20枚・OG 6枚がローカル生成物と SHA-256 一致 |
 
 ## スクリーンショット
 
@@ -146,7 +148,7 @@ npm run screenshots      # docs/screenshots を再生成
 
 ## 公開（Cloudflare Pages）
 
-現在は Cloudflare Pages の `unemployed-fun-club` プロジェクトが、GitHub の `main` を自動ビルドして公開しています。2026-12-31 時点の設定です。
+現在は Cloudflare Pages の `unemployed-fun-club` プロジェクトが、GitHub の `main` を自動ビルドして公開しています。2027-01-01 時点の設定です。
 
 | 項目 | 設定 |
 | --- | --- |
@@ -156,9 +158,9 @@ npm run screenshots      # docs/screenshots を再生成
 | 出力ディレクトリ | `dist` |
 | 環境変数（production / preview） | `PUBLIC_SITE_URL=https://unemployed-fun-club.yomiplush.dev`、`PUBLIC_CHEERS_ENABLED=false` |
 
-- ビルドは Cloudflare Pages v3 ビルドイメージの既定 Node.js 22.23.4 で、69ページを生成して成功しています。Node.js 24 と Fastify が必要なのは API サーバー用で、Pages の静的ビルドには不要です。
+- ビルドは Cloudflare Pages v3 ビルドイメージの既定 Node.js 22.23.4 で、75ページを生成して成功しています。Node.js 24 と Fastify が必要なのは API サーバー用で、Pages の静的ビルドには不要です。
 - 同じ内容をローカルで作るには `PUBLIC_SITE_URL=https://unemployed-fun-club.yomiplush.dev PUBLIC_CHEERS_ENABLED=false npm run build` を実行します。
-- **API は動きません**。Pages では Fastify + SQLite を動かせないため、公開版の `/api/*` は GET 404 / POST 405、カウンターは「お昼寝中」、応援箱は定型文のコピー版です。表玄関・本部・隠し部屋・団員証・バナー・WebRing 名簿・言語切替・言語索引は静的に動作します。
+- **API は動きません**。Pages では Fastify + SQLite を動かせないため、公開版の `/api/*` は GET 404 / POST 405、カウンターは「お昼寝中」、応援箱は定型文のコピー版です。表玄関・本部・隠し部屋・団員証・バナー・WebRing 名簿・言語切替・言語索引・おみくじ・クッキーの確認は静的に動作します。
 - Pages プロジェクトを作り直す場合は、この表のビルド設定と環境変数を Cloudflare 側で再設定してください。
 - API を含めて公開する場合は、次の節を参照してください。
 
@@ -168,7 +170,7 @@ npm run screenshots      # docs/screenshots を再生成
 
 1. Node.js 24 を用意する。追加のシステムフォントは不要（画像は同梱フォントから生成）。
 2. `.env` に `PUBLIC_SITE_URL=https://unemployed-fun-club.yomiplush.dev`、`PUBLIC_CHEERS_ENABLED=true`、必要なら `PUBLIC_RING_CONTACT_URL` を設定する。`TRUST_PROXY=true` は Tunnel が `X-Forwarded-For` を上書きする場合だけ使う。
-3. `npm ci && npm run build`。ビルドは 69ページ（リング会員がいると中継ページの分だけ増える）。応援箱を有効にするには **ビルド時と実行時の両方**で `PUBLIC_CHEERS_ENABLED=true` にする。
+3. `npm ci && npm run build`。ビルドは 75ページ（リング会員がいると中継ページの分だけ増える）。応援箱を有効にするには **ビルド時と実行時の両方**で `PUBLIC_CHEERS_ENABLED=true` にする。
 4. 本番 DB を 0 から始める（`npm run db:init` のみ。`db:seed` は本番では使わない）。
 5. `npm start` を 127.0.0.1 で起動し、Cloudflare Tunnel からこのホストのみを `http://127.0.0.1:4321` に転送する。レート制限は設計どおり 10/分を基本にし、負荷に応じて調整する。
 6. 既存 DNS の競合を確認し、独自ドメインの向き先を Pages からトンネルへ切り替える。証明書・HTTPS・HTTP→HTTPS リダイレクト（パスとクエリを維持した恒久転送）・canonical/hreflang の絶対 URL を、公開 URL であらためて確認する。
@@ -254,6 +256,7 @@ WantedBy=multi-user.target
 - 解析・広告・ログイン・自由投稿なし。外部トラッカーへの送信はありません。
 - 団員証の係と発行日は `localStorage` の `mushoku.card.v1`。未発行の係選択はタブ内（`sessionStorage` の `mushoku.role.v1`）。
 - 言語の明示選択と最近使った言語は `localStorage` の `mushoku.locale.v1`。訪問番号（ランダム UUID）はタブ内の `sessionStorage` に24時間。未送信の応援 ID は同じくタブ内に24時間。
+- クッキーの同意（同意 / 拒否）は `localStorage` の `mushoku.cookieConsent.v1` に保存します。フッターの「クッキー設定」から変更できます。任意のクッキーは現時点で使っていません。[GDPR（gdpr-info.eu）](https://gdpr-info.eu/) の同意・撤回に関する記述を参照し、文面と見た目はこのサイト用に独自に作りました（参考サイトのトップには同意バナーが見当たりませんでした）。
 - サーバーに残るのは、累計の訪問数と応援の種類別回数、および48時間で消える二重受領防止用の ID だけです。
 - 人の IP アドレスはレート制限のメモリ内だけに使い、永続化しません。アクセスログは配信事業者のポリシーに従います。
 
@@ -282,7 +285,7 @@ WantedBy=multi-user.target
 ├── src/
 │   ├── pages/
 │   │   ├── index.astro                      日本語表玄関（/）
-│   │   ├── [locale]/                        entrance/home/trap/exit/attic/tea/kiriban/works/banners/ring/admin
+│   │   ├── [locale]/                        entrance/home/trap/exit/attic/tea/kiriban/omikuji/works/banners/ring/admin
 │   │   ├── languages/index.astro            静的言語索引
 │   │   ├── data/languages.json.ts           索引 JSON 配信
 │   │   ├── banners/v1/[locale]/[size].png.ts  20枚のバナー
@@ -290,10 +293,10 @@ WantedBy=multi-user.target
 │   │   ├── assets/aa/[pose].svg.ts          6ポーズの AA SVG
 │   │   ├── assets/cat/icon-cat.svg.ts / favicon.svg.ts
 │   │   ├── robots.txt.ts / sitemap.xml.ts / 404.astro
-│   ├── components/                          ヘッダー・言語・カウンター・団員証・応援箱・AA など
+│   ├── components/                          ヘッダー・言語・カウンター・団員証・応援箱・AA・おみくじ・クッキー同意など
 │   ├── layouts/BaseLayout.astro             lang/dir/canonical/hreflang/OG、自動翻訳表示
-│   ├── scripts/                             クライアント側 TS（言語・カウンター・カード・応援・リング等）
-│   ├── lib/                                 純粋ロジック（キリ番・リング・辞書・共有文・画像生成）
+│   ├── scripts/                             クライアント側 TS（言語・カウンター・カード・応援・リング・おみくじ・クッキー同意等）
+│   ├── lib/                                 純粋ロジック（キリ番・リング・辞書・共有文・画像生成・おみくじ・クッキー同意）
 │   ├── i18n/                                6言語辞書・言語索引・ロケール定義
 │   ├── data/                                AA、ピクセル猫、更新履歴、リング名簿
 │   └── styles/global.css                    1998年風の見た目、レスポンシブ、印刷、軽減モーション
@@ -301,7 +304,7 @@ WantedBy=multi-user.target
 │   ├── index.ts / app.ts / config.ts / db.ts
 │   └── scripts/{init,seed,backup,verify}.ts
 ├── tests/
-│   ├── unit/                                10ファイル（122テスト）
+│   ├── unit/                                12ファイル（130テスト）
 │   └── e2e/                                 API・静的版のブラウザテスト
 ├── docs/
 │   ├── LANGUAGE-DATA.md                     言語データの出典・ライセンス・更新方法
@@ -324,6 +327,7 @@ WantedBy=multi-user.target
   - `docs/LANGUAGE-DATA.md`, `docs/screenshots/`
 - 2026-12-31 に実装を `main` へコミット・プッシュしました（`78ed8a7`）。Cloudflare Pages にビルドコマンド `npm run build`、出力 `dist`、環境変数 `PUBLIC_SITE_URL=https://unemployed-fun-club.yomiplush.dev` と `PUBLIC_CHEERS_ENABLED=false`（production / preview）を設定し、`main` の自動デプロイで公開しています。
 - 公開後の確認で Pages 上のバナー文字がはみ出す問題が見つかったため、画像生成を同梱フォントのグリフ描画に切り替えました（`5d295f2`）。本番で全ページ・バナー20枚・OG 6枚を再確認しています。
+- 2027-01-01 に、2027年1月限定の「おみくじ」と、同意・拒否を選べる「クッキーの確認」を追加し、`main` へコミット・プッシュしました。どちらも6言語に対応しています。
 
 ## 未検証の端末・制限
 
@@ -334,6 +338,7 @@ WantedBy=multi-user.target
 - **RTL 言語の公開ページはありません**。RTL 用のレイアウトは注入テストの範囲です。RTL の翻訳を公開する際は追加の表示確認が必要です。
 - **WebRing の実会員サイトとの結合**は未確認です（名簿が空のため、一時フィクスチャで検証）。連絡先 URL も未設定のため「参加受付準備中」のままです。
 - **翻訳エンジンの自動連携**は未実装です。4言語は自動翻訳として公開しており、人が校閲したものではありません。
+- **クッキーの確認は同意記録のテンプレート**です。現時点で任意のクッキーを読み込んでいないため、同意と拒否でサイトの機能に差はありません。将来、任意のクッキーを追加する際は `mushoku.cookieConsent.v1` が `accepted` のときだけ有効にし、目的が変わったらキーのバージョンを上げて再確認します。保存できない環境でのエラー表示は実装していますが、ストレージを遮断した実環境での検証はしていません。
 - **Cloudflare Pages への静的公開は実施済み**です。一方、Fastify + SQLite の API 本番運用、Cloudflare Tunnel、独自ドメインを API ホストへ向ける DNS 変更、SNS 投稿は実施していません。
 - バナーと OG 画像は同梱フォントで描画します。団員証 PNG はブラウザのフォントを使うため、端末・OS によって字形がわずかに異なります。
 

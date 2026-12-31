@@ -64,6 +64,10 @@
     "notFound": {
       "title": "404 Página não encontrada | Clube sem emprego",
       "description": "Página não encontrada, miau."
+    },
+    "omikuji": {
+      "title": "Omikuji 2027 | Clube sem emprego",
+      "description": "Pergunte à divindade felina qual é a sua sorte em 2027. Dá para tentar a sorte até 31 de janeiro."
     }
   },
   "common": {
@@ -498,7 +502,8 @@
       "A Cheer Box recebe apenas o ID da frase fixa e um ID de envio. Os recibos são excluídos após 48 horas; apenas as contagens cumulativas de três frases permanecem.",
       "Seu endereço IP é usado temporariamente para limitação de taxa. Ele não é gravado em logs de aplicativos persistentes.",
       "Os logs de acesso mantidos pelo provedor de hospedagem seguem a política desse provedor.",
-      "Nenhuma análise, anúncio, login ou postagem de formato livre é usado."
+      "Nenhuma análise, anúncio, login ou postagem de formato livre é usado.",
+      "A escolha de consentimento de cookies é salva no localStorage. No momento, não usamos cookies opcionais."
     ],
     "counterHeading": "Sobre o Contador do Anjo Caído",
     "languageStatsHeading": "Cobertura linguística medida",
@@ -589,5 +594,68 @@
     "body": "Verifique o URL ou consulte a lista.",
     "home": "Para a sede",
     "ring": "Para a lista do ringue"
+  },
+  "omikuji": {
+    "heading": "Omikuji 2027",
+    "intro": "Pergunte à divindade felina o que 2027 guarda para você.",
+    "dateNote": "Até 31 de janeiro de 2027",
+    "drawHeading": "Tirar a sorte",
+    "drawButton": "Tirar a minha sorte",
+    "drawHint": "Você pode tirar a sorte quantas vezes quiser.",
+    "noScript": "Ative o JavaScript para tirar a sorte.",
+    "resultEyebrow": "Resultado do omikuji",
+    "luckyLabel": "Item da sorte",
+    "bannerTitle": "Omikuji de Ano-Novo 2027",
+    "bannerCta": "Tentar a sorte",
+    "closedHeading": "O omikuji terminou",
+    "closedBody": "O omikuji de 2027 terminou em 31 de janeiro. Até o ano que vem, miau.",
+    "closedToHq": "Ir para o QG",
+    "fortunes": {
+      "daidaikichi": {
+        "level": "Super Grande Sorte",
+        "message": "Este ano as coisas andam mesmo deitado. Não deixe faltar o lanche, miau.",
+        "lucky": "Um lanche na cabeceira"
+      },
+      "daikichi": {
+        "level": "Grande Sorte",
+        "message": "A vontade aparece depois do chá. Comece com uma xícara quentinha, miau.",
+        "lucky": "Uma xícara de chá"
+      },
+      "chukichi": {
+        "level": "Boa Sorte",
+        "message": "Sem pressa. Um gato consegue se enrolar enquanto espera, miau.",
+        "lucky": "Uma manta para o colo"
+      },
+      "shokichi": {
+        "level": "Pequena Sorte",
+        "message": "Um pequeno desvio é a porta da sorte. Experimente um caminho novo, miau.",
+        "lucky": "Um caminho novo"
+      },
+      "kichi": {
+        "level": "Sorte",
+        "message": "Mais um ano no piloto automático. Se está respirando, dá tudo certo, miau.",
+        "lucky": "Uma respiração funda"
+      },
+      "suekichi": {
+        "level": "Sorte Futura",
+        "message": "É época de plantar. Os brotinhos estão só esperando a vez, miau.",
+        "lucky": "Uma planta de casa"
+      },
+      "kyo": {
+        "level": "Azar",
+        "message": "Descansar também é trabalho importante. Vá dormir mais cedo este ano, miau.",
+        "lucky": "Dormir mais cedo"
+      }
+    }
+  },
+  "cookie": {
+    "title": "Aviso de cookies",
+    "body": "Este site não usa cookies. Ele usa o armazenamento do navegador para coisas como o idioma e o cartão de membro, miau. Se no futuro usarmos cookies opcionais, seguiremos a opção que você escolher aqui.",
+    "note": "Rejeitar não afeta as funções básicas do site. Você pode mudar essa opção mais tarde no rodapé, miau.",
+    "accept": "Aceitar",
+    "reject": "Rejeitar",
+    "details": "Saiba mais",
+    "settings": "Configurações de cookies",
+    "saveError": "Não foi possível salvar sua escolha. Verifique as configurações de armazenamento do navegador, miau."
   }
 }

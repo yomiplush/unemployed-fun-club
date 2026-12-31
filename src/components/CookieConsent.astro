@@ -1,0 +1,55 @@
+---
+import { t } from '../i18n';
+
+interface Props {
+  locale: string;
+}
+
+const { locale } = Astro.props;
+---
+
+<section
+  class="cookie-consent js-only"
+  id="cookie-consent"
+  role="region"
+  aria-labelledby="cookie-consent-title"
+  tabindex="-1"
+  data-cookie-banner
+  data-cookie-error={t(locale, 'cookie.saveError')}
+>
+  <div class="cookie-consent__titlebar">
+    <span class="cookie-consent__icon" aria-hidden="true">🍪</span>
+    <span class="cookie-consent__title" id="cookie-consent-title">{t(locale, 'cookie.title')}</span>
+  </div>
+  <div class="cookie-consent__body">
+    <p>{t(locale, 'cookie.body')}</p>
+    <p class="cookie-consent__note">{t(locale, 'cookie.note')}</p>
+    <div class="cookie-consent__actions">
+      <button
+        type="button"
+        class="button button--primary cookie-consent__choice"
+        data-cookie-choice="accepted"
+      >{t(locale, 'cookie.accept')}</button>
+      <button
+        type="button"
+        class="button button--primary cookie-consent__choice"
+        data-cookie-choice="rejected"
+      >{t(locale, 'cookie.reject')}</button>
+      <a href={`/${locale}/admin/#privacy`}>{t(locale, 'cookie.details')}</a>
+      <button type="button" class="button cookie-consent__close" data-cookie-close hidden>
+        {t(locale, 'common.close')}
+      </button>
+    </div>
+    <p
+      class="cookie-consent__status"
+      role="status"
+      aria-live="polite"
+      aria-atomic="true"
+      data-cookie-status
+    ></p>
+  </div>
+</section>
+
+<script>
+  import '../scripts/cookie-consent';
+</script>

@@ -1,0 +1,98 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { t } from '../../../i18n';
+import { localeStaticPaths } from '../../../i18n/locales';
+import { OMIKUJI_FORTUNES } from '../../../lib/omikuji';
+import { hqPath } from '../../../lib/site';
+
+export function getStaticPaths() {
+  return localeStaticPaths();
+}
+
+const { locale } = Astro.props;
+---
+
+<BaseLayout
+  locale={locale}
+  title={t(locale, 'meta.omikuji.title')}
+  description={t(locale, 'meta.omikuji.description')}
+  pathSuffix="/omikuji/"
+  canonicalPath={`/${locale}/omikuji/`}
+  showOmikujiBanner={false}
+>
+  <h1 class="rainbow">{t(locale, 'omikuji.heading')}</h1>
+  <p class="center lead" data-seasonal="omikuji">{t(locale, 'omikuji.intro')}</p>
+  <p class="center note" data-seasonal="omikuji">{t(locale, 'omikuji.dateNote')}</p>
+
+  <div data-omikuji>
+    <section
+      class="omikuji-draw"
+      data-omikuji-active
+      aria-labelledby="omikuji-draw-heading"
+    >
+      <div class="omikuji-draw__art">
+        <img src="/assets/cat/role-tea.svg" alt="" width="600" height="600" />
+      </div>
+      <div class="omikuji-draw__body">
+        <h2 class="section-title" id="omikuji-draw-heading">
+          {t(locale, 'omikuji.drawHeading')}
+        </h2>
+        <p>
+          <button
+            type="button"
+            class="button button--primary omikuji-draw__button js-only"
+            data-omikuji-draw
+            aria-controls="omikuji-result"
+          >
+            {t(locale, 'omikuji.drawButton')}
+          </button>
+        </p>
+        <p class="note">{t(locale, 'omikuji.drawHint')}</p>
+        <noscript>
+          <p class="note">{t(locale, 'omikuji.noScript')}</p>
+        </noscript>
+      </div>
+    </section>
+
+    <div
+      class="omikuji-result"
+      id="omikuji-result"
+      role="status"
+      aria-live="polite"
+      aria-atomic="true"
+      data-omikuji-result
+    ></div>
+
+    <section class="panel omikuji-closed" data-omikuji-closed>
+      <h2 class="section-title">{t(locale, 'omikuji.closedHeading')}</h2>
+      <p>{t(locale, 'omikuji.closedBody')}</p>
+      <p><a class="button" href={hqPath(locale)}>{t(locale, 'omikuji.closedToHq')}</a></p>
+    </section>
+
+    {
+      OMIKUJI_FORTUNES.map((fortune) => (
+        <template data-omikuji-template={fortune.id}>
+          <article class="omikuji-slip">
+            <p class="omikuji-slip__eyebrow">{t(locale, 'omikuji.resultEyebrow')}</p>
+            <h2 class="omikuji-slip__level">
+              {t(locale, `omikuji.fortunes.${fortune.id}.level`)}
+            </h2>
+            <p class="omikuji-slip__message">
+              {t(locale, `omikuji.fortunes.${fortune.id}.message`)}
+            </p>
+            <p class="omikuji-slip__lucky">
+              <span class="omikuji-slip__lucky-label">
+                {t(locale, 'omikuji.luckyLabel')}
+              </span>
+              <span>{t(locale, `omikuji.fortunes.${fortune.id}.lucky`)}</span>
+            </p>
+          </article>
+        </template>
+      ))
+    }
+  </div>
+</BaseLayout>
+
+<script>
+  import '../../../scripts/omikuji';
+</script>

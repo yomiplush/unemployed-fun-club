@@ -1,0 +1,19 @@
+---
+import { t } from '../i18n';
+
+interface Props {
+  locale: string;
+}
+
+const { locale } = Astro.props;
+---
+
+<div class="omikuji-banner" data-seasonal="omikuji" data-omikuji-banner>
+  <a href={`/${locale}/omikuji/`}>
+    <span class="omikuji-banner__title">{t(locale, 'omikuji.bannerTitle')}</span>
+    <span class="omikuji-banner__cta">
+      {t(locale, 'omikuji.bannerCta')}<span aria-hidden="true"> →</span>
+    </span>
+    <span class="omikuji-banner__note">{t(locale, 'omikuji.dateNote')}</span>
+  </a>
+</div>

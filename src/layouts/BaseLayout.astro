@@ -1,11 +1,15 @@
 ---
 import '../styles/global.css';
 import LanguageBar from '../components/LanguageBar.astro';
+import OmikujiBanner from '../components/OmikujiBanner.astro';
+import CookieConsent from '../components/CookieConsent.astro';
 import Footer from '../components/Footer.astro';
 import ReturnLinks from '../components/ReturnLinks.astro';
 import { t } from '../i18n';
 import { LOCALES, localeMeta } from '../i18n/locales';
 import { HAS_SITE, absoluteUrl } from '../lib/site';
+import { OMIKUJI_END, OMIKUJI_START } from '../lib/omikuji';
+import { COOKIE_CONSENT_STORAGE_KEY } from '../lib/cookie-consent';
 
 interface Props {
   locale: string;
@@ -24,6 +28,7 @@ interface Props {
   footerHalo?: boolean;
   root?: boolean;
   pageKind?: 'page' | 'root' | 'languages' | 'notFound';
+  showOmikujiBanner?: boolean;
 }
 
 const {
@@ -42,6 +47,7 @@ const {
   footerHalo = false,
   root = false,
   pageKind = 'page',
+  showOmikujiBanner = true,
 } = Astro.props;
 
 const meta = localeMeta(locale);
@@ -73,7 +79,13 @@ const localeMap: Record<string, string> = {
 ---
 
 <!doctype html>
-<html lang={meta.tag} dir={meta.dir}>
+<html
+  lang={meta.tag}
+  dir={meta.dir}
+  data-omikuji-start={OMIKUJI_START}
+  data-omikuji-end={OMIKUJI_END}
+  data-cookie-consent-key={COOKIE_CONSENT_STORAGE_KEY}
+>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -119,6 +131,31 @@ const localeMap: Record<string, string> = {
         .js-only { display: none !important; }
       </style>
     </noscript>
+    <script is:inline>
+      (() => {
+        const root = document.documentElement;
+        const now = Date.now();
+        root.dataset.omikujiSeason =
+          now >= Number(root.dataset.omikujiStart) &&
+          now < Number(root.dataset.omikujiEnd)
+            ? 'on'
+            : 'off';
+      })();
+    </script>
+    <script is:inline>
+      (() => {
+        const root = document.documentElement;
+        try {
+          const key = root.dataset.cookieConsentKey;
+          const stored = key ? localStorage.getItem(key) : null;
+          if (stored === 'accepted' || stored === 'rejected') {
+            root.dataset.cookieConsent = 'chosen';
+          }
+        } catch {
+          // If storage is blocked, show the notice again.
+        }
+      })();
+    </script>
   </head>
   <body class={bodyClass}>
     <a class="skip-link" href="#main">{t(locale, 'common.skip')}</a>
@@ -134,6 +171,8 @@ const localeMap: Record<string, string> = {
       <noscript>
         <p class="root-hint">{t(locale, 'common.noScript')}</p>
       </noscript>
+      {showOmikujiBanner && <OmikujiBanner locale={locale} />}
+      <CookieConsent locale={locale} />
       <main id="main" class="page-main" tabindex="-1">
         <slot />
       </main>

@@ -64,6 +64,10 @@
     "notFound": {
       "title": "404 Page Not Found | Unemployed Fun Club",
       "description": "Page not found, meow."
+    },
+    "omikuji": {
+      "title": "2027 Omikuji | Unemployed Fun Club",
+      "description": "Ask the cat deity about your 2027 fortune. Draw as often as you like through January 31."
     }
   },
   "common": {
@@ -498,7 +502,8 @@
       "The Cheer Box receives only the fixed phrase ID and a send ID. Receipts are deleted after 48 hours; only the cumulative counts for three phrases remain.",
       "Your IP address is used temporarily for rate limiting. It is not written to persistent application logs.",
       "Access logs kept by the hosting provider follow that provider's policy.",
-      "No analytics, ads, logins, or free-form posts are used."
+      "No analytics, ads, logins, or free-form posts are used.",
+      "Your cookie consent choice is saved in localStorage. No optional cookies are used at the moment."
     ],
     "counterHeading": "About the Fallen Angel Counter",
     "languageStatsHeading": "Measured language coverage",
@@ -589,5 +594,68 @@
     "body": "Check the URL, or look in the roster.",
     "home": "To HQ",
     "ring": "To the ring roster"
+  },
+  "omikuji": {
+    "heading": "2027 Omikuji",
+    "intro": "Ask the cat deity what 2027 has in store for you.",
+    "dateNote": "Through January 31, 2027",
+    "drawHeading": "Draw your fortune",
+    "drawButton": "Draw my fortune",
+    "drawHint": "You can draw as many times as you like.",
+    "noScript": "Enable JavaScript to draw your fortune.",
+    "resultEyebrow": "Your omikuji result",
+    "luckyLabel": "Lucky item",
+    "bannerTitle": "2027 New Year Omikuji",
+    "bannerCta": "Draw your fortune",
+    "closedHeading": "The omikuji has ended",
+    "closedBody": "The 2027 omikuji ended on January 31. See you next year, meow.",
+    "closedToHq": "Go to HQ",
+    "fortunes": {
+      "daidaikichi": {
+        "level": "Super Great Fortune",
+        "message": "This year, things move forward even while you nap. Don't run out of snacks.",
+        "lucky": "A snack by your pillow"
+      },
+      "daikichi": {
+        "level": "Great Fortune",
+        "message": "Motivation catches up with you after tea. Start with a warm cup.",
+        "lucky": "A teacup"
+      },
+      "chukichi": {
+        "level": "Good Fortune",
+        "message": "No need to rush. A cat can curl up while it waits.",
+        "lucky": "A lap blanket"
+      },
+      "shokichi": {
+        "level": "Small Fortune",
+        "message": "A little detour is where luck gets in. Try a road you've never walked.",
+        "lucky": "A new path"
+      },
+      "kichi": {
+        "level": "Fortune",
+        "message": "Steady as she goes this year. If you're breathing, it'll work out.",
+        "lucky": "A deep breath"
+      },
+      "suekichi": {
+        "level": "Future Fortune",
+        "message": "It's planting season. The sprouts are just taking their time.",
+        "lucky": "A houseplant"
+      },
+      "kyo": {
+        "level": "Bad Fortune",
+        "message": "Rest is important work too. Get to bed a little early this year.",
+        "lucky": "An early bedtime"
+      }
+    }
+  },
+  "cookie": {
+    "title": "Cookie check",
+    "body": "This site doesn't use cookies. It uses browser storage for things like your language choice and membership card. If we use optional cookies in the future, we'll follow the choice you make here.",
+    "note": "Rejecting won't affect the site's basic features. You can change this choice later from the footer.",
+    "accept": "Accept",
+    "reject": "Reject",
+    "details": "Learn more",
+    "settings": "Cookie settings",
+    "saveError": "Couldn't save your choice. Please check your browser's storage settings."
   }
 }

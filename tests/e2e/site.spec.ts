@@ -174,5 +174,6 @@ test('robots and sitemap advertise the built site without advertising 404 pages'
   const xml = await sitemap.text();
   expect(xml).toContain(`${origin}/ja/home/`);
   expect(xml).toContain(`${origin}/ja/kiriban/`);
+  expect(xml).toContain(`${origin}/ja/omikuji/`);
   expect(xml).not.toContain('404');
 });

@@ -64,6 +64,10 @@
     "notFound": {
       "title": "404 页面未找到 | 无业应援团",
       "description": "找不到页面，喵。"
+    },
+    "omikuji": {
+      "title": "2027年 神签 | 无业应援团",
+      "description": "向猫神大人打听2027年运势的神签。1月31日前可以反复抽签喵。"
     }
   },
   "common": {
@@ -498,7 +502,8 @@
       "欢呼盒仅接收固定短语 ID 和发送 ID。收据将在 48 小时后删除；仅保留三个短语的累积计数。",
       "您的 IP 地址暂时用于速率限制。它不会写入持久应用程序日志。",
       "托管提供商保存的访问日志遵循该提供商的政策。",
-      "不使用分析、广告、登录或自由格式的帖子。"
+      "不使用分析、广告、登录或自由格式的帖子。",
+      "Cookie 同意设置保存在 localStorage 中。目前不使用可选 Cookie。"
     ],
     "counterHeading": "关于堕落天使柜台",
     "languageStatsHeading": "测量的语言覆盖范围",
@@ -589,5 +594,68 @@
     "body": "检查 URL，或查看名册。",
     "home": "前往总部",
     "ring": "到环名单"
+  },
+  "omikuji": {
+    "heading": "2027年 神签",
+    "intro": "向猫神大人打听一下2027年的运势吧喵。",
+    "dateNote": "截至2027年1月31日",
+    "drawHeading": "抽签",
+    "drawButton": "抽一签喵",
+    "drawHint": "可以重复抽签喵。",
+    "noScript": "抽签需要启用 JavaScript 喵。",
+    "resultEyebrow": "抽签结果",
+    "luckyLabel": "幸运物品",
+    "bannerTitle": "2027年 新年神签",
+    "bannerCta": "抽一签",
+    "closedHeading": "抽签已经结束喵",
+    "closedBody": "2027年的神签已于1月31日结束。明年再见喵。",
+    "closedToHq": "前往总部",
+    "fortunes": {
+      "daidaikichi": {
+        "level": "大大吉",
+        "message": "今年就算躺着，事情也会自己往前推进。零食可别断货喵。",
+        "lucky": "枕边零食"
+      },
+      "daikichi": {
+        "level": "大吉",
+        "message": "干劲会在喝完热茶后慢慢出现。先来一杯热的喵。",
+        "lucky": "茶杯"
+      },
+      "chukichi": {
+        "level": "中吉",
+        "message": "不急就是吉。猫咪在等待的时候，会把自己团得圆圆的喵。",
+        "lucky": "小毯子"
+      },
+      "shokichi": {
+        "level": "小吉",
+        "message": "小小的绕路是幸运的入口。今天试着走一条没走过的路喵。",
+        "lucky": "一条新路"
+      },
+      "kichi": {
+        "level": "吉",
+        "message": "今年也照常运转。只要还在呼吸，总会有办法的喵。",
+        "lucky": "深呼吸"
+      },
+      "suekichi": {
+        "level": "末吉",
+        "message": "现在是播种的季节。嫩芽还要再等一会儿喵。",
+        "lucky": "观叶植物"
+      },
+      "kyo": {
+        "level": "凶",
+        "message": "休息也是很重要的正事。今年早点钻进被窝吧喵。",
+        "lucky": "早点睡觉"
+      }
+    }
+  },
+  "cookie": {
+    "title": "Cookie 确认",
+    "body": "本站不使用 Cookie 喵。语言选择、团员证等功能会使用浏览器存储喵。如果今后使用可选 Cookie，将遵循你在这里选择的结果喵。",
+    "note": "即使拒绝，网站的基本功能仍可正常使用喵。之后可以随时在页脚更改设置喵。",
+    "accept": "同意",
+    "reject": "拒绝",
+    "details": "了解更多",
+    "settings": "Cookie 设置",
+    "saveError": "无法保存设置喵。请检查浏览器的存储设置喵。"
   }
 }

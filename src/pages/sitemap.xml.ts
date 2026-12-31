@@ -12,6 +12,7 @@ const PAGES = [
   'attic/',
   'tea/',
   'kiriban/',
+  'omikuji/',
   'works/',
   'banners/',
   'ring/',

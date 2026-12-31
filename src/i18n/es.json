@@ -64,6 +64,10 @@
     "notFound": {
       "title": "404 Página no encontrada | club sin empleo",
       "description": "Página no encontrada, miau."
+    },
+    "omikuji": {
+      "title": "Omikuji 2027 | Club sin empleo",
+      "description": "Pregúntale a la deidad gata por tu fortuna de 2027. Puedes probar suerte hasta el 31 de enero."
     }
   },
   "common": {
@@ -498,7 +502,8 @@
       "Cheer Box recibe solo la ID de frase fija y una ID de envío. Los recibos se eliminan después de 48 horas; sólo quedan los recuentos acumulativos de tres frases.",
       "Su dirección IP se utiliza temporalmente para limitar la velocidad. No está escrito en registros de aplicaciones persistentes.",
       "Los registros de acceso mantenidos por el proveedor de alojamiento siguen la política de ese proveedor.",
-      "No se utilizan análisis, anuncios, inicios de sesión ni publicaciones de formato libre."
+      "No se utilizan análisis, anuncios, inicios de sesión ni publicaciones de formato libre.",
+      "La opción de consentimiento de cookies se guarda en localStorage. Por ahora no se utilizan cookies opcionales."
     ],
     "counterHeading": "Acerca del contador del ángel caído",
     "languageStatsHeading": "Cobertura lingüística medida",
@@ -589,5 +594,68 @@
     "body": "Verifique la URL o busque en la lista.",
     "home": "A la sede",
     "ring": "A la lista del ring"
+  },
+  "omikuji": {
+    "heading": "Omikuji 2027",
+    "intro": "Pregúntale a la deidad gata qué te depara 2027.",
+    "dateNote": "Hasta el 31 de enero de 2027",
+    "drawHeading": "Sacar tu fortuna",
+    "drawButton": "Sacar mi fortuna",
+    "drawHint": "Puedes volver a probar suerte las veces que quieras.",
+    "noScript": "Activa JavaScript para sacar tu fortuna.",
+    "resultEyebrow": "Resultado del omikuji",
+    "luckyLabel": "Objeto de la suerte",
+    "bannerTitle": "Omikuji de Año Nuevo 2027",
+    "bannerCta": "Probar suerte",
+    "closedHeading": "El omikuji ha terminado",
+    "closedBody": "El omikuji de 2027 terminó el 31 de enero. Hasta el próximo año, miau.",
+    "closedToHq": "Ir a la sede",
+    "fortunes": {
+      "daidaikichi": {
+        "level": "Súper Gran Fortuna",
+        "message": "Este año las cosas avanzan aunque estés tumbado. Que no se acabe la merienda, miau.",
+        "lucky": "Un aperitivo junto a la almohada"
+      },
+      "daikichi": {
+        "level": "Gran Fortuna",
+        "message": "Las ganas llegan después del té. Empieza con una taza calentita, miau.",
+        "lucky": "Una taza de té"
+      },
+      "chukichi": {
+        "level": "Buena Fortuna",
+        "message": "No hay prisa. Un gato puede acurrucarse mientras espera, miau.",
+        "lucky": "Una manta para el regazo"
+      },
+      "shokichi": {
+        "level": "Pequeña Fortuna",
+        "message": "Un pequeño desvío es la puerta de la suerte. Prueba un camino nuevo, miau.",
+        "lucky": "Un camino nuevo"
+      },
+      "kichi": {
+        "level": "Fortuna",
+        "message": "Seguimos como siempre este año. Si respiras, ya se verá, miau.",
+        "lucky": "Una respiración profunda"
+      },
+      "suekichi": {
+        "level": "Fortuna Futura",
+        "message": "Es temporada de plantar. Los brotes se toman su tiempo, miau.",
+        "lucky": "Una planta de interior"
+      },
+      "kyo": {
+        "level": "Mala Fortuna",
+        "message": "Descansar también es un trabajo importante. Acuéstate temprano este año, miau.",
+        "lucky": "Irse pronto a la cama"
+      }
+    }
+  },
+  "cookie": {
+    "title": "Revisión de cookies",
+    "body": "Este sitio no usa cookies. Usa el almacenamiento del navegador para cosas como el idioma y la tarjeta de miembro, miau. Si en el futuro usamos cookies opcionales, seguiremos la opción que elijas aquí.",
+    "note": "Rechazar no afecta a las funciones básicas del sitio. Puedes cambiar esta opción más tarde desde el pie de página, miau.",
+    "accept": "Aceptar",
+    "reject": "Rechazar",
+    "details": "Más información",
+    "settings": "Configuración de cookies",
+    "saveError": "No se pudo guardar tu elección. Revisa la configuración de almacenamiento de tu navegador, miau."
   }
 }
